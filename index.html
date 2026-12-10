@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学习广场 Study Plaza</title>
+<meta name="claude:search" content="A bilingual Chinese–English daily edition with ten finance and politics stories, ten science advances with source links, and daily lecture notes, review and exercises in calculus, linear algebra, probability, genetics, molecular biology, biochemistry and physics. Readers switch between side-by-side, Chinese-only or English-only text and browse past days from an archive. It looks like a newspaper front page above a study notebook.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+/* VOICE: a calm, scholarly broadsheet; facts first, no decoration that isn't information.
+   IDEA: a printed daily paper whose back half is a lecture notebook.
+   PICTURE: the masthead itself: huge date, edition number, and today's seven lessons as a ruled index.
+   COLOUR and TYPE: newsprint white / ink, one vermilion for headlines and numbers; Noto Serif SC titles, Noto Sans SC text.
+   LAYOUT: masthead band, sticky section bar, numbered story columns, then subject chapters with paired zh|en columns. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#121316);--paper:light-dark(#ffffff,#1a1c20);--ink:light-dark(#17181c,#ecebe6);--mute:light-dark(#5d5f66,#a3a5ab);--rule:light-dark(#d9d6cc,#34363c);--red:light-dark(#b8121f,#ff6b6b);--band:light-dark(#17181c,#0a0b0d);--soft:light-dark(#f3f0e6,#22252b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans SC",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+a{color:inherit}
+.serif{font-family:"Noto Serif SC","Songti SC",serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+header.mast{background:var(--band);color:#f4f2ea;padding:28px 0 22px}
+.mrow{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.brand{font:900 clamp(36px,6vw,64px)/1.02 "Noto Serif SC",serif;margin:0;letter-spacing:.01em}
+.brand small{display:block;font:600 17px/1.4 "Noto Sans SC",sans-serif;color:#c9c6bb;margin-top:10px;letter-spacing:0}
+.date{font:900 clamp(30px,4.4vw,48px)/1.05 "Noto Serif SC",serif;margin:18px 0 6px;color:#fff}
+.meta{color:#c9c6bb;font-size:14px}
+.meta b{color:#ff8a80;font-weight:600}
+.index{border-top:3px solid #f4f2ea;padding-top:10px}
+.index h2{font:600 14px/1.4 "Noto Sans SC";margin:0 0 6px;color:#c9c6bb}
+.index ol{list-style:none;margin:0;padding:0}
+.index li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;padding:7px 0;border-bottom:1px solid #3a3b40;font-size:15px}
+.index li a{text-decoration:none}.index li a:hover{text-decoration:underline}
+.index li span{color:#c9c6bb}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding-block:8px}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs a,.seg button{min-height:40px;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid transparent;display:inline-flex;align-items:center}
+.tabs a:hover{border-color:var(--rule)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+.tools{margin-left:auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.seg{display:flex;border:1px solid var(--rule);border-radius:999px;padding:2px}
+.seg button{background:none;color:var(--ink);cursor:pointer;font:600 14px "Noto Sans SC";min-height:36px;padding:6px 12px}
+.seg button.on{background:var(--red);color:#fff}
+select{font:16px "Noto Sans SC";min-height:40px;padding:6px 10px;border-radius:8px;border:1px solid var(--rule);background:var(--paper);color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+section.band{padding:clamp(28px,4vw,56px) 0;border-bottom:1px solid var(--rule)}
+.shead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:8px}
+.shead h2{font:900 clamp(28px,3.6vw,40px)/1.1 "Noto Serif SC",serif;margin:0}
+.shead p{margin:0;color:var(--mute)}
+.note{background:var(--soft);border-radius:10px;padding:12px 16px;font-size:14px;color:var(--mute);margin:14px 0 6px}
+.story{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:4px 14px;padding:22px 0;border-top:1px solid var(--rule)}
+.num{font:900 34px/1 "Noto Serif SC",serif;color:var(--red)}
+.tag{font-size:13px;color:var(--red);font-weight:600}
+.story h3{font:600 21px/1.35 "Noto Serif SC",serif;margin:2px 0 8px;text-wrap:balance}
+.story h3 .en{display:block;font:600 16px/1.4 "Noto Sans SC";color:var(--mute);margin-top:4px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.pair>div{max-width:68ch}
+.pair .e{color:light-dark(#33353b,#c9cad0)}
+body.zh .pair{grid-template-columns:minmax(0,1fr)}body.zh .e,body.zh h3 .en,body.zh .en-only{display:none}
+body.en .pair{grid-template-columns:minmax(0,1fr)}body.en .z,body.en .zh-only{display:none}
+.src{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:14px}
+.src a{color:var(--red);text-underline-offset:3px;overflow-wrap:anywhere}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px}
+.chips a{flex:none;border:1px solid var(--rule);border-radius:999px;padding:8px 14px;text-decoration:none;font-weight:600;font-size:15px;min-height:40px}
+.chips a:hover{border-color:var(--ink)}
+article.subj{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:clamp(18px,3vw,36px);margin:22px 0}
+.subj header{border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:8px}
+.subj .lno{font-size:14px;color:var(--red);font-weight:600}
+.subj h3{font:900 clamp(24px,3vw,32px)/1.15 "Noto Serif SC",serif;margin:4px 0}
+.subj h3 .en{display:block;font:600 17px/1.4 "Noto Sans SC";color:var(--mute);margin-top:4px}
+.refs{font-size:13px;color:var(--mute);margin-top:6px}
+.part{font:600 13px/1 "Noto Sans SC";color:var(--red);margin:26px 0 6px}
+.blk-h{font:600 18px/1.4 "Noto Serif SC",serif;margin:18px 0 4px}
+.math{overflow-x:auto;padding:6px 0;margin:4px 0}
+.key{border-left:4px solid var(--red);background:var(--soft);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0}
+ul.l{margin:6px 0;padding-left:1.2em}ul.l li{margin:4px 0}
+.q{border-top:1px solid var(--rule);padding:12px 0}
+.q .row{display:flex;gap:10px;align-items:flex-start}
+.q input{width:22px;height:22px;margin-top:3px;accent-color:var(--red);flex:none}
+.q .row>div{flex:1}
+details{margin-top:6px}summary{cursor:pointer;color:var(--red);font-weight:600;font-size:14px;min-height:32px;display:flex;align-items:center}
+.from{font-size:12px;color:var(--mute)}
+.empty{padding:60px 0;text-align:center;color:var(--mute)}
+footer{padding:36px 0 60px;color:var(--mute);font-size:14px}
+@media(max-width:860px){.mrow{grid-template-columns:minmax(0,1fr)}.pair{grid-template-columns:minmax(0,1fr);gap:8px}.tools{margin-left:0}}
+@media(max-width:600px){.story{grid-template-columns:minmax(0,1fr)}.num{font-size:26px}.index li{grid-template-columns:minmax(0,1fr);gap:0}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+html{scroll-padding-top:72px}
+</style>
+</head>
+<body class="both">
+<header class="mast"><div class="wrap mrow">
+  <div>
+    <h1 class="brand">学习广场<small>Study Plaza · 每日新闻与学习 · Daily news & study, bilingual</small></h1>
+    <div class="date" id="date">正在载入…</div>
+    <div class="meta" id="meta">每天美东时间 <b>17:00</b> 更新 · Updated daily at 5:00 PM US Eastern</div>
+  </div>
+  <div class="index"><h2>今日课程 Today's lessons</h2><ol id="idx"></ol></div>
+</div></header>
+<nav class="bar" aria-label="sections"><div class="wrap">
+  <div class="tabs" id="tabs">
+    <a href="#politics">财经时政 Politics & finance</a><a href="#science">科学进展 Science</a><a href="#study">学习 Study</a>
+  </div>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="language">
+      <button data-m="both">中英</button><button data-m="zh">中文</button><button data-m="en">EN</button>
+    </div>
+    <label><span class="zh-only" style="font-size:14px">往期 </span><span class="en-only" style="font-size:14px">Archive </span><select id="arch" aria-label="archive"></select></label>
+  </div>
+</div></nav>
+<main class="wrap" id="main"><div class="empty">正在载入今日内容… Loading today's edition…</div></main>
+<footer class="wrap">新闻摘要由 Claude 根据公开报道整理，链接指向原始来源；学习资料参考 MIT、斯坦福、普林斯顿、哈佛课程与教材编写。若发现错误，请在对话中告诉我。<br>News summaries are written by Claude from public reporting and link to the originals; study notes follow MIT, Stanford, Princeton and Harvard courses and textbooks.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Our own day files may use <b> and <i>; everything else stays text.
+const rich = s => esc(s).replace(/&lt;(\/?)(b|i)&gt;/g, '<$1$2>');
+const safeUrl = u => /^https:\/\//.test(u) ? esc(u) : '#';
+const store = { get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch(e){} } };
+let manifest = null, day = null;
+
+function setMode(m){
+  document.body.classList.remove('both','zh','en'); document.body.classList.add(m);
+  document.querySelectorAll('.seg button').forEach(b => b.classList.toggle('on', b.dataset.m === m));
+  store.set('sp-mode', m);
+}
+document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => setMode(b.dataset.m)));
+setMode(store.get('sp-mode') || 'both');
+
+const pair = (z, e) => `<div class="pair"><div class="z">${rich(z)}</div><div class="e">${rich(e)}</div></div>`;
+const wk = ['日','一','二','三','四','五','六'];
+function fmtDate(d){ const [y,m,dd] = d.split('-').map(Number); const t = new Date(y, m-1, dd);
+  return `${y}年${m}月${dd}日 星期${wk[t.getDay()]}`; }
+
+function story(it, i){
+  return `<div class="story"><div class="num">${i+1}</div><div>
+    <div class="tag"><span class="zh-only">${esc(it.tag_zh)}</span><span class="en-only"> · ${esc(it.tag_en)}</span></div>
+    <h3><span class="zh-only">${esc(it.title_zh)}</span><span class="en">${esc(it.title_en)}</span></h3>
+    ${pair(it.zh, it.en)}
+    <div class="src"><span class="from">来源 Sources:</span>${(it.links||[]).map(l => `<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join('')}</div>
+  </div></div>`;
+}
+
+function block(b){
+  const [t, z, e] = b;
+  if (t === 'h') return `<div class="blk-h"><span class="zh-only">${rich(z)}</span><span class="en-only"><span class="zh-only"> · </span>${rich(e)}</span></div>`;
+  if (t === 'm') return `<div class="math">$$${esc(z)}$$</div>`;
+  if (t === 'ul') return `<div class="pair"><div class="z"><ul class="l">${z.map(x => `<li>${rich(x)}</li>`).join('')}</ul></div><div class="e"><ul class="l">${e.map(x => `<li>${rich(x)}</li>`).join('')}</ul></div></div>`;
+  if (t === 'key') return `<div class="key">${pair(z, e)}</div>`;
+  return `<div style="margin:8px 0">${pair(z, e)}</div>`;
+}
+
+function questions(list, kind, sid){
+  return list.map((q, i) => { const id = `${day.date}-${sid}-${kind}-${i}`;
+    return `<div class="q"><div class="row"><input type="checkbox" data-k="${esc(id)}" aria-label="done"><div>
+      ${q.from_zh ? `<div class="from">出自 From: ${esc(q.from_zh)} / ${esc(q.from_en)}</div>` : ''}
+      <b>${i+1}.</b> ${pair(q.q_zh, q.q_en)}
+      <details><summary>答案 Answer</summary>${pair(q.a_zh, q.a_en)}</details></div></div></div>`; }).join('');
+}
+
+function subject(s){
+  return `<article class="subj" id="s-${esc(s.id)}"><header>
+    <div class="lno">${esc(s.zh)} ${esc(s.en)} · 第 ${s.lesson_no} 课 / ${s.total} · Lesson ${s.lesson_no} of ${s.total}</div>
+    <h3><span class="zh-only">${esc(s.title_zh)}</span><span class="en">${esc(s.title_en)}</span></h3>
+    <div class="refs">阅读 Reading: ${esc(s.reading)}<br>课纲参考 Syllabus: ${esc(s.refs)}</div></header>
+    <div class="part">一、知识讲义 Lecture notes</div>${s.lecture.map(block).join('')}
+    <div class="part">二、已学知识回顾 Review</div>${s.review.map(block).join('')}
+    <div class="part">三、练习题 Exercises</div>${questions(s.exercises, 'ex', s.id)}
+    <div class="part">四、过往知识复习题 Spaced review</div>${questions(s.spaced, 'sr', s.id)}
+  </article>`;
+}
+
+function render(){
+  $('#date').textContent = fmtDate(day.date);
+  const n = manifest.days.length - manifest.days.findIndex(d => d.date === day.date);
+  $('#meta').innerHTML = `第 ${n} 期 · Edition ${n} · 每天美东时间 <b>17:00</b> 更新 · Updated daily at 5:00 PM US Eastern`;
+  $('#idx').innerHTML = day.study.map(s => `<li><span>${esc(s.zh)}</span><a href="#s-${esc(s.id)}">${esc(s.title_zh)}</a></li>`).join('');
+  $('#main').innerHTML = `
+  <section class="band" id="politics"><div class="shead"><h2>财经时政十条</h2><p>Ten finance & politics stories</p></div>
+    ${day.note ? `<div class="note">${pair(day.note.zh, day.note.en)}</div>` : ''}
+    ${day.politics.map(story).join('')}</section>
+  <section class="band" id="science"><div class="shead"><h2>科学进展十条</h2><p>Ten science advances</p></div>
+    ${day.science.map(story).join('')}</section>
+  <section class="band" id="study"><div class="shead"><h2>今日学习</h2><p>Today's study · 讲义、回顾、练习、复习</p></div>
+    <div class="chips">${day.study.map(s => `<a href="#s-${esc(s.id)}">${esc(s.zh)} · ${esc(s.en)}</a>`).join('')}</div>
+    <div id="subjects">${day.study.map(subject).join('')}</div></section>`;
+  document.querySelectorAll('.q input').forEach(c => { c.checked = store.get('sp-done-' + c.dataset.k) === '1';
+    c.addEventListener('change', () => store.set('sp-done-' + c.dataset.k, c.checked ? '1' : '0')); });
+  if (window.renderMathInElement) renderMathInElement($('#subjects'), {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}], throwOnError:false});
+  const h = location.hash.slice(1); if (h && !h.startsWith('d')) document.getElementById(h)?.scrollIntoView();
+}
+
+async function loadDay(date){
+  $('#main').innerHTML = '<div class="empty">正在载入… Loading…</div>';
+  try { const r = await fetch(`data/days/${date}.json`); if (!r.ok) throw new Error(r.status); day = await r.json(); render(); }
+  catch(e){ $('#main').innerHTML = `<div class="empty">这一天的内容没能载入（${esc(e.message)}）。Could not load this day.</div>`; }
+}
+
+async function init(){
+  try { const r = await fetch('data/manifest.json', {cache:'no-store'}); manifest = await r.json(); }
+  catch(e){ $('#main').innerHTML = '<div class="empty">目录载入失败。Could not load the archive index.</div>'; return; }
+  const sel = $('#arch');
+  sel.innerHTML = manifest.days.map(d => `<option value="${esc(d.date)}">${esc(d.date)}</option>`).join('');
+  const h = location.hash.match(/^#d(\d{4}-\d\d-\d\d)$/);
+  const start = h && manifest.days.some(d => d.date === h[1]) ? h[1] : manifest.days[0].date;
+  sel.value = start;
+  sel.addEventListener('change', () => { location.hash = 'd' + sel.value; loadDay(sel.value); });
+  loadDay(start);
+}
+init();
+}
+</script>
+</body>
+</html>

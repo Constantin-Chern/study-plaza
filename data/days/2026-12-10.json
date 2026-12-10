@@ -1,0 +1,1327 @@
+{
+ "date": "2026-12-10",
+ "built_utc": "2026-12-10T05:56Z",
+ "note": {
+  "zh": "本期于美东时间12月10日凌晨（北京时间12月10日下午）发布，覆盖美东12月9日全天。BBC、纽约时报、路透社和联合早报的网站拒绝本站的自动抓取；若聚合来源列出了它们的原文链接，本页直接附上，其余条目使用交叉报道同一事件的可信媒体链接。从今天起，网站每24小时（北京时间约13:45）更新一次。",
+  "en": "This edition went out early on Dec. 10 US Eastern time (afternoon of Dec. 10 in Beijing) and covers the whole of Dec. 9 ET. BBC, NYT, Reuters and Lianhe Zaobao block this site's automated builder; where a news digest listed their original articles we link them directly, otherwise we link credible outlets that cross-report the same event. From today the site updates every 24 hours (around 13:45 Beijing time)."
+ },
+ "politics": [
+  {
+   "tag_zh": "央行",
+   "tag_en": "Central banks",
+   "title_zh": "美联储一致决定加息25个基点至4.00%–4.25%，点阵图预示2027年再加约50个基点",
+   "title_en": "Fed votes 12-0 to hike 25bp to 4.00%–4.25%; dots point to about 50bp more in 2027",
+   "zh": "这是美联储今年第二次加息，投票结果12比0。新点阵图中位数显示2027年还要加息约两到三次（约50个基点），年底利率中位数4.6%；2027年核心PCE通胀预测由2.3%上调至2.7%。主席沃什称压低通胀是首要任务，并说自己没有收到特朗普助手发给美联储官员要求降息的邮件，“独立不等于孤立”。特朗普随即在社交媒体上要求“降低利率”。这意味着美国高利率将持续更久，影响全球资金成本和汇率。",
+   "en": "It was the Fed's second hike this year, by a 12-0 vote. The median dot now implies two to three more hikes (about 50bp) in 2027, with rates at 4.6% at end-2027, and the 2027 core PCE forecast rose to 2.7% from 2.3%. Chair Kevin Warsh called inflation the priority and said he did not receive the email a Trump aide sent Fed officials urging cuts: 'Independent does not mean isolated.' Trump replied 'LOWER INTEREST RATES!' Higher-for-longer US rates set the cost of money worldwide.",
+   "links": [
+    {
+     "label": "Yahoo Finance live",
+     "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+    },
+    {
+     "label": "CNBC takeaways",
+     "url": "https://cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+    },
+    {
+     "label": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+    }
+   ]
+  },
+  {
+   "tag_zh": "市场",
+   "tag_en": "Markets",
+   "title_zh": "美股剧烈波动后几乎收平：标普500一度跌1.4%，芯片股帮助收复失地",
+   "title_en": "US stocks whipsaw but end flat: S&P 500 erased a 1.4% drop as chipmakers rallied",
+   "zh": "加息和偏鹰的点阵图公布后，标普500一度下跌约1.4%，最终收于7258.07点，仅涨0.99点；道指跌3.63点至50735.17点；纳指涨0.2%至24063.38点；罗素2000涨0.7%。半导体股领涨，美光大涨约11%。10年期美债收益率在4.99%附近。市场的解读是：利率更高的预期已大部分被消化，而AI芯片需求仍在支撑科技股。",
+   "en": "After the hike and the hawkish dots, the S&P 500 fell as much as about 1.4% before closing at 7,258.07, up just 0.99 points. The Dow slipped 3.63 to 50,735.17, the Nasdaq rose 0.2% to 24,063.38 and the Russell 2000 gained 0.7%. Chipmakers led, with Micron up about 11%. The 10-year Treasury yield sat near 4.99%. The read: higher rates were largely priced in, and AI chip demand is still holding up tech.",
+   "links": [
+    {
+     "label": "AP via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+    },
+    {
+     "label": "Toledo Blade (AP)",
+     "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
+    },
+    {
+     "label": "MLQ.ai",
+     "url": "https://mlq.ai/news/sp-500-ends-flat-after-fed-hike-erasing-a-14-drop-micron-jumps-11/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "美国政治",
+   "tag_en": "US politics",
+   "title_zh": "众议院以344比74通过临时拨款案，参议院“大包裹”程序投票失败，周五停摆期限逼近",
+   "title_en": "House passes stopgap 344-74 as the Senate's megabill fails; Friday shutdown deadline looms",
+   "zh": "众议院以超过三分之二多数通过临时拨款案，把政府资金延至2027年3月19日，并为军事建设/退伍军人事务和立法分支提供全年拨款。参议院试图把临时拨款与农业法案、国防授权法案捆绑的方案在程序投票中以45比50失败，争议之一是限制对伊朗进攻行动拨款的条款。参议院须在12月11日午夜前通过众议院版本，否则政府停摆；特朗普此前威胁若停摆将从欧洲撤军。",
+   "en": "The House cleared a stopgap by more than two-thirds, funding the government to March 19, 2027, with full-year bills for military construction/VA and the legislative branch. The Senate's bid to bundle the stopgap with the farm bill and the defense policy bill failed a procedural vote 45-50, partly over a provision limiting funds for offensive operations against Iran. The Senate must pass the House bill before midnight Dec. 11 to avoid a shutdown; Trump had threatened to pull troops from Europe if one happens.",
+   "links": [
+    {
+     "label": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/articles/house-passes-bill-avert-shutdown-003833080.html"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+    },
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown"
+    }
+   ]
+  },
+  {
+   "tag_zh": "中国市场",
+   "tag_en": "China markets",
+   "title_zh": "上交所召开专家座谈会，表示将推出更多稳市举措；伯恩斯坦预计中国AI资本开支年增46%",
+   "title_en": "Shanghai exchange promises more market-stabilizing steps; Bernstein sees China AI capex growing 46% a year",
+   "zh": "上海证券交易所12月9日召开专家座谈会，称将在现有措施基础上推出更多稳定市场的举措；当日多家上市公司公告股东增持计划。债券ETF规模在连续九个交易日低于1万亿元后重回万亿以上，近一周净流入近225亿元。伯恩斯坦预计2025–2030年中国AI资本开支年复合增速46%，高于美国的29%，并给予中芯国际、北方华创、寒武纪等6只芯片股“跑赢大市”评级。量子科技概念股连续涨停，显示题材炒作仍然活跃。",
+   "en": "The Shanghai Stock Exchange held an expert symposium on Dec. 9 and said it will add market-stabilizing measures on top of existing ones; several listed firms announced insider share purchases. Bond ETF assets climbed back above 1 trillion yuan after nine sessions below, with nearly 22.5 billion yuan of net inflows in a week. Bernstein forecasts China's AI capex to grow 46% a year in 2025–2030 versus 29% in the US and rated six chip stocks, including SMIC, Naura and Cambricon, outperform. Quantum-tech names hit repeated limit-ups, a sign of hot thematic trading.",
+   "links": [
+    {
+     "label": "新浪财经 要闻速递",
+     "url": "https://finance.sina.com.cn/headline/2026-12-10/doc-inkcqver6057174.shtml"
+    },
+    {
+     "label": "四大证券报头版摘要",
+     "url": "https://finance.sina.com.cn/stock/y/2026-12-10/doc-inkcqznr3693941.shtml"
+    }
+   ]
+  },
+  {
+   "tag_zh": "中东政治",
+   "tag_en": "Middle East politics",
+   "title_zh": "以色列议会周四对艾森科特新政府进行信任投票，内塔尼亚胡可能下台",
+   "title_en": "Knesset holds confidence vote Thursday on Eisenkot's government, which could end Netanyahu's tenure",
+   "zh": "前总参谋长、反对派领袖艾森科特组建了26名部长的新政府，信任投票定于以色列时间周四17:30。他没有61席多数，预计可得约54席，靠阿拉伯政党支持形成少数政府。利伯曼任国防部长、拉皮德任外长、戈兰任国家安全部长，极端正统派联合托拉犹太教党也加入。内塔尼亚胡目前是看守总理，号召支持者抗议。若投票通过，以色列在加沙、约旦河西岸和对伊朗政策上可能转向。",
+   "en": "Former army chief and opposition leader Gadi Eisenkot has formed a 26-minister government; the confidence vote is set for 5:30 p.m. Thursday Israel time. Lacking 61 seats, he may reach about 54, enough for a minority government backed by Arab-led parties. Avigdor Lieberman would be defense minister, Yair Lapid foreign minister and Yair Golan internal security minister, and ultra-Orthodox UTJ joins. Netanyahu, now caretaker, has called for protests. A win could shift Israel's course on Gaza, the West Bank and Iran.",
+   "links": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    },
+    {
+     "label": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/knesset-confidence-vote-on-eisenkot-government-moved-to-530-p-m-on-thursday/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "欧洲政治",
+   "tag_en": "European politics",
+   "title_zh": "法国总理勒科尔尼动用49.3条款强推社保预算，周五面临不信任投票",
+   "title_en": "French PM Lecornu forces through the welfare budget with Article 49.3 and faces a no-confidence vote Friday",
+   "zh": "勒科尔尼绕过国民议会表决，强行通过2027年社保预算的一部分，目标是把社保赤字从2026年预计的218亿欧元降到140亿欧元。社会党以及“不屈法国”、绿党和共产党分别提出不信任动议，首场辩论预计12月11日（周五）进行，推翻政府需要577席中的289票，国民联盟的态度是关键。2024年12月巴尼耶政府正是因同样操作倒台；法国国债市场再次出现波动。",
+   "en": "Lecornu bypassed a National Assembly vote to pass part of the 2027 social security budget, which aims to cut the welfare deficit to 14 billion euros from an expected 21.8 billion in 2026. The Socialists, and jointly France Unbowed, the Greens and the Communists, filed censure motions; the first debate is expected Friday, Dec. 11, and toppling the government needs 289 of 577 votes, so the National Rally decides. Michel Barnier's government fell the same way in December 2024, and French bonds are wobbling again.",
+   "links": [
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/french-premier-bypasses-social-security-bill-vote-risks-ouster"
+    },
+    {
+     "label": "Rio Times",
+     "url": "https://www.riotimesonline.com/france-lecornu-49-3-social-security-budget-2027-no-confidence"
+    },
+    {
+     "label": "CNBC (bonds)",
+     "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "亚洲经济",
+   "tag_en": "Asia economy",
+   "title_zh": "韩国三季度GDP上修至环比1.1%，名义GDP同比大增29.7%，创1979年以来最快",
+   "title_en": "South Korea revises Q3 GDP up to 1.1% q/q; nominal GDP up 29.7% y/y, fastest since 1979",
+   "zh": "韩国央行12月9日公布，三季度实际GDP环比增长1.1%，比初值高0.1个百分点；名义GDP同比增长29.7%，为1979年二季度以来最大增幅。半导体再次是主引擎：出口增长2.9%，设备投资增长4.6%，主要是芯片制造设备。但民间消费下降0.2%，是四年多来最弱，原因包括汽车罢工和股市回调。这说明AI芯片繁荣正在推高韩国经济，但内需仍然疲弱。",
+   "en": "The Bank of Korea said on Dec. 9 that Q3 real GDP grew 1.1% q/q, 0.1 point above the first estimate, while nominal GDP jumped 29.7% y/y, the most since Q2 1979. Chips again led: exports rose 2.9% and facility investment 4.6%, mostly chipmaking equipment. Private consumption fell 0.2%, the weakest in over four years, hit by auto strikes and a stock correction. The AI chip boom is lifting Korea's economy while domestic demand lags.",
+   "links": [
+    {
+     "label": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10964302"
+    }
+   ]
+  },
+  {
+   "tag_zh": "东亚政治",
+   "tag_en": "East Asia politics",
+   "title_zh": "韩国执政党提出弹劾大法院院长曹喜大的动议，史上首次",
+   "title_en": "South Korea's ruling party files a motion to impeach the chief justice, a first",
+   "zh": "共同民主党与几个小党12月9日联合提出弹劾大法院院长曹喜大的动议，指责他在2024年12月尹锡悦戒严期间不作为、仓促审理涉及李在明总统的选举法案件、拒绝在国会宣誓作证等。若国会过半数通过，曹喜大将停职，等待宪法法院裁决，这将是韩国首次弹劾大法院院长。反对党称这违反三权分立，联合国特别报告员也表示担忧。",
+   "en": "The Democratic Party and several smaller parties filed a motion on Dec. 9 to impeach Chief Justice Jo Hee-de, accusing him of inaction during Yoon Suk-yeol's December 2024 martial-law bid, rushing an election-law case against President Lee Jae Myung and refusing to testify under oath. If a majority passes it, Jo is suspended pending a Constitutional Court ruling, the first such impeachment in Korean history. The opposition calls it an attack on the separation of powers, and a UN special rapporteur voiced alarm.",
+   "links": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice"
+    }
+   ]
+  },
+  {
+   "tag_zh": "中东",
+   "tag_en": "Middle East",
+   "title_zh": "黎巴嫩真主党支持者发起全国“罢市”，封锁贝鲁特机场公路，抗议炸药案移交司法委员会",
+   "title_en": "Hezbollah supporters stage a nationwide shutdown, blocking Beirut's airport road over an explosives case",
+   "zh": "黎巴嫩总统奥恩把10月在检查站查获约半吨据称属于真主党的炸药一案移交最高级别的司法委员会调查，并称“没有回头路”。真主党副领导人卡西姆称这场对抗关乎“存亡”。支持者用燃烧轮胎封锁贝鲁特和贝卡谷地主要道路，包括机场高速；当局称多日抗议已致115名以上安全人员受伤。这是政府去年承诺解除真主党武装以来，该组织最大规模的动员。",
+   "en": "President Joseph Aoun referred a case over about half a tonne of explosives, allegedly Hezbollah's, seized at a checkpoint in October to the Judicial Council, the highest level of scrutiny, saying 'there is no going back.' Deputy leader Naim Qassem called the standoff 'existential.' Supporters blocked major roads in Beirut and the Bekaa Valley, including the airport highway, with burning tyres; more than 115 security personnel have been hurt in days of protests. It is the group's biggest mobilization since the state pledged to disarm it.",
+   "links": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown"
+    }
+   ]
+  },
+  {
+   "tag_zh": "科技监管",
+   "tag_en": "Tech regulation",
+   "title_zh": "欧盟普通法院驳回Meta诉讼，维持禁止其以“合同必要性”为由做定向广告的决定",
+   "title_en": "EU General Court rejects Meta's challenge to the ban on behavioural ads without consent",
+   "zh": "欧盟普通法院（案号T-8/24）裁定，欧洲数据保护委员会2023年的紧急决定合法：Meta的个性化广告既不是履行合同所“必需”，也不能以“正当利益”为由进行，且处理规模大、侵入性强，紧急干预合理。Meta已改为“同意或付费订阅”模式，并表示失望、考虑向欧盟法院上诉。这一判决加强了欧盟数据监管机构直接干预大型平台的权力。",
+   "en": "The EU General Court (case T-8/24) upheld the European Data Protection Board's 2023 urgent decision: Meta's personalised ads were neither necessary to perform its contract nor justified by legitimate interest, and the scale and intrusiveness of the processing warranted urgent action. Meta, which has since moved to consent and paid-subscription models, said it was disappointed and may appeal to the Court of Justice. The ruling strengthens EU regulators' power to step in directly against big platforms.",
+   "links": [
+    {
+     "label": "Investing.com (Reuters)",
+     "url": "https://www.investing.com/news/stock-market-news/eu-court-dismisses-meta-challenge-against-eu-ban-on-targeted-advertising-5075632"
+    }
+   ]
+  }
+ ],
+ "science": [
+  {
+   "tag_zh": "数学物理（未经同行评审）",
+   "tag_en": "Mathematical physics (not peer reviewed)",
+   "title_zh": "AI参与的两项证明部分构造了杨-米尔斯场，但未解决“质量间隙”千禧年难题",
+   "title_en": "Two AI-assisted proofs partly construct the Yang–Mills field, but not the mass gap",
+   "zh": "Quanta 12月9日报道：OpenAI内部模型给出的证明（由独立物理学家委员会以Lean代码公开），以及西北大学Sussman与Anthropic的Alpöge主要借助Claude写成的约1400页证明，都严格构造了杨-米尔斯场在短距离上的行为：格点间距趋于零时统计量收敛到唯一值。两者都没有证明长距离的唯一性，也没有触及质量间隙，因此克雷千禧年问题仍未解决。证明极长且难读，尚未经过同行评审。",
+   "en": "Quanta reported Dec. 9 that two efforts, a proof by an internal OpenAI model (released as Lean code by an independent physicist committee) and a roughly 1,400-page proof by Ethan Sussman (Northwestern) and Levent Alpöge (Anthropic) written largely with Claude, rigorously construct the Yang–Mills field at short distances: measurements converge to unique values as the lattice spacing shrinks. Neither shows long-distance uniqueness or touches the mass gap, so the Clay problem stays open. The proofs are huge, hard to read and not yet peer reviewed.",
+   "links": [
+    {
+     "label": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "光学",
+   "tag_en": "Optics",
+   "title_zh": "Science：首次观测到光的“时间反射”",
+   "title_en": "Science: light's 'time reflection' observed for the first time",
+   "zh": "以色列理工学院Segev团队用约8飞秒的激光闪光，在7飞秒内把3微米掺铟氧化镉薄膜的折射率改变0.6以上，形成一个“时间边界”，使正在穿过薄膜的红外光有一部分沿原路反向传播并改变颜色。这一近70年前的预言此前只在微波电路中实现。反射功率只有入射的约千万分之一，并不能把信息送回过去，但为超快光开关等器件提供了新思路。",
+   "en": "Mordechai Segev's team at the Technion used an ~8-femtosecond laser flash to change the refractive index of a 3-micrometre indium-doped cadmium oxide film by more than 0.6 within 7 fs, creating a 'time boundary' that sent part of an infrared pulse back along its path with a shifted colour. Predicted nearly 70 years ago, the effect had only been seen with microwaves. The reflected power is about a ten-millionth of the input and sends no information into the past, but it points to new ultrafast optical devices.",
+   "links": [
+    {
+     "label": "DOI 10.1126/science.aek6411",
+     "url": "https://doi.org/10.1126/science.aek6411"
+    },
+    {
+     "label": "arXiv:2605.15632",
+     "url": "https://arxiv.org/abs/2605.15632"
+    },
+    {
+     "label": "ScienceAlert",
+     "url": "https://www.sciencealert.com/for-the-first-time-physicists-have-observed-light-reflecting-backward-in-time"
+    }
+   ]
+  },
+  {
+   "tag_zh": "考古学",
+   "tag_en": "Archaeology",
+   "title_zh": "Science：4.2万年前人类就带着活沙袋鼠跨海100多公里",
+   "title_en": "Science: 42,000 years ago people ferried live wallabies across 100+ km of open sea",
+   "zh": "澳大利亚国立大学等团队在印尼塔宁巴尔群岛Fordata岛的岩棚中发现敏捷沙袋鼠和丛林袋鼠属的骨骼，年代约4.2万年前，与岛上最早的人类活动层位一致。这两种动物原本只分布在澳洲-新几内亚，研究认为是人类有意运来、足以建立繁殖种群。这把人类海上运输动物的最早证据提前了约2万年，也说明人群曾从萨胡尔大陆向西迁回印尼东部。",
+   "en": "A team led by the Australian National University found bones of agile wallabies and pademelons in a rock shelter on Fordata in Indonesia's Tanimbar Islands, dated to about 42,000 years ago, matching the earliest human occupation. Both are native to Australia–New Guinea, so the authors argue people deliberately carried enough live animals to found breeding populations. That pushes back the earliest evidence of animal transport by sea by about 20,000 years and shows people moved west from Sahul as well as east.",
+   "links": [
+    {
+     "label": "DOI 10.1126/science.aeh5214",
+     "url": "https://doi.org/10.1126/science.aeh5214"
+    },
+    {
+     "label": "Scimex (AusSMC)",
+     "url": "https://www.scimex.org/newsfeed/wallabies-the-first-animals-humans-carried-across-the-sea-42-000-years-ago"
+    },
+    {
+     "label": "Science News",
+     "url": "https://sciencenews.org/article/earliest-animal-transport-wallabies-sea"
+    }
+   ]
+  },
+  {
+   "tag_zh": "神经发育",
+   "tag_en": "Neurodevelopment",
+   "title_zh": "Science：幼年鱿鱼的大部分脑神经元在脑外的“神经泉”器官中产生",
+   "title_en": "Science: most neurons of baby squid brains are born outside the brain, in 'neural fountains'",
+   "zh": "约翰斯·霍普金斯大学Goff与哈佛大学Albertin团队发现，刚孵化的短尾鱿鱼大脑中多数新神经元来自中枢神经系统之外一个此前很少研究的“前室器官”，再分两股迁入脑上部和视叶。单侧切除该器官，相应脑区的神经发生就停止。作者把这类结构命名为“神经泉”，并建立了800多个头足类神经发育基因的研究平台。这为理解章鱼、鱿鱼如何独立进化出大脑提供了新线索。",
+   "en": "Loyal Goff (Johns Hopkins) and Caroline Albertin (Harvard) found that most new neurons in hatchling bobtail squid brains come from the anterior chamber organ, a little-studied structure outside the central nervous system, and stream into the supraesophageal mass and optic lobes. Removing the organ on one side stopped neurogenesis in those regions. The authors call such sites 'neural fountains' and built a resource of 800+ cephalopod neurodevelopment genes, a clue to how cephalopods evolved big brains independently.",
+   "links": [
+    {
+     "label": "Johns Hopkins Medicine",
+     "url": "https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/12/scientists-discover-a-new-organ-that-supports-rapid-brain-growth-in-squid"
+    },
+    {
+     "label": "Live Science",
+     "url": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds"
+    }
+   ]
+  },
+  {
+   "tag_zh": "量子模拟",
+   "tag_en": "Quantum simulation",
+   "title_zh": "PRL：囚禁离子实验演示“类时Unruh效应”",
+   "title_en": "PRL: trapped-ion experiment demonstrates the timelike Unruh effect",
+   "zh": "Unruh效应指加速运动的观察者会把真空看成有温度的热浴，但所需加速度在实验室中无法达到。“类时”版本预言：静止但与场的耦合随时间按特定方式变化的探测器也会有同样的热响应。罗毅恒等人用离子的两能级内态作探测器、离子振动模作“场”，观测到与Unruh效应一致的热激发和发射。论文入选PRL编辑推荐和Physics专题，为在实验室检验量子真空提供了平台。",
+   "en": "The Unruh effect says an accelerating observer sees the vacuum as a warm thermal bath, but the needed accelerations are unreachable. Its 'timelike' version predicts the same thermal response for a stationary detector whose coupling to the field changes in time in a specific way. Luo, Lin and colleagues used an ion's two-level internal state as the detector and its vibrational mode as the field, and saw excitation and emission consistent with Unruh-like thermality. An Editors' Suggestion featured in Physics, it gives a lab handle on quantum-vacuum physics.",
+   "links": [
+    {
+     "label": "DOI 10.1103/fckc-3kbv",
+     "url": "https://doi.org/10.1103/fckc-3kbv"
+    },
+    {
+     "label": "arXiv:2510.24163",
+     "url": "https://arxiv.org/abs/2510.24163"
+    }
+   ]
+  },
+  {
+   "tag_zh": "精密测量",
+   "tag_en": "Precision measurement",
+   "title_zh": "PRL：中国科大团队实现连续运行30小时的固态钍-229核钟",
+   "title_en": "PRL: USTC team runs a solid-state thorium-229 nuclear clock for 30 hours",
+   "zh": "潘建伟、陈宇翱等与维也纳工业大学合作，用148.4纳米连续波真空紫外激光照射掺钍-229的氟化钙晶体，并把激光频率锁定到核跃迁谱线上，连续锁定30小时，频率约2020太赫兹。相对频率不稳定度在1万秒时约为1.24×10⁻¹³。核钟受外界电磁干扰小，未来可能比原子钟更稳定，也可用于检验基本常数是否随时间变化。论文入选PRL编辑推荐。",
+   "en": "Jian-Wei Pan, Yu-Ao Chen and colleagues, with TU Wien, locked a 148.4 nm continuous-wave VUV laser to a nuclear transition in thorium-229-doped calcium fluoride and held the lock for 30 hours at about 2,020 THz. Fractional instability reached about 1.24×10⁻¹³ at 10,000 s. Nuclei are shielded from stray fields, so nuclear clocks may one day beat atomic clocks and test whether fundamental constants drift. An Editors' Suggestion in PRL.",
+   "links": [
+    {
+     "label": "DOI 10.1103/kpbs-7d6l",
+     "url": "https://doi.org/10.1103/kpbs-7d6l"
+    },
+    {
+     "label": "arXiv:2610.10056",
+     "url": "https://arxiv.org/abs/2610.10056"
+    }
+   ]
+  },
+  {
+   "tag_zh": "流体物理",
+   "tag_en": "Fluid physics",
+   "title_zh": "PRL：量子湍流中能量可从大尺度“跳”到极小尺度",
+   "title_en": "PRL: in quantum turbulence, energy can jump straight from large to tiny scales",
+   "zh": "经典湍流中能量按柯尔莫哥洛夫级串一步步从大涡传到小涡。法国格勒诺布尔团队（Bes、Balarac、Polanco）结合理论和数值模拟发现，在零温超流体中，量子涡线与大尺度速度梯度对齐时，能量会直接从大尺度传到远小于涡间距的尺度，绕过局部级串，使能谱变陡。机制类似经典湍流中的涡拉伸，与超流氦-4实验相关。",
+   "en": "In classical turbulence, energy cascades step by step from big eddies to small ones (Kolmogorov). Bes, Balarac and Polanco in Grenoble combined theory and simulations of zero-temperature superfluids and found that when quantum vortices align with large-scale velocity gradients, energy jumps directly to scales far below the vortex spacing, bypassing the local cascade and steepening the spectrum. The mechanism echoes vortex stretching and bears on superfluid helium-4 experiments.",
+   "links": [
+    {
+     "label": "DOI 10.1103/bfg4-qq4w",
+     "url": "https://doi.org/10.1103/bfg4-qq4w"
+    },
+    {
+     "label": "arXiv:2603.21979",
+     "url": "https://arxiv.org/abs/2603.21979"
+    }
+   ]
+  },
+  {
+   "tag_zh": "公共卫生",
+   "tag_en": "Public health",
+   "title_zh": "JAMA：9–10岁开始接种HPV疫苗，完成全程的年龄提前约1年",
+   "title_en": "JAMA: starting HPV vaccination at 9–10 gets kids fully vaccinated about a year earlier",
+   "zh": "一项涉及31家诊所、62,246名儿童的整群随机试验（加州和科罗拉多州）比较两种政策：建议9–10岁开始接种与建议11–12岁开始接种。前者完成两剂的中位年龄为12.2岁，后者为13.3岁，相差1.1岁（校正风险比2.37）。HPV疫苗在初次感染前接种效果最好，提早完成可减少日后宫颈癌等HPV相关癌症。试验衡量的是接种完成情况，不是癌症结局。",
+   "en": "A cluster-randomized trial in 31 practices with 62,246 children in California and Colorado compared recommending HPV vaccination at 9–10 versus 11–12. Median age at completing the two-dose series was 12.2 versus 13.3 years, 1.1 years earlier (adjusted HR 2.37). The vaccine works best before any exposure, so earlier completion should cut later cervical and other HPV cancers. The trial measured vaccine completion, not cancer outcomes.",
+   "links": [
+    {
+     "label": "JAMA",
+     "url": "https://jamanetwork.com/journals/jama/fullarticle/2857548"
+    },
+    {
+     "label": "Science News",
+     "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention"
+    }
+   ]
+  },
+  {
+   "tag_zh": "传染病",
+   "tag_en": "Infectious disease",
+   "title_zh": "柳叶刀子刊：2023年全球登革热约3750万例症状感染、5.27万人死亡",
+   "title_en": "Lancet journal: dengue caused ~37.5 million symptomatic infections and 52,700 deaths in 2023",
+   "zh": "华盛顿大学IHME团队的全球疾病负担分析显示，1990–2023年登革热年感染数增长约1200%，2023年约3750万例症状感染、约200万重症、5.27万人死亡，拉美和加勒比占70%以上。作者把扩散归因于气候变暖和城市化，因为埃及伊蚊在温暖和小积水中繁殖。共同通讯作者Reiner称登革热是“唯一越来越严重的传染病”，美国本地感染病例也在增加。",
+   "en": "An IHME (University of Washington) Global Burden of Disease analysis finds annual dengue infections rose about 1,200% from 1990 to 2023; in 2023 there were roughly 37.5 million symptomatic infections, 2 million severe cases and 52,700 deaths, over 70% in Latin America and the Caribbean. The authors tie the spread to warming and urbanization, since Aedes aegypti thrives in heat and small pools of water. Co-senior author Robert Reiner called dengue 'the only infectious disease that's getting worse over time.'",
+   "links": [
+    {
+     "label": "STAT News",
+     "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "天文学",
+   "tag_en": "Astronomy",
+   "title_zh": "NASA公布罗曼太空望远镜首批图像：单张银心图像达100亿像素",
+   "title_en": "NASA releases the Roman Space Telescope's first images, including a 10-gigapixel Galactic Center",
+   "zh": "NASA于12月7日公布南希·格雷斯·罗曼太空望远镜首批图像：船底座星云约250万颗恒星（13亿像素）、银河系中心约3亿颗恒星（100亿像素）、阿贝尔3128星系团、猎户座星云等，并用日冕仪挡住船底座β星的光演示直接成像行星。罗曼在部分波段清晰度与哈勃相当，但单次视场约大100倍，巡天速度快100–1500倍。科学观测预计2027年初开始，将研究暗能量和系外行星。",
+   "en": "On Dec. 7 NASA unveiled the Nancy Grace Roman Space Telescope's first images: about 2.5 million stars in the Carina Nebula (1.3 gigapixels), roughly 300 million stars at the Galactic Center (10 gigapixels), the Abell 3128 cluster and the Orion Nebula, plus a coronagraph test blocking Beta Carinae to show direct planet imaging. Roman matches Hubble's sharpness at some wavelengths with about 100 times the field of view, surveying 100–1,500 times faster. Science operations start in early 2027, targeting dark energy and exoplanets.",
+   "links": [
+    {
+     "label": "NASA",
+     "url": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
+    },
+    {
+     "label": "The Planetary Society",
+     "url": "https://planetary.org/articles/the-first-images-from-the-roman-space-telescope"
+    },
+    {
+     "label": "National Geographic",
+     "url": "https://www.nationalgeographic.com/science/article/nasa-nancy-grace-roman-space-telescope-first-images"
+    }
+   ]
+  }
+ ],
+ "study": [
+  {
+   "id": "calc",
+   "zh": "微积分",
+   "en": "Calculus",
+   "refs": "MIT 18.01/18.02 · Stanford Math 19–21, 51 · Strang《Calculus》(MIT OCW 免费) · Stewart《Calculus》 · Apostol《Calculus》(进阶)",
+   "lesson_no": 3,
+   "total": 36,
+   "lesson": 2,
+   "title_zh": "极限的ε-δ定义与夹逼定理",
+   "title_en": "ε-δ definition and squeeze theorem",
+   "reading": "Stewart §2.3 (squeeze) & §2.4 (precise definition) · Strang, Calculus §2.6 · MIT 18.01 Lecture 2–3 · Apostol §3.3 (进阶)",
+   "lecture": [
+    [
+     "h",
+     "1. 为什么需要精确定义",
+     "1. Why we need a precise definition"
+    ],
+    [
+     "p",
+     "“$x$ 接近 $a$ 时 $f(x)$ 接近 $L$”是直觉，但“接近”到底多近？柯西和魏尔斯特拉斯把它变成一场挑战游戏：对手给出任意小的误差 $\\varepsilon>0$，你必须找到一个范围 $\\delta>0$，使 $x$ 落在这个范围内时 $f(x)$ 与 $L$ 的距离小于 $\\varepsilon$。",
+     "'$f(x)$ gets close to $L$ as $x$ gets close to $a$' is intuition, but how close is close? Cauchy and Weierstrass turned it into a challenge game: an opponent names any tolerance $\\varepsilon>0$, and you must produce a range $\\delta>0$ such that whenever $x$ is within $\\delta$ of $a$, $f(x)$ is within $\\varepsilon$ of $L$."
+    ],
+    [
+     "m",
+     "\\lim_{x\\to a}f(x)=L\\iff \\forall\\varepsilon>0\\ \\exists\\delta>0:\\ 0<|x-a|<\\delta\\Rightarrow|f(x)-L|<\\varepsilon"
+    ],
+    [
+     "p",
+     "注意 $0<|x-a|$：我们从不看 $x=a$ 本身，这与上一课“极限只看附近”一致。$\\delta$ 通常依赖于 $\\varepsilon$：误差要求越严，范围就越小。",
+     "Note $0<|x-a|$: we never look at $x=a$ itself, matching last lesson's 'a limit looks near the point'. $\\delta$ usually depends on $\\varepsilon$: the tighter the tolerance, the smaller the range."
+    ],
+    [
+     "h",
+     "2. 例题：线性函数",
+     "2. Worked example: a linear function"
+    ],
+    [
+     "p",
+     "证明 $\\lim_{x\\to2}(3x-1)=5$。<b>草稿</b>：要 $|(3x-1)-5|=3|x-2|<\\varepsilon$，即 $|x-2|<\\varepsilon/3$。<b>正式证明</b>：任给 $\\varepsilon>0$，取 $\\delta=\\varepsilon/3$。若 $0<|x-2|<\\delta$，则 $|(3x-1)-5|=3|x-2|<3\\delta=\\varepsilon$。证毕。",
+     "Prove $\\lim_{x\\to2}(3x-1)=5$. <b>Scratch work</b>: we need $|(3x-1)-5|=3|x-2|<\\varepsilon$, i.e. $|x-2|<\\varepsilon/3$. <b>Proof</b>: given $\\varepsilon>0$, let $\\delta=\\varepsilon/3$. If $0<|x-2|<\\delta$ then $|(3x-1)-5|=3|x-2|<3\\delta=\\varepsilon$. Done."
+    ],
+    [
+     "h",
+     "3. 例题：二次函数（先限制 δ ≤ 1）",
+     "3. Worked example: a quadratic (first cap δ ≤ 1)"
+    ],
+    [
+     "p",
+     "证明 $\\lim_{x\\to3}x^2=9$。$|x^2-9|=|x-3|\\,|x+3|$。先要求 $\\delta\\le1$，则 $2<x<4$，于是 $|x+3|<7$，$|x^2-9|<7|x-3|$。所以取 $\\delta=\\min(1,\\varepsilon/7)$ 即可。这个“先把麻烦因子控制住”的技巧非常常用。",
+     "Prove $\\lim_{x\\to3}x^2=9$. $|x^2-9|=|x-3|\\,|x+3|$. First require $\\delta\\le1$, so $2<x<4$ and $|x+3|<7$, giving $|x^2-9|<7|x-3|$. So $\\delta=\\min(1,\\varepsilon/7)$ works. 'First tame the troublesome factor' is a standard trick."
+    ],
+    [
+     "h",
+     "4. 夹逼定理",
+     "4. The squeeze theorem"
+    ],
+    [
+     "p",
+     "若在 $a$ 附近（$x\\neq a$）有 $g(x)\\le f(x)\\le h(x)$，且 $\\lim_{x\\to a}g(x)=\\lim_{x\\to a}h(x)=L$，则 $\\lim_{x\\to a}f(x)=L$。例：因为 $-1\\le\\sin(1/x)\\le1$，所以 $-x^2\\le x^2\\sin(1/x)\\le x^2$，两边都趋于 0，故 $\\lim_{x\\to0}x^2\\sin(1/x)=0$。",
+     "If $g(x)\\le f(x)\\le h(x)$ near $a$ (for $x\\neq a$) and $\\lim_{x\\to a}g(x)=\\lim_{x\\to a}h(x)=L$, then $\\lim_{x\\to a}f(x)=L$. Example: since $-1\\le\\sin(1/x)\\le1$, we have $-x^2\\le x^2\\sin(1/x)\\le x^2$, and both bounds tend to 0, so $\\lim_{x\\to0}x^2\\sin(1/x)=0$."
+    ],
+    [
+     "p",
+     "最重要的应用（$x$ 用弧度）：由单位圆面积比较，$0<|x|<\\pi/2$ 时 $\\cos x\\le\\frac{\\sin x}{x}\\le1$。当 $x\\to0$，$\\cos x\\to1$，所以",
+     "The most important application ($x$ in radians): comparing areas in the unit circle gives $\\cos x\\le\\frac{\\sin x}{x}\\le1$ for $0<|x|<\\pi/2$. As $x\\to0$, $\\cos x\\to1$, so"
+    ],
+    [
+     "m",
+     "\\lim_{x\\to0}\\frac{\\sin x}{x}=1"
+    ],
+    [
+     "key",
+     "核心思想：ε-δ 定义把“接近”变成可验证的不等式；证明时先在草稿上解出 δ，再正式写出。夹逼定理让我们用简单的上下界求出难算的极限。",
+     "Key idea: the ε-δ definition turns 'close' into checkable inequalities; solve for δ on scratch paper, then write the proof. The squeeze theorem pins a hard limit between two easy ones."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第1–2课回顾：割线斜率 $\\frac{f(a+h)-f(a)}{h}$ 在 $h\\to0$ 时给出导数 $f'(a)$。极限只看 $x\\neq a$ 附近；多项式和分母不为 0 的有理函数可直接代入；$0/0$ 型先因式分解或有理化；左右极限都存在且相等时双侧极限才存在。极限法则：和、差、积、商（分母极限非 0）的极限等于极限的和、差、积、商。",
+     "Lessons 1–2 recap: the secant slope $\\frac{f(a+h)-f(a)}{h}$ tends to $f'(a)$ as $h\\to0$. A limit looks only at $x\\neq a$ nearby; polynomials, and rational functions with nonzero denominator, allow direct substitution; for $0/0$ factor or rationalize first; the two-sided limit exists only if both one-sided limits exist and agree. Limit laws: limits of sums, differences, products and quotients (nonzero denominator limit) are the sums, differences, products and quotients of the limits."
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "对 $\\lim_{x\\to2}(4x+1)=9$，当 $\\varepsilon=0.02$ 时，最大可以取多大的 $\\delta$？",
+     "q_en": "For $\\lim_{x\\to2}(4x+1)=9$ with $\\varepsilon=0.02$, what is the largest $\\delta$ that works?",
+     "a_zh": "$|(4x+1)-9|=4|x-2|<0.02$ 等价于 $|x-2|<0.005$，所以 $\\delta=0.005$（或更小）。",
+     "a_en": "$|(4x+1)-9|=4|x-2|<0.02$ is equivalent to $|x-2|<0.005$, so $\\delta=0.005$ (or anything smaller)."
+    },
+    {
+     "q_zh": "用 ε-δ 定义证明 $\\lim_{x\\to-1}(5-2x)=7$。",
+     "q_en": "Use the ε-δ definition to prove $\\lim_{x\\to-1}(5-2x)=7$.",
+     "a_zh": "任给 $\\varepsilon>0$，取 $\\delta=\\varepsilon/2$。若 $0<|x+1|<\\delta$，则 $|(5-2x)-7|=|-2x-2|=2|x+1|<2\\delta=\\varepsilon$。",
+     "a_en": "Given $\\varepsilon>0$, let $\\delta=\\varepsilon/2$. If $0<|x+1|<\\delta$ then $|(5-2x)-7|=|-2x-2|=2|x+1|<2\\delta=\\varepsilon$."
+    },
+    {
+     "q_zh": "用夹逼定理求 $\\lim_{x\\to0}x\\cos(1/x^2)$。（已知对一切实数 $t$，$-1\\le\\cos t\\le1$。）",
+     "q_en": "Use the squeeze theorem to find $\\lim_{x\\to0}x\\cos(1/x^2)$. (Given: $-1\\le\\cos t\\le1$ for every real $t$.)",
+     "a_zh": "$|x\\cos(1/x^2)|\\le|x|$，即 $-|x|\\le x\\cos(1/x^2)\\le|x|$。两边趋于 0，所以极限为 0。",
+     "a_en": "$|x\\cos(1/x^2)|\\le|x|$, i.e. $-|x|\\le x\\cos(1/x^2)\\le|x|$. Both bounds tend to 0, so the limit is 0."
+    },
+    {
+     "q_zh": "（较难）(a) 用“先限制 $\\delta\\le1$”的技巧，为 $\\lim_{x\\to2}x^2=4$ 找到一个可行的 $\\delta$（用 $\\varepsilon$ 表示）。(b) 已知 $\\lim_{x\\to0}\\frac{\\sin x}{x}=1$（$x$ 为弧度），求 $\\lim_{x\\to0}\\frac{\\sin 5x}{3x}$。",
+     "q_en": "(Harder) (a) Using the 'first cap $\\delta\\le1$' trick, find a $\\delta$ (in terms of $\\varepsilon$) that works for $\\lim_{x\\to2}x^2=4$. (b) Given $\\lim_{x\\to0}\\frac{\\sin x}{x}=1$ ($x$ in radians), find $\\lim_{x\\to0}\\frac{\\sin 5x}{3x}$.",
+     "a_zh": "(a) $|x^2-4|=|x-2|\\,|x+2|$。若 $\\delta\\le1$，则 $1<x<3$，$|x+2|<5$，所以 $|x^2-4|<5|x-2|$。取 $\\delta=\\min(1,\\varepsilon/5)$。(b) $\\frac{\\sin5x}{3x}=\\frac53\\cdot\\frac{\\sin5x}{5x}$；令 $u=5x\\to0$，得 $\\frac53\\cdot1=\\frac53$。",
+     "a_en": "(a) $|x^2-4|=|x-2|\\,|x+2|$. If $\\delta\\le1$ then $1<x<3$, so $|x+2|<5$ and $|x^2-4|<5|x-2|$. Take $\\delta=\\min(1,\\varepsilon/5)$. (b) $\\frac{\\sin5x}{3x}=\\frac53\\cdot\\frac{\\sin5x}{5x}$; with $u=5x\\to0$ this gives $\\frac53\\cdot1=\\frac53$."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "求 $\\lim_{x\\to4}\\frac{x^2-16}{x-4}$。",
+     "q_en": "Find $\\lim_{x\\to4}\\frac{x^2-16}{x-4}$.",
+     "a_zh": "$x\\neq4$ 时等于 $x+4$，极限为 8。",
+     "a_en": "For $x\\neq4$ it equals $x+4$, so the limit is 8.",
+     "from_zh": "第2课：极限的直觉与运算法则",
+     "from_en": "Lesson 2: Limits: intuition and limit laws"
+    },
+    {
+     "q_zh": "$f(x)=1/x$。用差商求 $f'(2)$，并写出 $x=2$ 处的切线方程。",
+     "q_en": "$f(x)=1/x$. Use the difference quotient to find $f'(2)$ and the tangent line at $x=2$.",
+     "a_zh": "$\\frac{\\frac1{2+h}-\\frac12}{h}=\\frac{-1}{2(2+h)}\\to-\\frac14$。切线：$y-\\tfrac12=-\\tfrac14(x-2)$，即 $y=-\\tfrac14x+1$。",
+     "a_en": "$\\frac{\\frac1{2+h}-\\frac12}{h}=\\frac{-1}{2(2+h)}\\to-\\frac14$. Tangent: $y-\\tfrac12=-\\tfrac14(x-2)$, i.e. $y=-\\tfrac14x+1$.",
+     "from_zh": "第1课：函数与变化率",
+     "from_en": "Lesson 1: Functions and rates of change"
+    },
+    {
+     "q_zh": "解不等式 $|2x-3|<5$。",
+     "q_en": "Solve the inequality $|2x-3|<5$.",
+     "a_zh": "$-5<2x-3<5$，$-1<x<4$。",
+     "a_en": "$-5<2x-3<5$, so $-1<x<4$.",
+     "from_zh": "高中基础",
+     "from_en": "High-school foundations"
+    }
+   ]
+  },
+  {
+   "id": "linalg",
+   "zh": "线性代数",
+   "en": "Linear Algebra",
+   "refs": "MIT 18.06 (Gilbert Strang) · Stanford Math 51 · Strang《Introduction to Linear Algebra》 · Axler《Linear Algebra Done Right》(进阶)",
+   "lesson_no": 3,
+   "total": 30,
+   "lesson": 2,
+   "title_zh": "矩阵与线性方程组",
+   "title_en": "Matrices and linear equations",
+   "reading": "Strang, Introduction to Linear Algebra §1.3 & §2.1 · MIT 18.06 Lecture 1 · Stanford Math 51 §3",
+   "lecture": [
+    [
+     "h",
+     "1. 方程组写成 Ax = b",
+     "1. Writing a system as Ax = b"
+    ],
+    [
+     "p",
+     "方程组 $x-2y=1,\\ 3x+2y=11$ 可写成矩阵形式：系数排成矩阵 $A$，未知数排成向量 $\\mathbf x$，右边排成 $\\mathbf b$。",
+     "The system $x-2y=1,\\ 3x+2y=11$ can be written in matrix form: coefficients go into the matrix $A$, unknowns into the vector $\\mathbf x$, right sides into $\\mathbf b$."
+    ],
+    [
+     "m",
+     "\\begin{bmatrix}1&-2\\\\3&2\\end{bmatrix}\\begin{bmatrix}x\\\\y\\end{bmatrix}=\\begin{bmatrix}1\\\\11\\end{bmatrix}"
+    ],
+    [
+     "h",
+     "2. 行图像：直线（平面）的交点",
+     "2. The row picture: lines (planes) meeting"
+    ],
+    [
+     "p",
+     "每个方程是平面上一条直线。解就是两直线交点：这里 $x=3,\\ y=1$。三个未知数时每个方程是三维空间中的一个平面，三个平面通常交于一点。",
+     "Each equation is a line in the plane, and the solution is where the lines meet: here $x=3,\\ y=1$. With three unknowns each equation is a plane in 3D, and three planes usually meet in one point."
+    ],
+    [
+     "h",
+     "3. 列图像：列的线性组合",
+     "3. The column picture: combining columns"
+    ],
+    [
+     "p",
+     "同一个方程组也可以读作：<b>找到数 $x,y$，使 $A$ 的两列的线性组合等于 $\\mathbf b$</b>。这正是第1课的问题。",
+     "The same system also reads: <b>find numbers $x,y$ so that the combination of the columns of $A$ equals $\\mathbf b$</b>, exactly the question from lesson 1."
+    ],
+    [
+     "m",
+     "x\\begin{bmatrix}1\\\\3\\end{bmatrix}+y\\begin{bmatrix}-2\\\\2\\end{bmatrix}=\\begin{bmatrix}1\\\\11\\end{bmatrix}\\quad\\Rightarrow\\quad 3\\begin{bmatrix}1\\\\3\\end{bmatrix}+1\\begin{bmatrix}-2\\\\2\\end{bmatrix}=\\begin{bmatrix}1\\\\11\\end{bmatrix}"
+    ],
+    [
+     "h",
+     "4. 计算 Ax 的两种方法",
+     "4. Two ways to compute Ax"
+    ],
+    [
+     "ul",
+     [
+      "<b>按行</b>：$A\\mathbf x$ 的第 $i$ 个分量是 $A$ 的第 $i$ 行与 $\\mathbf x$ 的<b>点积</b>（第2课）。",
+      "<b>按列</b>：$A\\mathbf x=x_1(\\text{第1列})+x_2(\\text{第2列})+\\cdots$，即列的线性组合。",
+      "$m\\times n$ 矩阵乘 $n$ 维向量得 $m$ 维向量；维数不匹配则无定义。"
+     ],
+     [
+      "<b>By rows</b>: the $i$-th entry of $A\\mathbf x$ is the <b>dot product</b> of row $i$ of $A$ with $\\mathbf x$ (lesson 2).",
+      "<b>By columns</b>: $A\\mathbf x=x_1(\\text{column 1})+x_2(\\text{column 2})+\\cdots$, a combination of the columns.",
+      "An $m\\times n$ matrix times an $n$-vector gives an $m$-vector; mismatched sizes are undefined."
+     ]
+    ],
+    [
+     "h",
+     "5. 什么时候有解",
+     "5. When is there a solution"
+    ],
+    [
+     "p",
+     "$A\\mathbf x=\\mathbf b$ 有解当且仅当 $\\mathbf b$ 是 $A$ 的列的线性组合。若 $A$ 的列“足够独立”（2×2 时两列不共线；3×3 时三列不在同一平面），则对每个 $\\mathbf b$ 都恰有一个解，$A$ 可逆。若列共面（共线），只有落在那个平面（直线）上的 $\\mathbf b$ 才有解，且解有无穷多个。单位矩阵 $I$ 满足 $I\\mathbf x=\\mathbf x$。",
+     "$A\\mathbf x=\\mathbf b$ is solvable exactly when $\\mathbf b$ is a combination of the columns of $A$. If the columns are 'independent enough' (2×2: not parallel; 3×3: not in one plane) every $\\mathbf b$ has exactly one solution and $A$ is invertible. If the columns lie in a plane (or line), only $\\mathbf b$ in that plane (line) works, and then there are infinitely many solutions. The identity matrix $I$ has $I\\mathbf x=\\mathbf x$."
+    ],
+    [
+     "key",
+     "核心思想：$A\\mathbf x$ 既是“行与 $\\mathbf x$ 的点积”，也是“列的线性组合”。列图像是线性代数的核心视角：解方程就是问 $\\mathbf b$ 能否由列组合出来。",
+     "Key idea: $A\\mathbf x$ is both 'rows dotted with $\\mathbf x$' and 'a combination of the columns'. The column picture is the heart of linear algebra: solving means asking whether $\\mathbf b$ is a combination of the columns."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第1–2课回顾：线性组合 $c\\mathbf v+d\\mathbf w$；两个不共线向量的组合填满平面。点积 $\\mathbf v\\cdot\\mathbf w=\\sum v_iw_i$，长度 $\\|\\mathbf v\\|=\\sqrt{\\mathbf v\\cdot\\mathbf v}$，夹角 $\\cos\\theta=\\frac{\\mathbf v\\cdot\\mathbf w}{\\|\\mathbf v\\|\\|\\mathbf w\\|}$；$\\mathbf v\\cdot\\mathbf w=0$ 即垂直。Cauchy–Schwarz：$|\\mathbf v\\cdot\\mathbf w|\\le\\|\\mathbf v\\|\\|\\mathbf w\\|$。",
+     "Lessons 1–2 recap: linear combinations $c\\mathbf v+d\\mathbf w$; two non-parallel vectors fill a plane. Dot product $\\mathbf v\\cdot\\mathbf w=\\sum v_iw_i$, length $\\|\\mathbf v\\|=\\sqrt{\\mathbf v\\cdot\\mathbf v}$, angle $\\cos\\theta=\\frac{\\mathbf v\\cdot\\mathbf w}{\\|\\mathbf v\\|\\|\\mathbf w\\|}$; $\\mathbf v\\cdot\\mathbf w=0$ means perpendicular. Cauchy–Schwarz: $|\\mathbf v\\cdot\\mathbf w|\\le\\|\\mathbf v\\|\\|\\mathbf w\\|$."
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "$A=\\begin{bmatrix}2&1&0\\\\1&-1&3\\end{bmatrix}$，$\\mathbf x=(1,2,-1)$。分别按行（点积）和按列（线性组合）计算 $A\\mathbf x$。",
+     "q_en": "$A=\\begin{bmatrix}2&1&0\\\\1&-1&3\\end{bmatrix}$, $\\mathbf x=(1,2,-1)$. Compute $A\\mathbf x$ by rows (dot products) and by columns (combination).",
+     "a_zh": "按行：$(2+2+0,\\ 1-2-3)=(4,-4)$。按列：$1(2,1)+2(1,-1)-1(0,3)=(4,-4)$。两种方法结果相同。",
+     "a_en": "Rows: $(2+2+0,\\ 1-2-3)=(4,-4)$. Columns: $1(2,1)+2(1,-1)-1(0,3)=(4,-4)$. Same answer."
+    },
+    {
+     "q_zh": "把方程组 $2x+y-z=3,\\ x+3z=-1,\\ y-2z=0$ 写成 $A\\mathbf x=\\mathbf b$，写出 $A$ 和 $\\mathbf b$，并写出列图像形式。",
+     "q_en": "Write $2x+y-z=3,\\ x+3z=-1,\\ y-2z=0$ as $A\\mathbf x=\\mathbf b$: give $A$, $\\mathbf b$ and the column-picture form.",
+     "a_zh": "$A=\\begin{bmatrix}2&1&-1\\\\1&0&3\\\\0&1&-2\\end{bmatrix}$，$\\mathbf b=(3,-1,0)$；列图像：$x(2,1,0)+y(1,0,1)+z(-1,3,-2)=(3,-1,0)$。",
+     "a_en": "$A=\\begin{bmatrix}2&1&-1\\\\1&0&3\\\\0&1&-2\\end{bmatrix}$, $\\mathbf b=(3,-1,0)$; column picture: $x(2,1,0)+y(1,0,1)+z(-1,3,-2)=(3,-1,0)$."
+    },
+    {
+     "q_zh": "解 $\\begin{bmatrix}1&1\\\\2&-1\\end{bmatrix}\\begin{bmatrix}x\\\\y\\end{bmatrix}=\\begin{bmatrix}4\\\\5\\end{bmatrix}$，并用列图像验证。",
+     "q_en": "Solve $\\begin{bmatrix}1&1\\\\2&-1\\end{bmatrix}\\begin{bmatrix}x\\\\y\\end{bmatrix}=\\begin{bmatrix}4\\\\5\\end{bmatrix}$ and check with the column picture.",
+     "a_zh": "两式相加：$3x=9$，$x=3$，$y=1$。验证：$3(1,2)+1(1,-1)=(4,5)$。",
+     "a_en": "Add the equations: $3x=9$, $x=3$, $y=1$. Check: $3(1,2)+1(1,-1)=(4,5)$."
+    },
+    {
+     "q_zh": "（较难）$A=\\begin{bmatrix}1&2&3\\\\1&0&1\\\\0&1&1\\end{bmatrix}$。(a) 验证第3列等于第1列与第2列之和。(b) 由此说明：$A\\mathbf x=\\mathbf b$ 有解的条件是 $\\mathbf b$ 落在哪个平面上？写出该平面方程。(c) 给出 $A\\mathbf x=\\mathbf 0$ 的一个非零解。",
+     "q_en": "(Harder) $A=\\begin{bmatrix}1&2&3\\\\1&0&1\\\\0&1&1\\end{bmatrix}$. (a) Check that column 3 is column 1 plus column 2. (b) Hence for which $\\mathbf b$ (which plane) is $A\\mathbf x=\\mathbf b$ solvable? Give the plane's equation. (c) Give a nonzero solution of $A\\mathbf x=\\mathbf 0$.",
+     "a_zh": "(a) $(1,1,0)+(2,0,1)=(3,1,1)$。(b) 列的组合就是 $\\mathbf u=(1,1,0)$ 与 $\\mathbf w=(2,0,1)$ 的组合，构成过原点的平面。法向量 $\\mathbf n$ 须与两者垂直：$n_1+n_2=0$，$2n_1+n_3=0$，取 $\\mathbf n=(1,-1,-2)$。条件：$b_1-b_2-2b_3=0$。(c) 第1列+第2列−第3列=0，所以 $\\mathbf x=(1,1,-1)$。",
+     "a_en": "(a) $(1,1,0)+(2,0,1)=(3,1,1)$. (b) Combinations of the columns are combinations of $\\mathbf u=(1,1,0)$ and $\\mathbf w=(2,0,1)$: a plane through 0. A normal $\\mathbf n$ is perpendicular to both: $n_1+n_2=0$, $2n_1+n_3=0$, so $\\mathbf n=(1,-1,-2)$. Condition: $b_1-b_2-2b_3=0$. (c) col 1 + col 2 − col 3 = 0, so $\\mathbf x=(1,1,-1)$."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "求 $\\mathbf v=(1,2,2)$ 与 $\\mathbf w=(2,-2,1)$ 的夹角。",
+     "q_en": "Find the angle between $\\mathbf v=(1,2,2)$ and $\\mathbf w=(2,-2,1)$.",
+     "a_zh": "$\\mathbf v\\cdot\\mathbf w=2-4+2=0$，夹角 $90^\\circ$。",
+     "a_en": "$\\mathbf v\\cdot\\mathbf w=2-4+2=0$, so the angle is $90^\\circ$.",
+     "from_zh": "第2课：长度与点积",
+     "from_en": "Lesson 2: Lengths and dot products"
+    },
+    {
+     "q_zh": "$(1,2)$ 与 $(3,6)$ 的所有线性组合构成什么图形？$(1,2)$ 与 $(3,5)$ 呢？",
+     "q_en": "What do all combinations of $(1,2)$ and $(3,6)$ fill? What about $(1,2)$ and $(3,5)$?",
+     "a_zh": "前者共线（$(3,6)=3(1,2)$），只填满一条过原点的直线；后者不共线，填满整个平面。",
+     "a_en": "The first pair is parallel ($(3,6)=3(1,2)$), so only a line through 0; the second pair is not, so the whole plane.",
+     "from_zh": "第1课：向量与线性组合",
+     "from_en": "Lesson 1: Vectors and linear combinations"
+    }
+   ]
+  },
+  {
+   "id": "prob",
+   "zh": "概率与统计",
+   "en": "Probability & Statistics",
+   "refs": "MIT 18.05 · Harvard Stat 110 · Stanford Stat 116/117 · Blitzstein & Hwang《Introduction to Probability》 · DeGroot & Schervish《Probability and Statistics》",
+   "lesson_no": 3,
+   "total": 30,
+   "lesson": 2,
+   "title_zh": "概率公理与容斥原理",
+   "title_en": "Axioms of probability, inclusion–exclusion",
+   "reading": "Blitzstein & Hwang §1.6 · MIT 18.05 Class 1b · Harvard Stat 110 Lecture 3 · DeGroot & Schervish §1.5, 1.10",
+   "lecture": [
+    [
+     "h",
+     "1. 从朴素定义到公理",
+     "1. From the naive definition to axioms"
+    ],
+    [
+     "p",
+     "朴素定义 $P(A)=|A|/|S|$ 要求结果有限且等可能，适用范围太窄。柯尔莫哥洛夫的公理化定义只要求：",
+     "The naive definition $P(A)=|A|/|S|$ needs finitely many equally likely outcomes, which is too narrow. Kolmogorov's axioms only require:"
+    ],
+    [
+     "ul",
+     [
+      "<b>公理1</b>：对任意事件 $A$，$P(A)\\ge0$。",
+      "<b>公理2</b>：$P(S)=1$。",
+      "<b>公理3（可数可加性）</b>：若 $A_1,A_2,\\dots$ 两两互斥，则 $P\\left(\\bigcup A_i\\right)=\\sum P(A_i)$。"
+     ],
+     [
+      "<b>Axiom 1</b>: $P(A)\\ge0$ for every event $A$.",
+      "<b>Axiom 2</b>: $P(S)=1$.",
+      "<b>Axiom 3 (countable additivity)</b>: if $A_1,A_2,\\dots$ are pairwise disjoint, $P\\left(\\bigcup A_i\\right)=\\sum P(A_i)$."
+     ]
+    ],
+    [
+     "h",
+     "2. 由公理推出的性质",
+     "2. Consequences of the axioms"
+    ],
+    [
+     "ul",
+     [
+      "补集：$P(A^c)=1-P(A)$（$A$ 与 $A^c$ 互斥且并为 $S$）。",
+      "单调性：若 $A\\subseteq B$，则 $P(A)\\le P(B)$。",
+      "$P(\\varnothing)=0$，且 $0\\le P(A)\\le1$。"
+     ],
+     [
+      "Complement: $P(A^c)=1-P(A)$ ($A$ and $A^c$ are disjoint with union $S$).",
+      "Monotonicity: if $A\\subseteq B$ then $P(A)\\le P(B)$.",
+      "$P(\\varnothing)=0$ and $0\\le P(A)\\le1$."
+     ]
+    ],
+    [
+     "h",
+     "3. 容斥原理",
+     "3. Inclusion–exclusion"
+    ],
+    [
+     "p",
+     "两个事件相加时，交集被数了两次，要减掉一次：",
+     "Adding two events counts the overlap twice, so subtract it once:"
+    ],
+    [
+     "m",
+     "P(A\\cup B)=P(A)+P(B)-P(A\\cap B)"
+    ],
+    [
+     "m",
+     "P(A\\cup B\\cup C)=P(A)+P(B)+P(C)-P(A\\cap B)-P(A\\cap C)-P(B\\cap C)+P(A\\cap B\\cap C)"
+    ],
+    [
+     "p",
+     "规律：单个事件加，两两交集减，三个交集加……符号交替。对计数同样成立：1 到 100 中能被 2 或 3 整除的数有 $50+33-16=67$ 个。",
+     "Pattern: add singles, subtract pairs, add triples, alternating signs. It works for counting too: from 1 to 100, the numbers divisible by 2 or 3 number $50+33-16=67$."
+    ],
+    [
+     "h",
+     "4. 经典例题：配对问题（错排）",
+     "4. Classic example: the matching problem"
+    ],
+    [
+     "p",
+     "$n$ 张写有 1 到 $n$ 的卡片随机排成一行（所有 $n!$ 种顺序等可能）。设 $A_i$ 为“第 $i$ 张卡片恰在第 $i$ 位”。$P(A_i)=\\frac1n$，$P(A_i\\cap A_j)=\\frac{1}{n(n-1)}$……由容斥，至少有一个配对的概率为",
+     "Cards labelled 1 to $n$ are shuffled into a row (all $n!$ orders equally likely). Let $A_i$ be 'card $i$ lands in position $i$'. $P(A_i)=\\frac1n$, $P(A_i\\cap A_j)=\\frac{1}{n(n-1)}$, and so on. Inclusion–exclusion gives the chance of at least one match:"
+    ],
+    [
+     "m",
+     "P\\Big(\\bigcup_{i=1}^n A_i\\Big)=1-\\frac1{2!}+\\frac1{3!}-\\cdots+(-1)^{n+1}\\frac1{n!}\\ \\xrightarrow{n\\to\\infty}\\ 1-\\frac1e\\approx0.632"
+    ],
+    [
+     "key",
+     "核心思想：三条公理就是概率论的全部地基；补集法和容斥原理是由它们推出的两把最常用的工具。“至少一个”问题，先想补集，再想容斥。",
+     "Key idea: three axioms are the whole foundation; the complement rule and inclusion–exclusion are the two most-used tools they give. For 'at least one' questions, try the complement first, then inclusion–exclusion."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第1–2课回顾：样本空间 $S$、事件是 $S$ 的子集；朴素概率 $P(A)=|A|/|S|$（结果等可能）。乘法原理：分步选择数相乘。排列 $\\frac{n!}{(n-k)!}$（有序不放回），组合 $\\binom nk=\\frac{n!}{k!(n-k)!}$（无序），有重复元素的排列 $\\frac{n!}{n_1!n_2!\\cdots}$。",
+     "Lessons 1–2 recap: sample space $S$; events are subsets of $S$; naive probability $P(A)=|A|/|S|$ (equally likely outcomes). Multiplication rule: multiply choices per stage. Permutations $\\frac{n!}{(n-k)!}$ (ordered, no replacement), combinations $\\binom nk=\\frac{n!}{k!(n-k)!}$ (unordered), arrangements with repeats $\\frac{n!}{n_1!n_2!\\cdots}$."
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "$P(A)=0.5$，$P(B)=0.4$，$P(A\\cap B)=0.2$。求 $P(A\\cup B)$、$P(A^c\\cap B^c)$ 和 $P(A\\cap B^c)$。",
+     "q_en": "$P(A)=0.5$, $P(B)=0.4$, $P(A\\cap B)=0.2$. Find $P(A\\cup B)$, $P(A^c\\cap B^c)$ and $P(A\\cap B^c)$.",
+     "a_zh": "$P(A\\cup B)=0.5+0.4-0.2=0.7$；$P(A^c\\cap B^c)=1-P(A\\cup B)=0.3$（德摩根律）；$P(A\\cap B^c)=P(A)-P(A\\cap B)=0.3$。",
+     "a_en": "$P(A\\cup B)=0.5+0.4-0.2=0.7$; $P(A^c\\cap B^c)=1-P(A\\cup B)=0.3$ (De Morgan); $P(A\\cap B^c)=P(A)-P(A\\cap B)=0.3$."
+    },
+    {
+     "q_zh": "从 1 到 100 中等可能地随机取一个整数，它能被 2、3 或 5 中至少一个整除的概率是多少？",
+     "q_en": "An integer is chosen uniformly at random from 1 to 100. What is the probability it is divisible by at least one of 2, 3, 5?",
+     "a_zh": "单个：50+33+20=103；两两：6 的倍数 16，10 的倍数 10，15 的倍数 6，共 32；三个：30 的倍数 3。$103-32+3=74$，概率 $0.74$。",
+     "a_en": "Singles: 50+33+20=103; pairs: multiples of 6 (16), 10 (10), 15 (6), total 32; triple: multiples of 30 (3). $103-32+3=74$, so $0.74$."
+    },
+    {
+     "q_zh": "掷两颗均匀的六面骰子（36 种结果等可能），求至少出现一个 6 的概率，分别用补集法和容斥原理计算。",
+     "q_en": "Roll two fair six-sided dice (36 equally likely outcomes). Find the probability of at least one 6, once with the complement and once with inclusion–exclusion.",
+     "a_zh": "补集：$1-(\\tfrac56)^2=\\tfrac{11}{36}$。容斥：$\\tfrac16+\\tfrac16-\\tfrac1{36}=\\tfrac{11}{36}$。",
+     "a_en": "Complement: $1-(\\tfrac56)^2=\\tfrac{11}{36}$. Inclusion–exclusion: $\\tfrac16+\\tfrac16-\\tfrac1{36}=\\tfrac{11}{36}$."
+    },
+    {
+     "q_zh": "（较难）4 位客人把帽子交给服务员，服务员把 4 顶帽子随机还给 4 人（$4!=24$ 种分配等可能）。用容斥原理求：(a) 至少一人拿到自己帽子的概率；(b) 没有人拿到自己帽子的概率。",
+     "q_en": "(Harder) Four guests check hats, and the 4 hats are returned at random (all $4!=24$ assignments equally likely). Use inclusion–exclusion to find (a) the probability at least one guest gets their own hat; (b) the probability nobody does.",
+     "a_zh": "(a) $1-\\tfrac1{2!}+\\tfrac1{3!}-\\tfrac1{4!}=1-\\tfrac12+\\tfrac16-\\tfrac1{24}=\\tfrac{15}{24}=\\tfrac58$。（逐项：$\\binom41\\tfrac14-\\binom42\\tfrac1{12}+\\binom43\\tfrac1{24}-\\binom44\\tfrac1{24}$。）(b) $1-\\tfrac58=\\tfrac38$，即 24 种中有 9 种错排。",
+     "a_en": "(a) $1-\\tfrac1{2!}+\\tfrac1{3!}-\\tfrac1{4!}=1-\\tfrac12+\\tfrac16-\\tfrac1{24}=\\tfrac{15}{24}=\\tfrac58$. (Term by term: $\\binom41\\tfrac14-\\binom42\\tfrac1{12}+\\binom43\\tfrac1{24}-\\binom44\\tfrac1{24}$.) (b) $1-\\tfrac58=\\tfrac38$: 9 of the 24 assignments are derangements."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "从 10 人中选出 3 人组成委员会（不计顺序），有多少种选法？若要选出主席、副主席、秘书各一人呢？",
+     "q_en": "How many 3-person committees (unordered) can be chosen from 10 people? How many ways to choose a chair, vice-chair and secretary?",
+     "a_zh": "$\\binom{10}3=120$；$10\\cdot9\\cdot8=720$。",
+     "a_en": "$\\binom{10}3=120$; $10\\cdot9\\cdot8=720$.",
+     "from_zh": "第2课：计数原理",
+     "from_en": "Lesson 2: Counting"
+    },
+    {
+     "q_zh": "同时掷 3 枚均匀硬币（8 种结果等可能），恰好 2 枚正面的概率？",
+     "q_en": "Toss 3 fair coins (8 equally likely outcomes). Probability of exactly 2 heads?",
+     "a_zh": "HHT、HTH、THH，共 3 种，$\\tfrac38$。",
+     "a_en": "HHT, HTH, THH: $\\tfrac38$.",
+     "from_zh": "第1课：朴素概率",
+     "from_en": "Lesson 1: Naive probability"
+    }
+   ]
+  },
+  {
+   "id": "genetics",
+   "zh": "遗传学",
+   "en": "Genetics",
+   "refs": "MIT 7.03 Genetics · Stanford Bio 82 · Griffiths《Introduction to Genetic Analysis》 · Hartwell《Genetics: From Genes to Genomes》",
+   "lesson_no": 3,
+   "total": 24,
+   "lesson": 2,
+   "title_zh": "卡方检验在遗传学中的应用",
+   "title_en": "Chi-square tests in genetics",
+   "reading": "Griffiths, Introduction to Genetic Analysis §3.2 (chi-square) · Hartwell, Genetics §2.2 & Appendix · MIT 7.03 Problem set 1",
+   "lecture": [
+    [
+     "h",
+     "1. 观测比例总会偏离理论比例",
+     "1. Observed ratios always wobble"
+    ],
+    [
+     "p",
+     "即使孟德尔模型完全正确，由于随机抽样，F2 也不会恰好是 3:1。问题是：偏差大到什么程度，我们才应该怀疑假设？<b>卡方（$\\chi^2$）拟合优度检验</b>给出定量回答。",
+     "Even if Mendel's model is exactly right, random sampling means an F2 is never exactly 3:1. The question is how big a deviation should make us doubt the hypothesis. The <b>chi-square ($\\chi^2$) goodness-of-fit test</b> answers that quantitatively."
+    ],
+    [
+     "h",
+     "2. 统计量",
+     "2. The statistic"
+    ],
+    [
+     "p",
+     "对每一类，期望数 $E$ = 总数 × 假设比例，$O$ 为观测数：",
+     "For each class, the expected count $E$ = total × hypothesised proportion, and $O$ is the observed count:"
+    ],
+    [
+     "m",
+     "\\chi^2=\\sum_{\\text{classes}}\\frac{(O-E)^2}{E}"
+    ],
+    [
+     "p",
+     "<b>注意用原始计数，不用百分比</b>。$\\chi^2$ 越大，观测与假设差得越远。",
+     "<b>Use raw counts, not percentages.</b> The larger $\\chi^2$, the further the data are from the hypothesis."
+    ],
+    [
+     "h",
+     "3. 自由度与临界值",
+     "3. Degrees of freedom and critical values"
+    ],
+    [
+     "p",
+     "若比例完全由假设给定，自由度 $df=$ 类别数 $-1$。查表：若 $\\chi^2$ 大于显著性水平 0.05 对应的临界值，则拒绝假设（偏差这么大纯属偶然的概率小于 5%）。常用临界值（$p=0.05$）：",
+     "When the proportions come entirely from the hypothesis, $df=$ number of classes $-1$. If $\\chi^2$ exceeds the critical value at significance level 0.05, reject the hypothesis (such a large deviation would arise by chance less than 5% of the time). Common critical values ($p=0.05$):"
+    ],
+    [
+     "m",
+     "df=1:\\ 3.841\\qquad df=2:\\ 5.991\\qquad df=3:\\ 7.815\\qquad df=4:\\ 9.488"
+    ],
+    [
+     "h",
+     "4. 例题：孟德尔的双因子数据",
+     "4. Worked example: Mendel's dihybrid data"
+    ],
+    [
+     "p",
+     "F2 共 556 粒：黄圆 315、黄皱 101、绿圆 108、绿皱 32。假设 9:3:3:1，期望为 312.75、104.25、104.25、34.75。$\\chi^2=\\frac{2.25^2}{312.75}+\\frac{3.25^2}{104.25}+\\frac{3.75^2}{104.25}+\\frac{2.75^2}{34.75}\\approx0.016+0.101+0.135+0.218=0.47$。$df=3$，$0.47<7.815$，<b>不拒绝</b>自由组合假设。",
+     "F2 of 556 seeds: 315 yellow round, 101 yellow wrinkled, 108 green round, 32 green wrinkled. Under 9:3:3:1 the expected counts are 312.75, 104.25, 104.25, 34.75. $\\chi^2=\\frac{2.25^2}{312.75}+\\frac{3.25^2}{104.25}+\\frac{3.75^2}{104.25}+\\frac{2.75^2}{34.75}\\approx0.016+0.101+0.135+0.218=0.47$. With $df=3$, $0.47<7.815$, so we <b>do not reject</b> independent assortment."
+    ],
+    [
+     "p",
+     "“不拒绝”不等于“证明为真”，只说明数据与假设相容。样本越大，检验越能发现真实的小偏差。",
+     "'Not rejected' is not 'proved true'; it only means the data are consistent with the hypothesis. Larger samples detect real small deviations better."
+    ],
+    [
+     "key",
+     "核心思想：$\\chi^2=\\sum(O-E)^2/E$，用计数而非百分比；$df$=类别数−1；与临界值比较，超过就拒绝。卡方检验把“看起来差不多”变成可重复的判断。",
+     "Key idea: $\\chi^2=\\sum(O-E)^2/E$ on counts, not percentages; $df$ = classes − 1; exceed the critical value and you reject. It turns 'looks about right' into a reproducible decision."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第1–2课回顾：分离定律给出 $Aa\\times Aa\\to1AA:2Aa:1aa$，完全显性时表型 3:1；测交 $Aa\\times aa$ 得 1:1。自由组合定律：不同染色体上的基因独立分配，$YyRr$ 自交得 9:3:3:1。多基因问题拆成单基因，用乘法法则（独立事件）和加法法则（互斥事件）；$n$ 个孩子中恰有 $k$ 个患病用二项式 $\\binom nk p^k(1-p)^{n-k}$。",
+     "Lessons 1–2 recap: segregation gives $Aa\\times Aa\\to1AA:2Aa:1aa$ and 3:1 phenotypes with complete dominance; a testcross $Aa\\times aa$ gives 1:1. Independent assortment: genes on different chromosomes assort independently, and selfing $YyRr$ gives 9:3:3:1. Split multi-gene problems into single genes and use the product rule (independent events) and sum rule (exclusive events); exactly $k$ affected of $n$ children uses the binomial $\\binom nk p^k(1-p)^{n-k}$."
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "豌豆中紫花对白花完全显性。一个 $Pp\\times Pp$ 杂交得到紫花 705 株、白花 224 株。用卡方检验判断数据是否符合 3:1（显著性水平 0.05；$df=1$ 时临界值 3.841）。",
+     "q_en": "In peas purple is completely dominant to white. A $Pp\\times Pp$ cross gives 705 purple and 224 white. Use a chi-square test at significance level 0.05 to check fit to 3:1 (critical value 3.841 for $df=1$).",
+     "a_zh": "总数 929，期望 696.75 与 232.25。$\\chi^2=\\frac{8.25^2}{696.75}+\\frac{8.25^2}{232.25}\\approx0.098+0.293=0.39<3.841$，不拒绝 3:1。",
+     "a_en": "Total 929; expected 696.75 and 232.25. $\\chi^2=\\frac{8.25^2}{696.75}+\\frac{8.25^2}{232.25}\\approx0.098+0.293=0.39<3.841$: do not reject 3:1."
+    },
+    {
+     "q_zh": "果蝇测交 $Ee\\times ee$（$E$ 对 $e$ 完全显性），预期 1:1，得到显性表型 60 只、隐性表型 40 只。在 0.05 水平下检验（$df=1$ 时临界值 3.841）。",
+     "q_en": "A fruit-fly testcross $Ee\\times ee$ ($E$ completely dominant to $e$) is expected to give 1:1; it gives 60 dominant and 40 recessive. Test at the 0.05 level (critical value 3.841 for $df=1$).",
+     "a_zh": "期望各 50。$\\chi^2=\\frac{10^2}{50}+\\frac{10^2}{50}=4.0>3.841$，在 0.05 水平拒绝 1:1。可能原因：隐性个体存活率较低、计数误差，或确实偶然（约有不到 5% 的机会）。",
+     "a_en": "Expected 50 each. $\\chi^2=\\frac{10^2}{50}+\\frac{10^2}{50}=4.0>3.841$: reject 1:1 at the 0.05 level. Possible causes: lower viability of recessives, scoring errors, or a genuine fluke (under 5% chance)."
+    },
+    {
+     "q_zh": "为什么不能用百分比代替计数？以 0.6 与 0.4（总数换算为“1”）代入公式计算 $\\chi^2$，再与上题比较。",
+     "q_en": "Why can't percentages replace counts? Plug proportions 0.6 and 0.4 (total '1') into the formula and compare with the previous problem.",
+     "a_zh": "$\\frac{0.1^2}{0.5}\\times2=0.04$，是上题的 1/100。$\\chi^2$ 与样本量成正比：同样的比例，样本越大证据越强；用百分比会丢掉样本量信息。",
+     "a_en": "$\\frac{0.1^2}{0.5}\\times2=0.04$, one hundredth of the previous value. $\\chi^2$ scales with sample size: the same proportions are stronger evidence in a bigger sample, and percentages throw that information away."
+    },
+    {
+     "q_zh": "（较难）两个纯合白花品系杂交得 F1 全为紫花，F1 自交得 F2：紫花 90 株、白花 70 株。分别检验 3:1 与 9:7 两个假设（显著性水平 0.05；$df=1$ 时临界值 3.841），哪个被接受？9:7 说明什么？",
+     "q_en": "(Harder) Two true-breeding white-flowered lines are crossed; the F1 is all purple, and the F2 has 90 purple and 70 white. Test both 3:1 and 9:7 at the 0.05 level (critical value 3.841 for $df=1$). Which survives, and what does 9:7 mean?",
+     "a_zh": "总数 160。3:1：期望 120、40，$\\chi^2=\\frac{30^2}{120}+\\frac{30^2}{40}=7.5+22.5=30>3.841$，拒绝。9:7：期望 90、70，$\\chi^2=0$，不拒绝。9:7 是 9:3:3:1 的变形：只有两个基因都至少含一个显性等位基因（$A\\_B\\_$，9/16）才开紫花，其余 7/16 为白花，即<b>互补作用</b>，两个白花品系分别在不同基因上突变。",
+     "a_en": "Total 160. 3:1: expected 120 and 40, $\\chi^2=\\frac{30^2}{120}+\\frac{30^2}{40}=7.5+22.5=30>3.841$, rejected. 9:7: expected 90 and 70, $\\chi^2=0$, not rejected. 9:7 is a modified 9:3:3:1: only plants with a dominant allele at both genes ($A\\_B\\_$, 9/16) are purple and the other 7/16 are white. This is <b>complementary gene action</b>: the two white lines are mutant in different genes."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "$AaBbCc\\times aabbcc$，三基因独立分配、各自完全显性。后代三个性状都表现显性的概率？",
+     "q_en": "$AaBbCc\\times aabbcc$, three independently assorting genes, each completely dominant. Probability an offspring shows all three dominant phenotypes?",
+     "a_zh": "每个基因都是测交，显性概率 1/2，$(\\tfrac12)^3=\\tfrac18$。",
+     "a_en": "Each gene is a testcross with dominant probability 1/2: $(\\tfrac12)^3=\\tfrac18$.",
+     "from_zh": "第2课：自由组合定律与概率",
+     "from_en": "Lesson 2: Independent assortment and probability"
+    },
+    {
+     "q_zh": "一对表型正常的夫妇生了一个患常染色体隐性遗传病（完全外显、$a$ 对 $A$ 隐性）的孩子。他们再生一个孩子患病的概率？",
+     "q_en": "Two unaffected parents have a child with an autosomal recessive disease (fully penetrant, $a$ recessive to $A$). What is the chance their next child is affected?",
+     "a_zh": "父母都必为 $Aa$，每个孩子独立地以 $\\tfrac14$ 的概率为 $aa$。",
+     "a_en": "Both parents must be $Aa$, so each child independently has a $\\tfrac14$ chance of being $aa$.",
+     "from_zh": "第1课：孟德尔分离定律",
+     "from_en": "Lesson 1: Mendel's law of segregation"
+    }
+   ]
+  },
+  {
+   "id": "molbio",
+   "zh": "分子生物学",
+   "en": "Molecular Biology",
+   "refs": "MIT 7.28 / 7.05 · Stanford Bio 83 · Alberts《Molecular Biology of the Cell》 · Watson《Molecular Biology of the Gene》 · Lodish《Molecular Cell Biology》",
+   "lesson_no": 3,
+   "total": 24,
+   "lesson": 2,
+   "title_zh": "染色质与基因组组织",
+   "title_en": "Chromatin and genome organization",
+   "reading": "Alberts, Molecular Biology of the Cell Ch. 4.2–4.3 · Watson, Molecular Biology of the Gene Ch. 8 · Lodish §8.5–8.6 · MIT 7.28 Lecture 3",
+   "lecture": [
+    [
+     "h",
+     "1. 包装问题",
+     "1. The packaging problem"
+    ],
+    [
+     "p",
+     "人类单倍体基因组约 $3.1\\times10^9$ bp，二倍体细胞约 $6.2\\times10^9$ bp。按每 bp 0.34 nm 计算，一个细胞的 DNA 拉直约 2 m，却要装进直径约 6 μm 的细胞核，还要保持可读、可复制。答案是<b>染色质</b>：DNA 与蛋白质（主要是组蛋白）的复合物。",
+     "The human haploid genome is about $3.1\\times10^9$ bp, so a diploid cell holds about $6.2\\times10^9$ bp. At 0.34 nm per bp that is about 2 m of DNA, packed into a nucleus about 6 μm across while staying readable and copyable. The answer is <b>chromatin</b>: DNA plus proteins, mainly histones."
+    ],
+    [
+     "h",
+     "2. 核小体",
+     "2. The nucleosome"
+    ],
+    [
+     "ul",
+     [
+      "<b>组蛋白八聚体</b>：H2A、H2B、H3、H4 各两个。组蛋白富含赖氨酸和精氨酸，带正电，与带负电的 DNA 骨架结合。",
+      "约 <b>147 bp</b> DNA 以左手方式绕八聚体约 1.65 圈，形成核小体核心颗粒（直径约 11 nm）。",
+      "相邻核心之间是长度不等的<b>连接 DNA</b>（约 20–80 bp）；连接组蛋白 <b>H1</b> 结合在进出口处。",
+      "一串核小体在电镜下像“串珠”，即 <b>10 nm 纤维</b>。"
+     ],
+     [
+      "<b>Histone octamer</b>: two each of H2A, H2B, H3, H4. Histones are rich in lysine and arginine, so they are positively charged and bind the negative DNA backbone.",
+      "About <b>147 bp</b> of DNA wraps about 1.65 left-handed turns around the octamer: the nucleosome core particle (about 11 nm across).",
+      "Cores are separated by <b>linker DNA</b> of varying length (about 20–80 bp); linker histone <b>H1</b> sits where DNA enters and exits.",
+      "A string of nucleosomes looks like 'beads on a string' in the electron microscope: the <b>10-nm fiber</b>."
+     ]
+    ],
+    [
+     "p",
+     "经典证据：用微球菌核酸酶（MNase）轻度消化染色质，连接 DNA 先被切断，电泳得到约 200 bp 整数倍的“阶梯”；深度消化后只剩约 147 bp 的受保护片段。",
+     "Classic evidence: light digestion with micrococcal nuclease (MNase) cuts linker DNA first, giving a gel 'ladder' at multiples of about 200 bp; heavy digestion leaves only the protected ~147-bp core fragments."
+    ],
+    [
+     "h",
+     "3. 更高级的组织",
+     "3. Higher-order organization"
+    ],
+    [
+     "ul",
+     [
+      "<b>常染色质</b>：较松散，富含活跃基因；<b>异染色质</b>：高度凝缩，基因大多沉默（如着丝粒、端粒附近）。",
+      "<b>环与拓扑关联结构域（TAD）</b>：黏连蛋白（cohesin）把 DNA 挤出成环，在 CTCF 结合位点处停下，使增强子与特定启动子在空间上靠近。",
+      "<b>染色体疆域</b>：间期每条染色体占据细胞核中相对固定的区域。",
+      "有丝分裂中期染色体最凝缩，总压缩比约 $10^4$。"
+     ],
+     [
+      "<b>Euchromatin</b>: looser, rich in active genes; <b>heterochromatin</b>: highly condensed, mostly silent (e.g. near centromeres and telomeres).",
+      "<b>Loops and TADs</b>: cohesin extrudes DNA loops that stop at CTCF-bound sites, bringing enhancers close to particular promoters in 3D.",
+      "<b>Chromosome territories</b>: in interphase each chromosome occupies its own region of the nucleus.",
+      "Metaphase chromosomes are the most condensed, with overall compaction around $10^4$."
+     ]
+    ],
+    [
+     "h",
+     "4. 组蛋白修饰：可调的包装",
+     "4. Histone modifications: adjustable packing"
+    ],
+    [
+     "p",
+     "组蛋白 N 端“尾巴”可被化学修饰。<b>乙酰化</b>赖氨酸（由 HAT 加上、HDAC 去除）中和其正电荷，削弱与 DNA 的结合，染色质变松，通常与转录激活相关；某些<b>甲基化</b>（如 H3K9me3、H3K27me3）则招募沉默蛋白，与异染色质相关，而 H3K4me3 标记活跃启动子。这些标记可被“阅读器”蛋白识别，并可在细胞分裂后部分传递，是表观遗传的重要基础。",
+     "Histone N-terminal tails can be chemically modified. <b>Acetylation</b> of lysine (added by HATs, removed by HDACs) neutralizes its positive charge, loosening the grip on DNA, and usually goes with active transcription; certain <b>methylations</b> (e.g. H3K9me3, H3K27me3) recruit silencing proteins and mark heterochromatin, while H3K4me3 marks active promoters. 'Reader' proteins recognize these marks, and some are partly inherited through cell division, a basis of epigenetics."
+    ],
+    [
+     "key",
+     "核心思想：核小体是 DNA 包装的基本单位；包装程度决定基因能否被读取，而组蛋白修饰和三维成环让细胞可以调节这种包装。",
+     "Key idea: the nucleosome is the basic packing unit; how tightly DNA is packed decides whether genes can be read, and histone marks plus 3D looping let the cell tune that packing."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第1–2课回顾：中心法则 DNA → RNA → 蛋白质；核苷酸 = 碱基 + 五碳糖 + 磷酸，链有 5′→3′ 方向，两条链反向平行。双螺旋：氢键（A–T 2 个、G–C 3 个）决定配对特异性，碱基堆积是稳定性的主要来源，骨架负电荷相互排斥、被阳离子屏蔽。B-DNA 每 bp 上升 0.34 nm、每圈约 10.5 bp，有大沟和小沟。GC 越多、盐越高，$T_m$ 越高；变性时 $A_{260}$ 升高（增色效应）。",
+     "Lessons 1–2 recap: central dogma DNA → RNA → protein; nucleotide = base + pentose + phosphate; strands run 5′→3′ and are antiparallel. Double helix: hydrogen bonds (2 for A–T, 3 for G–C) give pairing specificity, base stacking gives most of the stability, and backbone charges repel unless screened by cations. B-DNA rises 0.34 nm per bp with about 10.5 bp per turn and has major and minor grooves. More GC and more salt raise $T_m$; melting raises $A_{260}$ (hyperchromicity)."
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "人类二倍体细胞约含 $6.2\\times10^9$ bp DNA。假设全部为 B 型，每 bp 上升 0.34 nm，求 DNA 的总长度（米）。",
+     "q_en": "A human diploid cell holds about $6.2\\times10^9$ bp of DNA. Assuming all of it is B-DNA with a rise of 0.34 nm per bp, find its total length in metres.",
+     "a_zh": "$6.2\\times10^9\\times0.34\\times10^{-9}\\ \\text{m}\\approx2.1$ m。",
+     "a_en": "$6.2\\times10^9\\times0.34\\times10^{-9}\\ \\text{m}\\approx2.1$ m."
+    },
+    {
+     "q_zh": "假设某细胞的核小体重复长度（核心 DNA + 连接 DNA）为 200 bp，且 DNA 均匀地以核小体形式包装。$6.2\\times10^9$ bp 的基因组约有多少个核小体？其中多大比例的 DNA 缠绕在核心颗粒上（核心 DNA 147 bp）？",
+     "q_en": "Assume a nucleosome repeat length (core plus linker) of 200 bp and that all DNA is packed evenly into nucleosomes. About how many nucleosomes does a $6.2\\times10^9$-bp genome have, and what fraction of the DNA is wrapped in core particles (147 bp per core)?",
+     "a_zh": "$6.2\\times10^9/200=3.1\\times10^7$ 个核小体；$147/200\\approx74\\%$ 的 DNA 在核心上。",
+     "a_en": "$6.2\\times10^9/200=3.1\\times10^7$ nucleosomes; $147/200\\approx74\\%$ of the DNA is in cores."
+    },
+    {
+     "q_zh": "赖氨酸侧链在生理 pH 下带一个正电荷。组蛋白乙酰转移酶（HAT）把乙酰基加到赖氨酸侧链的氨基上，使其不再带电。预测这对 DNA–组蛋白结合和基因表达的影响，并说明 HDAC 抑制剂可能产生的效果。",
+     "q_en": "A lysine side chain carries one positive charge at physiological pH. A histone acetyltransferase (HAT) adds an acetyl group to the lysine side-chain amine, leaving it uncharged. Predict the effect on DNA–histone binding and gene expression, and what an HDAC inhibitor might do.",
+     "a_zh": "乙酰化去掉正电荷，减弱组蛋白尾巴与带负电 DNA 骨架的静电吸引，染色质变松，转录因子更易结合，表达通常上升。HDAC 抑制剂阻止去乙酰化，使乙酰化积累，许多基因表达增加（这也是某些抗癌药的原理）。",
+     "a_en": "Acetylation removes the positive charge, weakening electrostatic attraction between histone tails and the negative DNA backbone; chromatin loosens, factors bind more easily and expression usually rises. An HDAC inhibitor blocks removal, so acetylation builds up and many genes are expressed more (the basis of some anticancer drugs)."
+    },
+    {
+     "q_zh": "（较难）(a) 轻度 MNase 消化某染色质后，电泳出现约 190、380、570 bp 的条带。估计核小体重复长度和平均连接 DNA 长度（核心 DNA 取 147 bp）。(b) 假设在 10 nm 纤维中每个重复单位沿纤维轴占约 11 nm，求这一级的压缩比（DNA 长度 ÷ 纤维长度；每 bp 0.34 nm）。",
+     "q_en": "(Harder) (a) Light MNase digestion of some chromatin gives bands near 190, 380 and 570 bp. Estimate the nucleosome repeat length and the average linker length (core DNA = 147 bp). (b) If each repeat occupies about 11 nm along the axis of the 10-nm fiber, what is the packing ratio at this level (DNA length ÷ fiber length; 0.34 nm per bp)?",
+     "a_zh": "(a) 条带间距约 190 bp，即重复长度约 190 bp；连接 DNA 约 $190-147=43$ bp。(b) 每个重复 DNA 长 $190\\times0.34\\approx65$ nm，压缩比 $65/11\\approx6$。所以 10 nm 纤维只压缩约 6 倍，远不够装进细胞核，还需要更高级的折叠。",
+     "a_en": "(a) Bands are spaced about 190 bp apart, so the repeat length is about 190 bp and the linker about $190-147=43$ bp. (b) Each repeat holds $190\\times0.34\\approx65$ nm of DNA, so the packing ratio is $65/11\\approx6$. The 10-nm fiber compacts only about 6-fold, far too little for the nucleus, so higher-order folding is needed."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "用 Wallace 规则 $T_m\\approx2^\\circ\\mathrm C\\times(\\mathrm{A+T})+4^\\circ\\mathrm C\\times(\\mathrm{G+C})$ 估算 5′-GGATCCATGC-3′（10 nt）的 $T_m$。",
+     "q_en": "Use the Wallace rule $T_m\\approx2^\\circ\\mathrm C\\times(\\mathrm{A+T})+4^\\circ\\mathrm C\\times(\\mathrm{G+C})$ to estimate $T_m$ of 5′-GGATCCATGC-3′ (10 nt).",
+     "a_zh": "G=3，C=3，A=2，T=2：A+T=4，G+C=6。$T_m\\approx8+24=32^\\circ$C。",
+     "a_en": "G=3, C=3, A=2, T=2: A+T=4, G+C=6. $T_m\\approx8+24=32^\\circ$C.",
+     "from_zh": "第2课：DNA双螺旋的物理化学",
+     "from_en": "Lesson 2: Physical chemistry of the double helix"
+    },
+    {
+     "q_zh": "按查加夫规则，某双链 DNA 中 A 占 22%，G、C、T 各占多少？",
+     "q_en": "By Chargaff's rules, if A is 22% of the bases in a double-stranded DNA, what are G, C and T?",
+     "a_zh": "T=A=22%；G=C=(100−44)/2=28%。",
+     "a_en": "T = A = 22%; G = C = (100−44)/2 = 28%.",
+     "from_zh": "第1课：中心法则与核酸结构",
+     "from_en": "Lesson 1: The central dogma and nucleic acid structure"
+    }
+   ]
+  },
+  {
+   "id": "biochem",
+   "zh": "生物化学",
+   "en": "Biochemistry",
+   "refs": "MIT 7.05 / 5.07 · Stanford Biochem 200 · Lehninger《Principles of Biochemistry》 · Berg/Stryer《Biochemistry》",
+   "lesson_no": 3,
+   "total": 25,
+   "lesson": 2,
+   "title_zh": "氨基酸",
+   "title_en": "Amino acids",
+   "reading": "Lehninger, Principles of Biochemistry Ch. 3.1 · Berg/Stryer Ch. 2.1–2.2 · MIT 7.05 Lecture 4",
+   "lecture": [
+    [
+     "h",
+     "1. 通用结构",
+     "1. The common structure"
+    ],
+    [
+     "p",
+     "组成蛋白质的 20 种标准氨基酸都有一个 <b>α-碳</b>，连着氨基（$-\\mathrm{NH_2}$）、羧基（$-\\mathrm{COOH}$）、氢原子和侧链 R。除甘氨酸（R = H）外，α-碳是手性中心；蛋白质中的氨基酸都是 <b>L 型</b>。",
+     "All 20 standard amino acids share an <b>α-carbon</b> bonded to an amino group ($-\\mathrm{NH_2}$), a carboxyl group ($-\\mathrm{COOH}$), a hydrogen and a side chain R. Except glycine (R = H), the α-carbon is chiral, and proteins use only the <b>L</b> form."
+    ],
+    [
+     "h",
+     "2. 按侧链分类",
+     "2. Grouping by side chain"
+    ],
+    [
+     "ul",
+     [
+      "<b>非极性脂肪族</b>：Gly、Ala、Val、Leu、Ile、Met、Pro（Pro 的侧链与主链氮成环，常打断螺旋）。",
+      "<b>芳香族</b>：Phe、Tyr、Trp（Tyr、Trp 在 280 nm 吸收紫外光，用来测蛋白浓度）。",
+      "<b>极性不带电</b>：Ser、Thr、Cys、Asn、Gln（两个 Cys 可氧化成二硫键）。",
+      "<b>带正电（碱性）</b>：Lys、Arg、His。",
+      "<b>带负电（酸性）</b>：Asp、Glu。"
+     ],
+     [
+      "<b>Nonpolar aliphatic</b>: Gly, Ala, Val, Leu, Ile, Met, Pro (Pro's side chain loops back to the backbone N and often breaks helices).",
+      "<b>Aromatic</b>: Phe, Tyr, Trp (Tyr and Trp absorb UV at 280 nm, used to measure protein concentration).",
+      "<b>Polar uncharged</b>: Ser, Thr, Cys, Asn, Gln (two Cys can oxidize to a disulfide bond).",
+      "<b>Positively charged (basic)</b>: Lys, Arg, His.",
+      "<b>Negatively charged (acidic)</b>: Asp, Glu."
+     ]
+    ],
+    [
+     "h",
+     "3. 两性离子与滴定",
+     "3. Zwitterions and titration"
+    ],
+    [
+     "p",
+     "在中性 pH，氨基酸以<b>两性离子</b>存在：$\\mathrm{^+H_3N{-}CHR{-}COO^-}$。以甘氨酸为例（25°C）：α-羧基 $\\mathrm pK_1=2.34$，α-氨基 $\\mathrm pK_2=9.60$。用 NaOH 滴定时曲线有两个平台（缓冲区），中心分别在两个 $\\mathrm pK_a$ 处；每个基团的质子化状态由第1课的 Henderson–Hasselbalch 方程决定：",
+     "At neutral pH an amino acid is a <b>zwitterion</b>: $\\mathrm{^+H_3N{-}CHR{-}COO^-}$. For glycine (25°C): α-carboxyl $\\mathrm pK_1=2.34$, α-amino $\\mathrm pK_2=9.60$. Titrating with NaOH gives two plateaus (buffer zones) centred on the two $\\mathrm pK_a$ values; each group's protonation follows lesson 1's Henderson–Hasselbalch equation:"
+    ],
+    [
+     "m",
+     "\\mathrm{pH}=\\mathrm pK_a+\\log\\frac{[\\text{去质子化形式 deprotonated}]}{[\\text{质子化形式 protonated}]}"
+    ],
+    [
+     "h",
+     "4. 等电点 pI",
+     "4. Isoelectric point pI"
+    ],
+    [
+     "p",
+     "<b>等电点</b>是平均净电荷为零的 pH，此时分子在电场中不移动。取夹着电中性形式的两个 $\\mathrm pK_a$ 的平均值：",
+     "The <b>isoelectric point</b> is the pH at which the average net charge is zero, so the molecule does not move in an electric field. Average the two $\\mathrm pK_a$ values that flank the neutral form:"
+    ],
+    [
+     "ul",
+     [
+      "无电离侧链：$\\mathrm pI=\\frac{\\mathrm pK_1+\\mathrm pK_2}{2}$。甘氨酸：$\\frac{2.34+9.60}{2}=5.97$。",
+      "酸性侧链（Asp、Glu）：取两个<b>酸性</b> $\\mathrm pK_a$（α-COOH 与侧链）的平均。",
+      "碱性侧链（Lys、Arg、His）：取两个<b>碱性</b> $\\mathrm pK_a$（α-NH₃⁺ 与侧链）的平均。"
+     ],
+     [
+      "No ionizable side chain: $\\mathrm pI=\\frac{\\mathrm pK_1+\\mathrm pK_2}{2}$. Glycine: $\\frac{2.34+9.60}{2}=5.97$.",
+      "Acidic side chain (Asp, Glu): average the two <b>acidic</b> $\\mathrm pK_a$ values (α-COOH and side chain).",
+      "Basic side chain (Lys, Arg, His): average the two <b>basic</b> $\\mathrm pK_a$ values (α-NH₃⁺ and side chain)."
+     ]
+    ],
+    [
+     "p",
+     "组氨酸侧链（咪唑）$\\mathrm pK_a\\approx6.0$，接近生理 pH，所以它能在酶活性中心中既接受又给出质子。注意：氨基酸进入肽链后，$\\mathrm pK_a$ 值会随局部环境改变。",
+     "Histidine's imidazole side chain has $\\mathrm pK_a\\approx6.0$, close to physiological pH, so it can both accept and donate protons in enzyme active sites. Note that $\\mathrm pK_a$ values shift with the local environment once residues are in a protein."
+    ],
+    [
+     "key",
+     "核心思想：氨基酸的性质由侧链决定；每个可电离基团都按 Henderson–Hasselbalch 方程质子化；pI 是夹着中性形式的两个 pKa 的平均值。",
+     "Key idea: side chains set an amino acid's character; every ionizable group follows Henderson–Hasselbalch; pI is the mean of the two pKa values flanking the neutral form."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第1–2课回顾：25°C 时 $K_w=1.0\\times10^{-14}$，$\\mathrm{pH}=-\\log[\\mathrm{H^+}]$；Henderson–Hasselbalch：$\\mathrm{pH}=\\mathrm pK_a+\\log\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]}$，缓冲液在 $\\mathrm{pH}=\\mathrm pK_a\\pm1$ 内最有效。自由能：$\\Delta G=\\Delta H-T\\Delta S$；$\\Delta G=\\Delta G^{\\circ\\prime}+RT\\ln Q$；$\\Delta G^{\\circ\\prime}=-RT\\ln K'_{eq}$（25°C 时 $2.303RT\\approx5.71$ kJ/mol）；ATP 水解 $\\Delta G^{\\circ\\prime}=-30.5$ kJ/mol，可偶联驱动吸能反应。",
+     "Lessons 1–2 recap: at 25°C $K_w=1.0\\times10^{-14}$, $\\mathrm{pH}=-\\log[\\mathrm{H^+}]$; Henderson–Hasselbalch: $\\mathrm{pH}=\\mathrm pK_a+\\log\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]}$, and buffers work best within $\\mathrm{pH}=\\mathrm pK_a\\pm1$. Free energy: $\\Delta G=\\Delta H-T\\Delta S$; $\\Delta G=\\Delta G^{\\circ\\prime}+RT\\ln Q$; $\\Delta G^{\\circ\\prime}=-RT\\ln K'_{eq}$ ($2.303RT\\approx5.71$ kJ/mol at 25°C); ATP hydrolysis has $\\Delta G^{\\circ\\prime}=-30.5$ kJ/mol and drives uphill reactions by coupling."
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "丙氨酸在 25°C 的 $\\mathrm pK_1=2.34$（α-COOH），$\\mathrm pK_2=9.69$（α-NH₃⁺），侧链不电离。求其 pI。",
+     "q_en": "At 25°C alanine has $\\mathrm pK_1=2.34$ (α-COOH) and $\\mathrm pK_2=9.69$ (α-NH₃⁺), with no ionizable side chain. Find its pI.",
+     "a_zh": "$\\mathrm pI=\\frac{2.34+9.69}{2}\\approx6.02$。",
+     "a_en": "$\\mathrm pI=\\frac{2.34+9.69}{2}\\approx6.02$."
+    },
+    {
+     "q_zh": "天冬氨酸在 25°C：$\\mathrm pK_1=1.88$（α-COOH），$\\mathrm pK_R=3.65$（侧链 COOH），$\\mathrm pK_2=9.60$（α-NH₃⁺）。赖氨酸：$\\mathrm pK_1=2.18$，$\\mathrm pK_2=8.95$（α-NH₃⁺），$\\mathrm pK_R=10.53$（侧链 NH₃⁺）。分别求 pI。",
+     "q_en": "At 25°C aspartate has $\\mathrm pK_1=1.88$ (α-COOH), $\\mathrm pK_R=3.65$ (side-chain COOH), $\\mathrm pK_2=9.60$ (α-NH₃⁺). Lysine has $\\mathrm pK_1=2.18$, $\\mathrm pK_2=8.95$ (α-NH₃⁺), $\\mathrm pK_R=10.53$ (side-chain NH₃⁺). Find each pI.",
+     "a_zh": "Asp：中性形式夹在两个酸性基团之间，$\\mathrm pI=\\frac{1.88+3.65}{2}\\approx2.77$。Lys：夹在两个碱性基团之间，$\\mathrm pI=\\frac{8.95+10.53}{2}=9.74$。",
+     "a_en": "Asp: the neutral form sits between the two acidic groups, $\\mathrm pI=\\frac{1.88+3.65}{2}\\approx2.77$. Lys: between the two basic groups, $\\mathrm pI=\\frac{8.95+10.53}{2}=9.74$."
+    },
+    {
+     "q_zh": "组氨酸侧链 $\\mathrm pK_a=6.0$（25°C，假设为游离氨基酸）。在 pH 7.0 时，侧链质子化（带正电）的比例是多少？在 pH 5.0 时呢？",
+     "q_en": "Histidine's side chain has $\\mathrm pK_a=6.0$ (25°C, free amino acid assumed). What fraction of side chains is protonated (positive) at pH 7.0? At pH 5.0?",
+     "a_zh": "pH 7.0：$\\frac{[\\text{去质子}]}{[\\text{质子化}]}=10^{1}=10$，质子化比例 $\\frac1{11}\\approx9\\%$。pH 5.0：比值 $10^{-1}$，质子化比例 $\\frac{10}{11}\\approx91\\%$。",
+     "a_en": "pH 7.0: $\\frac{[\\text{deprot.}]}{[\\text{prot.}]}=10^{1}=10$, so protonated fraction $\\frac1{11}\\approx9\\%$. pH 5.0: ratio $10^{-1}$, protonated fraction $\\frac{10}{11}\\approx91\\%$."
+    },
+    {
+     "q_zh": "（较难）甘氨酸 $\\mathrm pK_1=2.34$，$\\mathrm pK_2=9.60$（25°C）。假设两个基团独立电离（两 pKa 相差 7 个单位以上，近似成立）。分别求 pH 2.34、5.97、9.60 时的平均净电荷，并说明在 pH 6 的电泳中甘氨酸和赖氨酸（pI 9.74）各向哪极移动。",
+     "q_en": "(Harder) Glycine has $\\mathrm pK_1=2.34$ and $\\mathrm pK_2=9.60$ (25°C). Assume the two groups ionize independently (fine here, since the pKa values differ by over 7 units). Find the average net charge at pH 2.34, 5.97 and 9.60, and say which electrode glycine and lysine (pI 9.74) move toward in electrophoresis at pH 6.",
+     "a_zh": "pH 2.34：羧基一半为 $\\mathrm{COO^-}$（−0.5），氨基几乎全为 $\\mathrm{NH_3^+}$（+1），净 +0.5。pH 5.97：羧基几乎全 −1，氨基几乎全 +1，净 0（即 pI）。pH 9.60：羧基 −1，氨基一半质子化 +0.5，净 −0.5。pH 6 时甘氨酸 pH≈pI，几乎不动；赖氨酸 pH < pI，带正电，移向负极（阴极）。",
+     "a_en": "pH 2.34: carboxyl half $\\mathrm{COO^-}$ (−0.5), amino essentially all $\\mathrm{NH_3^+}$ (+1): net +0.5. pH 5.97: carboxyl ≈ −1, amino ≈ +1: net 0 (the pI). pH 9.60: carboxyl −1, amino half protonated (+0.5): net −0.5. At pH 6 glycine is at its pI and barely moves; lysine is below its pI, positively charged, and moves to the negative electrode (cathode)."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "某反应 $\\Delta G^{\\circ\\prime}=+11.4$ kJ/mol（25°C，$T=298$ K，取 $2.303RT=5.71$ kJ/mol）。求 $K'_{eq}$。",
+     "q_en": "A reaction has $\\Delta G^{\\circ\\prime}=+11.4$ kJ/mol (25°C, $T=298$ K; use $2.303RT=5.71$ kJ/mol). Find $K'_{eq}$.",
+     "a_zh": "$\\log K'_{eq}=-\\frac{11.4}{5.71}\\approx-2.0$，$K'_{eq}\\approx0.01$。",
+     "a_en": "$\\log K'_{eq}=-\\frac{11.4}{5.71}\\approx-2.0$, so $K'_{eq}\\approx0.01$.",
+     "from_zh": "第2课：生物热力学：自由能",
+     "from_en": "Lesson 2: Bioenergetics: free energy"
+    },
+    {
+     "q_zh": "25°C 时 $K_w=1.0\\times10^{-14}$。0.001 M NaOH 溶液（完全电离）的 pH 是多少？",
+     "q_en": "At 25°C, $K_w=1.0\\times10^{-14}$. What is the pH of 0.001 M NaOH (fully dissociated)?",
+     "a_zh": "$[\\mathrm{OH^-}]=10^{-3}$，$[\\mathrm{H^+}]=10^{-11}$，pH = 11。",
+     "a_en": "$[\\mathrm{OH^-}]=10^{-3}$, $[\\mathrm{H^+}]=10^{-11}$, pH = 11.",
+     "from_zh": "第1课：水、pH与缓冲液",
+     "from_en": "Lesson 1: Water, pH and buffers"
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "zh": "普通物理学",
+   "en": "General Physics",
+   "refs": "MIT 8.01/8.02 · Princeton PHY 103/104 · Stanford Physics 41/43 · Halliday, Resnick & Walker《Fundamentals of Physics》 · Kleppner & Kolenkow《An Introduction to Mechanics》 · Purcell《Electricity and Magnetism》",
+   "lesson_no": 3,
+   "total": 34,
+   "lesson": 2,
+   "title_zh": "抛体运动与相对运动",
+   "title_en": "Projectile and relative motion",
+   "reading": "Halliday, Resnick & Walker §4.4–4.7 · Kleppner & Kolenkow §1.9 · MIT 8.01 Week 2 · Princeton PHY 103 Lecture 3",
+   "lecture": [
+    [
+     "h",
+     "1. 抛体运动的模型",
+     "1. The projectile model"
+    ],
+    [
+     "p",
+     "忽略空气阻力，且在地面附近 $g$ 视为常量（本课取 $g=9.8$ m/s²，竖直向下）。则加速度恒为 $\\vec a=-g\\hat{\\jmath}$：水平方向匀速，竖直方向匀加速，两者独立（上一课的关键事实）。",
+     "Ignore air resistance and treat $g$ as constant near the ground (this lesson uses $g=9.8$ m/s², downward). Then $\\vec a=-g\\hat{\\jmath}$: constant velocity horizontally, constant acceleration vertically, independently (last lesson's key fact)."
+    ],
+    [
+     "m",
+     "x=v_0\\cos\\theta\\,t,\\qquad y=v_0\\sin\\theta\\,t-\\tfrac12gt^2,\\qquad v_x=v_0\\cos\\theta,\\qquad v_y=v_0\\sin\\theta-gt"
+    ],
+    [
+     "p",
+     "消去 $t$ 得轨迹 $y=x\\tan\\theta-\\frac{g}{2v_0^2\\cos^2\\theta}x^2$，是一条抛物线。",
+     "Eliminating $t$ gives the path $y=x\\tan\\theta-\\frac{g}{2v_0^2\\cos^2\\theta}x^2$, a parabola."
+    ],
+    [
+     "h",
+     "2. 落回同一高度时的三个公式",
+     "2. Three formulas for landing at launch height"
+    ],
+    [
+     "m",
+     "T=\\frac{2v_0\\sin\\theta}{g},\\qquad H=\\frac{v_0^2\\sin^2\\theta}{2g},\\qquad R=\\frac{v_0^2\\sin2\\theta}{g}"
+    ],
+    [
+     "p",
+     "最高点 $v_y=0$ 但 $v_x\\neq0$，速度不为零。射程在 $\\theta=45^\\circ$ 时最大（$R_{max}=v_0^2/g$），且互余的两个角（如 $30^\\circ$ 与 $60^\\circ$）射程相同。<b>这些公式只适用于起点和落点等高</b>；高度不同时要回到分量方程解 $t$。",
+     "At the top $v_y=0$ but $v_x\\neq0$, so the speed is not zero. Range peaks at $\\theta=45^\\circ$ ($R_{max}=v_0^2/g$), and complementary angles such as $30^\\circ$ and $60^\\circ$ give equal ranges. <b>These formulas hold only when launch and landing heights are equal</b>; otherwise go back to the component equations and solve for $t$."
+    ],
+    [
+     "h",
+     "3. 相对运动",
+     "3. Relative motion"
+    ],
+    [
+     "p",
+     "速度依赖参考系。记 $\\vec v_{AB}$ 为 A 相对 B 的速度，则速度按“下标链”相加：",
+     "Velocity depends on the reference frame. Writing $\\vec v_{AB}$ for A's velocity relative to B, velocities add along the subscript chain:"
+    ],
+    [
+     "m",
+     "\\vec v_{AC}=\\vec v_{AB}+\\vec v_{BC},\\qquad \\vec v_{BA}=-\\vec v_{AB}"
+    ],
+    [
+     "p",
+     "例：船相对水速度 4 m/s 垂直河岸，水相对岸 3 m/s 顺流，则船相对岸 $\\sqrt{4^2+3^2}=5$ m/s。若两个参考系相对匀速运动，它们测得的加速度相同（这是伽利略相对性，下一课牛顿定律的基础）。",
+     "Example: a boat moves 4 m/s across the river relative to the water, and the water moves 3 m/s downstream relative to the shore, so the boat moves $\\sqrt{4^2+3^2}=5$ m/s relative to the shore. Frames moving at constant velocity relative to each other measure the same acceleration (Galilean relativity, the basis of next lesson's Newton's laws)."
+    ],
+    [
+     "key",
+     "核心思想：抛体 = 水平匀速 + 竖直匀加速，用同一个时间 $t$ 连接；相对速度按下标链相加。先画图、选坐标，再写分量方程。",
+     "Key idea: projectile = uniform horizontal motion + uniformly accelerated vertical motion, linked by the same time $t$; relative velocities add along the subscript chain. Draw, choose axes, then write component equations."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第1–2课回顾：量纲分析检查方程；一维匀加速 $v=v_0+at$，$x=x_0+v_0t+\\tfrac12at^2$，$v^2=v_0^2+2a\\Delta x$。向量分解 $A_x=A\\cos\\theta$，$A_y=A\\sin\\theta$，$A=\\sqrt{A_x^2+A_y^2}$；向量逐分量相加。二维中 $\\vec v=d\\vec r/dt$，$\\vec a=d\\vec v/dt$，$x$、$y$ 方向运动相互独立。",
+     "Lessons 1–2 recap: check equations with dimensional analysis; 1D constant acceleration $v=v_0+at$, $x=x_0+v_0t+\\tfrac12at^2$, $v^2=v_0^2+2a\\Delta x$. Components $A_x=A\\cos\\theta$, $A_y=A\\sin\\theta$, $A=\\sqrt{A_x^2+A_y^2}$; add vectors component-wise. In 2D $\\vec v=d\\vec r/dt$, $\\vec a=d\\vec v/dt$, and $x$ and $y$ motions are independent."
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "一块石头从 20.0 m 高的悬崖边以 15.0 m/s 水平抛出。忽略空气阻力，取 $g=9.8$ m/s²，地面水平。求落地时间、水平距离和落地速度大小。",
+     "q_en": "A stone is thrown horizontally at 15.0 m/s from the edge of a 20.0 m cliff. Ignore air resistance, take $g=9.8$ m/s², level ground below. Find the fall time, horizontal distance and landing speed.",
+     "a_zh": "$20=\\tfrac12(9.8)t^2$，$t=\\sqrt{40/9.8}\\approx2.02$ s；$x=15\\times2.02\\approx30.3$ m；$v_y=9.8\\times2.02\\approx19.8$ m/s，速度 $\\sqrt{15^2+19.8^2}\\approx24.8$ m/s。",
+     "a_en": "$20=\\tfrac12(9.8)t^2$, $t=\\sqrt{40/9.8}\\approx2.02$ s; $x=15\\times2.02\\approx30.3$ m; $v_y=9.8\\times2.02\\approx19.8$ m/s, speed $\\sqrt{15^2+19.8^2}\\approx24.8$ m/s."
+    },
+    {
+     "q_zh": "足球从水平地面以 20.0 m/s、仰角 $30^\\circ$ 踢出，忽略空气阻力，取 $g=9.8$ m/s²，落点与起点等高。求飞行时间、最大高度和射程。",
+     "q_en": "A ball is kicked from level ground at 20.0 m/s, $30^\\circ$ above horizontal. Ignore air resistance, $g=9.8$ m/s², landing at launch height. Find time of flight, maximum height and range.",
+     "a_zh": "$T=\\frac{2(20)(0.5)}{9.8}\\approx2.04$ s；$H=\\frac{400\\times0.25}{19.6}\\approx5.10$ m；$R=\\frac{400\\sin60^\\circ}{9.8}\\approx35.3$ m。",
+     "a_en": "$T=\\frac{2(20)(0.5)}{9.8}\\approx2.04$ s; $H=\\frac{400\\times0.25}{19.6}\\approx5.10$ m; $R=\\frac{400\\sin60^\\circ}{9.8}\\approx35.3$ m."
+    },
+    {
+     "q_zh": "河宽 80 m，水流相对河岸 3.0 m/s，两岸平行、水速处处相同。小船相对水的速率为 4.0 m/s。(a) 船头垂直对岸，过河时间和顺流漂移距离各多少？(b) 若要到达正对岸，船头应朝向上游偏多少度？过河需多久？",
+     "q_en": "A river 80 m wide flows at 3.0 m/s relative to the shore (straight parallel banks, uniform current). A boat moves at 4.0 m/s relative to the water. (a) Heading straight across, how long does it take and how far downstream does it drift? (b) To land directly opposite, how far upstream must it head, and how long does the crossing take?",
+     "a_zh": "(a) $t=80/4=20$ s，漂移 $3\\times20=60$ m。(b) 需 $4\\sin\\varphi=3$，$\\varphi=\\arcsin0.75\\approx48.6^\\circ$（相对垂直于岸的方向偏向上游）；横向速度 $\\sqrt{16-9}=\\sqrt7\\approx2.65$ m/s，$t=80/2.65\\approx30.2$ s。",
+     "a_en": "(a) $t=80/4=20$ s, drift $3\\times20=60$ m. (b) Need $4\\sin\\varphi=3$, $\\varphi=\\arcsin0.75\\approx48.6^\\circ$ upstream from the perpendicular; cross-stream speed $\\sqrt{16-9}=\\sqrt7\\approx2.65$ m/s, so $t=80/2.65\\approx30.2$ s."
+    },
+    {
+     "q_zh": "（较难）球从地面以 25.0 m/s 抛出，仰角 $\\theta$ 满足 $\\sin\\theta=0.80$、$\\cos\\theta=0.60$。前方水平距离 30.0 m 处有一堵 10.0 m 高的墙。忽略空气阻力，取 $g=9.8$ m/s²。球能否越过墙？到达墙时球是在上升还是下降？",
+     "q_en": "(Harder) A ball leaves the ground at 25.0 m/s at angle $\\theta$ with $\\sin\\theta=0.80$, $\\cos\\theta=0.60$. A 10.0 m tall wall stands 30.0 m away horizontally. Ignore air resistance, $g=9.8$ m/s². Does the ball clear the wall, and is it rising or falling when it gets there?",
+     "a_zh": "$v_x=15$ m/s，$v_y=20$ m/s。到墙时间 $t=30/15=2.0$ s，高度 $y=20(2)-4.9(4)=20.4$ m > 10 m，越过墙，高出 10.4 m。此时 $v_y=20-9.8(2)=0.4$ m/s > 0，仍在（略微）上升，接近最高点（最高点在 $t=20/9.8\\approx2.04$ s）。",
+     "a_en": "$v_x=15$ m/s, $v_y=20$ m/s. Reaching the wall takes $t=30/15=2.0$ s, height $y=20(2)-4.9(4)=20.4$ m > 10 m, so it clears by 10.4 m. Then $v_y=20-9.8(2)=0.4$ m/s > 0: still (barely) rising, just before the peak at $t=20/9.8\\approx2.04$ s."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "质点位置 $\\vec r(t)=(t^2-1)\\,\\hat{\\imath}+3t\\,\\hat{\\jmath}$（米，$t$ 以秒计）。求 $t=2$ s 时的速度和加速度。",
+     "q_en": "A particle has $\\vec r(t)=(t^2-1)\\,\\hat{\\imath}+3t\\,\\hat{\\jmath}$ (m, $t$ in s). Find its velocity and acceleration at $t=2$ s.",
+     "a_zh": "$\\vec v=2t\\,\\hat{\\imath}+3\\hat{\\jmath}$，$t=2$ 时 $4\\hat{\\imath}+3\\hat{\\jmath}$ m/s（速率 5 m/s）；$\\vec a=2\\hat{\\imath}$ m/s²（恒定）。",
+     "a_en": "$\\vec v=2t\\,\\hat{\\imath}+3\\hat{\\jmath}$, so $4\\hat{\\imath}+3\\hat{\\jmath}$ m/s at $t=2$ (speed 5 m/s); $\\vec a=2\\hat{\\imath}$ m/s² (constant).",
+     "from_zh": "第2课：向量与二维运动",
+     "from_en": "Lesson 2: Vectors and 2D motion"
+    },
+    {
+     "q_zh": "物体从静止自由下落 45.0 m（忽略空气阻力，$g=9.8$ m/s²）。用时多久？落地速度多大？",
+     "q_en": "An object falls from rest through 45.0 m (ignore air resistance, $g=9.8$ m/s²). How long does it take, and how fast is it moving at the bottom?",
+     "a_zh": "$t=\\sqrt{2(45)/9.8}\\approx3.03$ s；$v=\\sqrt{2(9.8)(45)}\\approx29.7$ m/s。",
+     "a_en": "$t=\\sqrt{2(45)/9.8}\\approx3.03$ s; $v=\\sqrt{2(9.8)(45)}\\approx29.7$ m/s.",
+     "from_zh": "第1课：一维运动学",
+     "from_en": "Lesson 1: 1D kinematics"
+    }
+   ]
+  }
+ ]
+}
