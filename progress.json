@@ -1,39 +1,39 @@
 {
  "subjects": {
   "calc": {
-   "last_lesson_index": 5,
-   "last_title": "乘积、商法则",
-   "last_date": "2026-12-13"
+   "last_lesson_index": 6,
+   "last_title": "链式法则",
+   "last_date": "2026-12-14"
   },
   "linalg": {
-   "last_lesson_index": 5,
-   "last_title": "逆矩阵",
-   "last_date": "2026-12-13"
+   "last_lesson_index": 6,
+   "last_title": "LU分解",
+   "last_date": "2026-12-14"
   },
   "prob": {
-   "last_lesson_index": 5,
-   "last_title": "独立性",
-   "last_date": "2026-12-13"
+   "last_lesson_index": 6,
+   "last_title": "离散随机变量与分布",
+   "last_date": "2026-12-14"
   },
   "genetics": {
-   "last_lesson_index": 5,
-   "last_title": "伴性遗传",
-   "last_date": "2026-12-13"
+   "last_lesson_index": 6,
+   "last_title": "基因互作与上位性",
+   "last_date": "2026-12-14"
   },
   "molbio": {
-   "last_lesson_index": 5,
-   "last_title": "转录（原核）",
-   "last_date": "2026-12-13"
+   "last_lesson_index": 6,
+   "last_title": "转录（真核）与RNA聚合酶II",
+   "last_date": "2026-12-14"
   },
   "biochem": {
-   "last_lesson_index": 5,
-   "last_title": "蛋白质折叠",
-   "last_date": "2026-12-13"
+   "last_lesson_index": 6,
+   "last_title": "肌红蛋白、血红蛋白与协同性",
+   "last_date": "2026-12-14"
   },
   "physics": {
-   "last_lesson_index": 5,
-   "last_title": "圆周运动",
-   "last_date": "2026-12-13"
+   "last_lesson_index": 6,
+   "last_title": "功与动能",
+   "last_date": "2026-12-14"
   }
  },
  "history": [
@@ -107,6 +107,18 @@
     "molbio": 5,
     "biochem": 5,
     "physics": 5
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "lessons": {
+    "calc": 6,
+    "linalg": 6,
+    "prob": 6,
+    "genetics": 6,
+    "molbio": 6,
+    "biochem": 6,
+    "physics": 6
    }
   }
  ]

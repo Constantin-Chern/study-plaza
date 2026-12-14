@@ -1,6 +1,18 @@
 {
  "days": [
   {
+   "date": "2026-12-14",
+   "topics": {
+    "calc": "链式法则",
+    "linalg": "LU分解",
+    "prob": "离散随机变量与分布",
+    "genetics": "基因互作与上位性",
+    "molbio": "转录（真核）与RNA聚合酶II",
+    "biochem": "肌红蛋白、血红蛋白与协同性",
+    "physics": "功与动能"
+   }
+  },
+  {
    "date": "2026-12-13",
    "topics": {
     "calc": "乘积、商法则",

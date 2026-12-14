@@ -1,0 +1,1356 @@
+{
+ "date": "2026-12-14",
+ "built_utc": "2026-12-14T06:00Z",
+ "note": {
+  "zh": "本期于美东时间12月14日凌晨（北京时间12月14日下午）发布，覆盖美东12月12日晚至12月13日（周日）的事件。BBC、纽约时报、路透社和联合早报的网站拒绝本站的自动抓取；今天链接了一条联合早报原文（霍尔木兹海峡油轮触雷）、两条BBC和三条纽约时报原文，以及一篇路透社“Take Five”的转载，其余为交叉报道同一事件的可信媒体。",
+  "en": "This edition went out early on Dec. 14 US Eastern time (afternoon of Dec. 14 in Beijing) and covers late Dec. 12 through Sunday Dec. 13 ET. BBC, NYT, Reuters and Lianhe Zaobao block this site's automated builder; today we link one Lianhe Zaobao original (the Hormuz mine strikes), two BBC and three NYT originals and a syndicated Reuters 'Take Five', plus credible outlets cross-reporting the same events."
+ },
+ "politics": [
+  {
+   "tag_zh": "中东/能源",
+   "tag_en": "Middle East / Energy",
+   "title_zh": "伊朗革命卫队称三艘油轮在霍尔木兹海峡触雷起火，并指美军战机护航“未能保障通行”",
+   "title_en": "Iran's Revolutionary Guards say three tankers hit sea mines and caught fire in the Strait of Hormuz despite a US air escort",
+   "zh": "伊朗伊斯兰革命卫队12月13日通过官方电视台宣布，三艘“违规油轮”自周六夜间起在霍尔木兹海峡触雷爆炸起火：一艘在海峡东部，两艘在阿曼加纳姆岛以北水域。伊朗拒绝阿曼一侧的南部航道，要求船只经伊朗控制的北部航道并获其军方许可，称“美国战机的昂贵护航”也无法阻止事故，并警告将“坚决处置”违规者。外界尚无法独立核实。自2月28日美以伊战争爆发以来，海峡已发生约197起涉船事件，日均通行量一度从125–140艘降至不足10艘。布伦特油价已从高峰的逾110美元回落至约85美元，新的触雷事件可能重燃航运保险和油价风险。",
+   "en": "On Dec. 13 Iran's IRGC said on state TV that three 'violating' tankers struck mines and caught fire from Saturday night: one in the eastern strait and two north of Oman's Ghannam Island. Iran rejects the southern route on Oman's side and demands ships use a northern lane it controls, with military permission; it said a 'costly' US fighter escort failed to protect them and warned of firm action. The claims are not independently confirmed. Since the US–Israel–Iran war began on Feb. 28, about 197 shipping incidents have been logged and daily transits have at times fallen below 10 from 125–140. Brent has eased from over $110 to about $85; fresh mine strikes revive shipping-insurance and oil-price risk.",
+   "links": [
+    {
+     "label": "联合早报 Zaobao",
+     "url": "https://www.zaobao.com/news/world/story20261213-10148025"
+    },
+    {
+     "label": "Yahoo News (IntelliNews)",
+     "url": "https://www.yahoo.com/news/world/articles/three-tankers-catch-fire-strait-143613017.html"
+    },
+    {
+     "label": "Bernama",
+     "url": "https://www.bernama.com/en/world/news.php?id=2647683"
+    }
+   ]
+  },
+  {
+   "tag_zh": "货币政策",
+   "tag_en": "Central banks",
+   "title_zh": "“超级央行周”来临：欧洲央行、英国央行和日本央行本周或同步加息，日元在1美元兑161附近承压",
+   "title_en": "Super central-bank week: the ECB, Bank of England and Bank of Japan may all hike this week, with the yen near 161 per dollar",
+   "zh": "在美联储上周加息至4.00%–4.25%之后，本周是2026年最后一个完整交易周。路透社“Take Five”指出，欧洲央行周四预计年内第三次加息，以压制高于2%目标的通胀；英国央行11月三年多来首次加息，市场认为周四再加息25个基点的概率约75%；日本央行周五加息25个基点被视为几乎确定，美元兑日元约161，存在干预风险。挪威、瑞典预计按兵不动。美国本周还将公布11月零售销售和PPI，美光、甲骨文发布财报。主要央行同步收紧意味着全球融资成本继续上升，对高估值资产和新兴市场形成压力。",
+   "en": "After last week's Fed hike to 4.00–4.25%, this is 2026's last full trading week. Reuters' Take Five says the ECB is expected on Thursday to hike for a third time this year to curb above-target inflation; the Bank of England, which hiked in November for the first time in over three years, is priced at about 75% for another 25bp on Thursday; and a 25bp Bank of Japan hike on Friday is seen as near-certain, with USD/JPY around 161 and intervention risk. Norway and Sweden are expected to hold. US retail sales and PPI and Micron and Oracle earnings are also due. Synchronized tightening raises global funding costs and weighs on richly valued assets and emerging markets.",
+   "links": [
+    {
+     "label": "Reuters via Investing.com",
+     "url": "https://www.investing.com/news/economy-news/take-five-2026s-last-act-5081251"
+    },
+    {
+     "label": "第一财经 Yicai",
+     "url": "https://www.yicai.com/news/103479962.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "外交/贸易",
+   "tag_en": "Diplomacy / Trade",
+   "title_zh": "迈阿密G20峰会周一开幕：万斯对企业界宣称“全球主义时代已经结束”，特朗普预计签署美越贸易协议",
+   "title_en": "Miami G20 opens Monday: Vance tells CEOs 'the era of globalism is over'; Trump expected to sign a Vietnam trade deal",
+   "zh": "二十国集团领导人峰会12月14–15日在佛罗里达州多拉尔（迈阿密）举行，议题包括监管、能源供应链和人工智能，峰会后英国接任G20主席国。副总统万斯在峰会前的商业论坛上对《财富》100强企业高管说“全球主义时代已经结束”，要求企业优先雇用美国工人，并称赞IBM停止为大部分咨询岗位担保H-1B签证。白宫称特朗普预计签署与越南的贸易协议，会见土耳其总统埃尔多安，并于周二宴请习近平；官员表示不会有重大谈判，但特朗普希望延长1月10日到期的中美贸易休战。",
+   "en": "G20 leaders meet Dec. 14–15 at Doral near Miami, with regulation, energy supply chains and AI on the agenda; Britain then takes over the presidency. At a pre-summit business forum, Vice President Vance told Fortune 100 executives 'the era of globalism is over', urged them to put American workers first and praised IBM for ending most H-1B sponsorship for consulting jobs. The White House says Trump is expected to sign a Vietnam trade deal, meet Turkey's Erdogan and host Xi Jinping for dinner on Tuesday; officials expect no major negotiations, but Trump wants to extend the US–China truce that expires on Jan. 10.",
+   "links": [
+    {
+     "label": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit"
+    },
+    {
+     "label": "CNBC (Vietnam, Xi)",
+     "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+    },
+    {
+     "label": "Straits Times",
+     "url": "https://www.straitstimes.com/world/united-states/trump-to-host-xi-for-dinner-at-end-of-g20-summit"
+    }
+   ]
+  },
+  {
+   "tag_zh": "贸易",
+   "tag_en": "Trade",
+   "title_zh": "加拿大与印度完成自贸协定谈判：逾95%双边贸易将减免关税，两国关系从互逐外交官走向和解",
+   "title_en": "Canada and India conclude a free-trade deal cutting or removing tariffs on over 95% of trade, two years after expelling each other's diplomats",
+   "zh": "加拿大总理卡尼与印度总理莫迪12月12日在渥太华宣布完成自由贸易协定谈判，协定将削减或取消两国间95%以上贸易的关税，计划明年正式签署。两年前，两国因加拿大境内锡克族人士遇害案的指控而互相驱逐外交官，关系降至冰点。在美国关税高企、全球贸易碎片化的背景下，加拿大正加速分散出口市场，印度则希望扩大能源、农产品和技术合作。这笔协议是双边关系修复的重要标志，也是中等强度经济体绕开美国保护主义另辟贸易渠道的又一例证。",
+   "en": "Prime Ministers Mark Carney and Narendra Modi announced in Ottawa on Dec. 12 that talks on a free-trade agreement have concluded; it would cut or remove tariffs on more than 95% of bilateral trade, with signing planned next year. Two years ago the countries expelled each other's diplomats over allegations of killings of Sikh activists on Canadian soil. With high US tariffs fragmenting trade, Canada is racing to diversify exports and India wants more energy, farm and tech ties. The deal marks a real thaw and another case of middle powers building trade routes around US protectionism.",
+   "links": [
+    {
+     "label": "NYT",
+     "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+    },
+    {
+     "label": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says"
+    },
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "欧洲政治",
+   "tag_en": "European politics",
+   "title_zh": "比利时首相德韦弗因预算谈判破裂辞职，五党联合政府倒台，100亿欧元紧缩方案搁浅",
+   "title_en": "Belgian PM Bart De Wever resigns after budget talks fail; his five-party coalition collapses over €10bn in cuts",
+   "zh": "比利时首相德韦弗12月12日向国王菲利普递交辞呈并获接受，原因是其五党联合政府未能就预算达成一致。谈判目标是削减约100亿欧元开支，但联合政府中的佛兰芒社会党（Vooruit）拒绝支持削减方案。德韦弗暂任看守首相，接下来可能组建新联合政府或提前大选。比利时财政赤字和债务水平在欧元区偏高，且须同时满足欧盟财政规则和北约增加军费的要求。政府倒台使欧盟总部所在国的预算和改革再陷不确定，也反映欧洲多国在紧缩与福利之间的政治困境。",
+   "en": "Belgian Prime Minister Bart De Wever resigned on Dec. 12 and King Philippe accepted, after his five-party coalition failed to agree a budget. The talks sought about €10bn in savings, but the Flemish socialist Vooruit party refused to back the cuts. De Wever stays as caretaker; a new coalition or early elections could follow. Belgium's deficit and debt are among the euro area's higher levels while it must meet EU fiscal rules and NATO's higher defense targets. The collapse puts the EU's host country back into budget limbo and shows Europe's broader squeeze between austerity and welfare.",
+   "links": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+    },
+    {
+     "label": "NYT",
+     "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html"
+    },
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation"
+    }
+   ]
+  },
+  {
+   "tag_zh": "美国政治",
+   "tag_en": "US politics",
+   "title_zh": "共和党赢得路易斯安那两场众议院决选，中期选举最后两席尘埃落定，民主党1月仍将掌控众议院",
+   "title_en": "Republicans win both Louisiana House runoffs, the last two midterm seats; Democrats still take the House in January",
+   "zh": "据NBC和CBS预测，共和党在12月12日路易斯安那州两场联邦众议员决选中双双获胜，这是2026年中期选举最后两个未决席位。州参议员米格斯赢得原由民主党众议员克莱奥·菲尔兹代表的第六选区。两场选举在11月均无候选人得票过半，因此进入决选。结果缩小了民主党的优势，但不改变大局：民主党将从1月起掌控众议院，并同时控制参议院。这意味着特朗普执政后两年将面对分立政府，3月19日的下一轮拨款截止和对英伟达等案的国会调查都将由民主党主导。",
+   "en": "Republicans won both Louisiana US House runoffs on Dec. 12, per NBC and CBS projections, settling the final two seats of the 2026 midterms. State Sen. Blake Miguez took the 6th District seat vacated by Democratic Rep. Cleo Fields. No candidate passed 50% in November, forcing runoffs. The results trim the Democrats' margin but not the outcome: Democrats control the House from January as well as the Senate, so Trump faces divided government for his last two years, with Democrats steering the March 19 funding deadline and probes such as the Nvidia inquiry.",
+   "links": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304"
+    },
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "欧洲政治",
+   "tag_en": "European politics",
+   "title_zh": "加泰罗尼亚独派领袖普伊格德蒙特流亡九年后返回西班牙，称回国是“一种胜利”",
+   "title_en": "Catalan separatist Carles Puigdemont returns to Spain after nine years in exile, calling it 'a form of victory'",
+   "zh": "2017年加泰罗尼亚独立公投失败后出逃比利时的前自治区主席普伊格德蒙特，12月12日降落巴塞罗那，结束九年流亡。此前，西班牙法院在特赦法生效后撤销了对他的逮捕令。数千名支持者在城堡公园高呼“主席”迎接他，他重申独立诉求，称回国是“一种胜利”。他领导的“团结加泰罗尼亚”党在马德里议会的几票对桑切斯少数派政府的存续至关重要，他的回归可能改变西班牙国内政治力量对比，也重新引发关于特赦合法性的争论。",
+   "en": "Carles Puigdemont, the former Catalan leader who fled to Belgium after the failed 2017 independence bid, landed in Barcelona on Dec. 12, ending nine years in exile after the judge who sought his extradition withdrew the arrest warrant following the amnesty law. Crowds in Ciutadella Park chanted 'president'; he renewed his call for independence and called his return 'a form of victory'. His Junts party's few votes in Madrid are pivotal to Pedro Sánchez's minority government, so his return could shift Spanish politics and reopen the fight over the amnesty.",
+   "links": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/12/carles-puigdemont-returns-to-spain-says-his-return-is-a-form-of-victory"
+    },
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+    }
+   ]
+  },
+  {
+   "tag_zh": "科技/能源",
+   "tag_en": "Tech / Energy",
+   "title_zh": "得州电网审计：ERCOT排队中的362个大型用电项目保留344个；州调查发现429个数据中心选址中286个尚无客户",
+   "title_en": "Texas grid audit: ERCOT keeps 344 of 362 large projects in its queue; a state survey finds 286 of 429 proposed data-center sites have no customer",
+   "zh": "应州长阿博特要求，得州电网运营商ERCOT审计了排队等待并网的大型用电项目，保留362个中的344个，移除18个。另一项州调查发现，429个拟建数据中心选址中有286个尚未找到客户，显示AI数据中心热潮中存在大量“占位”申请。11月当选州长的民主党人伊诺霍萨将于1月19日就职，她承诺暂停审批新项目。得州是美国数据中心扩张最快的地区之一，并网排队拥堵、电价和电网可靠性正成为AI基础设施投资的现实约束。",
+   "en": "At Gov. Greg Abbott's request, grid operator ERCOT audited large loads waiting to connect, keeping 344 of 362 projects and removing 18. A separate state survey found 286 of 429 proposed data-center sites have no customer, a sign of many speculative 'placeholder' requests in the AI build-out. Democrat Gina Hinojosa, who won the governorship on Nov. 3, takes office Jan. 19 and has promised a moratorium on approvals. Texas is one of the fastest-growing US data-center hubs, and queue congestion, power prices and grid reliability are becoming real limits on AI infrastructure spending.",
+   "links": [
+    {
+     "label": "Fortune",
+     "url": "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "美国社会",
+   "tag_en": "US society",
+   "title_zh": "全美80多个城市集会悼念在纽约地铁遇袭身亡的华裔厨师梁杰才，特朗普批准其家人赴美签证",
+   "title_en": "Rallies in more than 80 US cities honor Chinese immigrant chef Jacky Liang, killed on a Brooklyn subway platform; Trump approved his family's visas",
+   "zh": "12月12日，全美80多个城市举行集会，悼念42岁的中国移民厨师梁杰才（Jacky Liang）。他于12月4日在布鲁克林地铁站台遭三名未成年人袭击后身亡；一名17岁少年已被以谋杀罪起诉，一名13岁少年也面临谋杀指控。社区领袖呼吁不要借此煽动针对非裔的情绪。特朗普表示已批准梁的家人从中国赴纽约参加葬礼的签证，家属已抵达。案件引发亚裔社区对公共交通安全和仇恨犯罪的强烈关注，也在中美关系紧张时期引起两国舆论的高度关注。",
+   "en": "Rallies were held in more than 80 US cities on Dec. 12 for Liang Jie Cai, known as Jacky, a 42-year-old Chinese immigrant chef who died on Dec. 4 after an attack by three minors on a Brooklyn subway platform. A 17-year-old has been indicted for murder and a 13-year-old also faces murder charges. Community leaders warned against using his death to stoke anti-Black sentiment. Trump said he approved visas for Liang's family to travel from China for the funeral, and they have arrived. The case has focused Asian American concern about transit safety and hate crimes and drawn wide attention in both countries.",
+   "links": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o"
+    },
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198"
+    },
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
+    }
+   ]
+  },
+  {
+   "tag_zh": "科技/公司",
+   "tag_en": "Tech / Companies",
+   "title_zh": "英伟达风波延续：黄仁勋再赴国会闭门质询，股价自调查以来跌约32%，公司向新员工补发股票并给四名高管各1500万美元留任奖",
+   "title_en": "Nvidia saga continues: Huang faces another closed-door session, shares are down ~32% since the probe began, and the company tops up newer hires' stock and gives four executives $15m retention awards",
+   "zh": "英伟达CEO黄仁勋12月11日再次在国会闭门会议上就其与一名涉嫌中国间谍女子的关系接受质询；他表示不认为对方在为中国从事间谍活动。参议员希望查明特朗普政府是否拖延了对英伟达的调查，商务部长卢特尼克将于12月17日出席参议院银行委员会听证。据《商业内幕》，自11月调查开始以来英伟达股价下跌约32%，公司为新员工发放补偿性股票，提前年度考核，并向包括CFO克雷斯在内的四名高管各发放价值1500万美元的留任奖励。作为AI行情风向标，英伟达的治理风险正在拖累整个板块。",
+   "en": "On Dec. 11 Nvidia CEO Jensen Huang again faced lawmakers in a closed-door session about his affair with an alleged Chinese spy; he says he does not believe she was spying for China. Senators want to know whether the administration stalled Nvidia probes, and Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on Dec. 17. Business Insider reports the stock is down about 32% since the probe began in November; Nvidia is giving newer hires make-up stock grants, moved annual reviews forward and gave four executives, including CFO Colette Kress, retention awards worth $15 million each. As the AI trade's bellwether, its governance risk weighs on the whole sector.",
+   "links": [
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry"
+    },
+    {
+     "label": "Business Insider",
+     "url": "https://www.businessinsider.com/nvidia-gives-newer-hires-extra-stock-jensen-huang-probe-2026-12"
+    }
+   ]
+  }
+ ],
+ "science": [
+  {
+   "tag_zh": "数学/天体力学",
+   "tag_en": "Mathematics / Celestial mechanics",
+   "title_zh": "AI辅助证明：伊利诺伊大学研究者宣布证明提出56年的萨里猜想（四体问题情形）",
+   "title_en": "AI-assisted proof: Illinois researchers announce a proof of the 56-year-old Saari conjecture for the four-body problem",
+   "zh": "萨里（Donald Saari）1970年提出：在牛顿引力下运动、互不碰撞的质点系，若其转动惯量（各质点到质心距离平方的加权和）保持不变，则整体必须像刚体一样绕质心匀速转动，两两距离固定。三体情形已于2005年左右被证明。伊利诺伊大学NCSA的Ayan Mitra与Phuong Cao宣布证明了平面四体情形，证明依赖大量计算机代数，并分别用Codex、Google Antigravity和Claude Code交叉检验代码，代码已在GitHub公开。尚未经同行评审。",
+   "en": "In 1970 Donald Saari conjectured that if point masses moving under Newtonian gravity without collisions keep a constant moment of inertia (the mass-weighted sum of squared distances to the center of mass), the system must rotate rigidly about its center with all mutual distances fixed. The three-body case was settled around 2005. Ayan Mitra and Phuong Cao of Illinois' NCSA announce a proof for four bodies in the plane, built on heavy computer algebra whose code they cross-checked with Codex, Google Antigravity and Claude Code and posted on GitHub. Not yet peer reviewed.",
+   "links": [
+    {
+     "label": "The Daily Illini",
+     "url": "https://dailyillini.com/news-stories/science-technology/2026/12/11/ui-researchers-prove-56-year-old-math-conjecture-with-ai/"
+    },
+    {
+     "label": "GitHub: am610/SAARI",
+     "url": "https://github.com/am610/SAARI"
+    }
+   ]
+  },
+  {
+   "tag_zh": "物理",
+   "tag_en": "Physics",
+   "title_zh": "PRL：首次直接测得纳米尺度“电黏滞升力”——带电小球在电解液中贴着带电壁滑动时会被推离",
+   "title_en": "PRL: the nanoscale 'electroviscous lift force' is measured, pushing a charged sphere away from a charged wall it slides past in electrolyte",
+   "zh": "理论早就预言：带电颗粒在电解液中沿带电壁面滑动时，会受到一种把它推离壁面的“电黏滞升力”，而且作用距离远超电荷屏蔽长度。波尔多大学Maali团队把半径24–56微米的玻璃球粘在原子力显微镜探针上，靠近云母平板，先测静止时的双电层力，再让平板以最高4.3毫米/秒横向移动，测到超出浮力的向上力。计算表明升力来自流动造成的离子浓度梯度等非平衡效应；高速时升力出人意料地趋于饱和。结果有助设计让胶体远离管壁的微流控器件。",
+   "en": "Theory has long predicted an 'electroviscous lift' that pushes a charged particle sliding along a charged wall in electrolyte away from the wall, acting over distances well beyond the charge-screening length. Abdelhamid Maali's team at Bordeaux glued a glass sphere of radius 24–56 µm to an atomic-force-microscope tip near a mica plate, measured the static double-layer force, then slid the plate at up to 4.3 mm/s and found an upward force beyond buoyancy. Calculations trace it to flow-induced ion-concentration gradients; surprisingly the lift plateaus at high speed. Useful for keeping colloids off microfluidic channel walls.",
+   "links": [
+    {
+     "label": "DOI 10.1103/chpr-nmhf",
+     "url": "https://doi.org/10.1103/chpr-nmhf"
+    },
+    {
+     "label": "Physics (APS) Synopsis",
+     "url": "https://physics.aps.org/articles/v19/s154"
+    }
+   ]
+  },
+  {
+   "tag_zh": "物理/光电",
+   "tag_en": "Physics / Photonics",
+   "title_zh": "PRL：一个微米级NbOI₂探测器借助体光伏效应和神经网络，同时测出光的强度、偏振和波长",
+   "title_en": "PRL: a single micrometer-scale NbOI₂ detector uses the bulk photovoltaic effect and a neural network to read light's intensity, polarization and wavelength at once",
+   "zh": "南方科技大学陈小龙等人用层状铁电半导体NbOI₂制作了一个微米尺寸的光探测器。它依靠“体光伏效应”在不加电压时产生光电流，而电流同时依赖光强、偏振角和波长；训练好的神经网络可从电信号反推出这三个参数，误差分别约为6%、4°和2纳米。与此前需要低温的扭转双层石墨烯器件不同，它在室温下工作。这类“单像素多参数”探测器有望缩小光谱仪和偏振相机的体积。",
+   "en": "Xiaolong Chen's group at the Southern University of Science and Technology built a micrometer-sized photodetector from the layered ferroelectric semiconductor NbOI₂. Through the bulk photovoltaic effect it produces current with no applied bias, and that current depends on intensity, polarization angle and wavelength together; a trained neural network recovers all three from the signal to within about 6%, 4° and 2 nm. Unlike an earlier twisted-graphene device that needed cryogenic cooling, it works at room temperature, a step toward shrinking spectrometers and polarization cameras into one pixel.",
+   "links": [
+    {
+     "label": "DOI 10.1103/pmld-l9gm",
+     "url": "https://doi.org/10.1103/pmld-l9gm"
+    },
+    {
+     "label": "Physics (APS) Synopsis",
+     "url": "https://physics.aps.org/articles/v19/s148"
+    }
+   ]
+  },
+  {
+   "tag_zh": "物理/软物质",
+   "tag_en": "Physics / Soft matter",
+   "title_zh": "Physical Review E：咖啡渍不只是“环”——气流让蒸发液滴里的颗粒堆成“沙丘”或结成表皮",
+   "title_en": "Physical Review E: coffee stains aren't just rings; airflow piles particles into 'dunes' or a surface skin in evaporating drops",
+   "zh": "咖啡液滴干后留下环状痕迹，是因为边缘蒸发更快，带动液体和颗粒向外流。韩国成均馆大学Weon团队用同步辐射X射线观察2微升二氧化硅颗粒液滴在气流中的蒸发：气流把颗粒推向迎风边缘，形成“胶体沙丘”；风速约1米/秒时颗粒覆盖约一半液面，1.5–2.0米/秒时几乎形成完整表皮，沉积物变成圆盘状。模拟和理论模型与实验吻合。调节风速可用于控制喷墨打印和电池电极涂布中的沉积结构。",
+   "en": "Coffee drops dry into rings because faster evaporation at the edge drives an outward flow. Byung Mook Weon's team at Sungkyunkwan University used synchrotron X-rays to watch 2-microliter drops of silica particles evaporate in airflow: the wind pushes particles to the windward edge into a 'colloidal dune'; at about 1 m/s particles cover half the surface and at 1.5–2.0 m/s nearly a full skin forms, giving a disk-like deposit. Simulations and theory match. Tuning airspeed could control deposits in inkjet printing and battery-electrode coating.",
+   "links": [
+    {
+     "label": "DOI 10.1103/v4jq-ll3p",
+     "url": "https://doi.org/10.1103/v4jq-ll3p"
+    },
+    {
+     "label": "Physics (APS) Synopsis",
+     "url": "https://physics.aps.org/articles/v19/s163"
+    }
+   ]
+  },
+  {
+   "tag_zh": "生态/农业",
+   "tag_en": "Ecology / Agriculture",
+   "title_zh": "Nature：893项田间研究汇总显示，动物传粉提高近90%作物的产量或品质，贡献全球作物产量约13%",
+   "title_en": "Nature: a synthesis of 893 field studies shows animal pollinators raise yield or quality in nearly 90% of crops and supply about 13% of world crop output",
+   "zh": "康奈尔大学Obregon等人筛选了12种语言的近2.9万篇文献，汇总80个国家893项田间研究、436种作物。结果显示动物传粉改善了近90%作物的产量或品质，平均增产55%、品质提升30%；传粉贡献全球年作物产量约13.4%（约14.6亿吨），2012–2022年依赖传粉的产量增长21%。区域性作物比全球大宗作物更依赖传粉者，例如火龙果100%依赖、苹果89%。仍有386种作物缺乏定量估计。结果凸显保护蜜蜂等传粉者对粮食安全的意义。",
+   "en": "Diana Obregon and colleagues (Cornell and others) screened nearly 29,000 publications in 12 languages and pooled 893 field studies from 80 countries covering 436 crops. Animal pollination improved yield or quality in nearly 90% of crops, by 55% and 30% on average, and supplies about 13.4% of annual crop production (about 1.46 billion tonnes); pollinator-dependent output grew 21% from 2012 to 2022. Regional crops depend on pollinators more than global staples (dragon fruit 100%, apples 89%), and 386 crops still lack estimates. The work underlines why protecting pollinators matters for food security.",
+   "links": [
+    {
+     "label": "Nature article",
+     "url": "https://www.nature.com/articles/s41586-026-11389-4"
+    },
+    {
+     "label": "Nature World News",
+     "url": "https://www.natureworldnews.com/articles/74377/20261211/animal-pollinators-boost-yield-quality-nearly-90-crops-global-nature-study-finds.htm"
+    }
+   ]
+  },
+  {
+   "tag_zh": "行星科学",
+   "tag_en": "Planetary science",
+   "title_zh": "Nature Astronomy与Nature：小行星贝努样品中首次在地外物质发现三磷酸和多达七个磷的聚磷酸链",
+   "title_en": "Nature Astronomy and Nature: asteroid Bennu samples hold triphosphate and polyphosphate chains up to seven phosphates long, a first for extraterrestrial material",
+   "zh": "磷酸是DNA、RNA骨架和能量分子ATP的关键成分，但早期地球上活性磷从何而来一直是难题。分析OSIRIS-REx带回的121.6克贝努样品，日本JAXA的Naraoka等人在Nature Astronomy报告了三磷酸（ATP的组成部分）和长达七个磷的聚磷酸链；Hirakawa等人在Nature报告了含C–O–P键的甲基、乙基磷酸酯。这是首次在地外样品中发现这两类分子，但未检测到ATP本身。结果支持小行星可能为早期地球输送了生命化学所需的活化磷。",
+   "en": "Phosphate is central to DNA and RNA backbones and to ATP, yet the source of reactive phosphorus on the early Earth is a long-standing puzzle. Analyzing 121.6 g of OSIRIS-REx material, Hiroshi Naraoka (JAXA) and colleagues report in Nature Astronomy triphosphate (a building block of ATP) and polyphosphate chains up to seven phosphates long, and Yuta Hirakawa and colleagues report in Nature methyl and ethyl phosphoesters with C–O–P bonds. Both are firsts for an extraterrestrial sample, though ATP itself was not found. Asteroids may have delivered activated phosphorus to early Earth.",
+   "links": [
+    {
+     "label": "DOI 10.1038/s41550-026-03037-8",
+     "url": "https://doi.org/10.1038/s41550-026-03037-8"
+    },
+    {
+     "label": "Univ. of Arizona via BrightSurf",
+     "url": "https://www.brightsurf.com/news/8Y4GOX6L/bennu-sample-reveals-lifes-phosphorus-chemistry-answering-a-question-u-of-a-scientists-have-pursued-for-nearly-30-years.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "生物物理",
+   "tag_en": "Biophysics",
+   "title_zh": "Science Advances：没有神经元的黏菌如何解“旅行商问题”——最终路线上的分支提前同步振荡并放大低频功率",
+   "title_en": "Science Advances: how brainless slime mold solves the traveling-salesperson problem: branches on the final route synchronize and amplify low-frequency power early",
+   "zh": "多头绒泡菌没有神经元，却能在光反馈装置中为4至8个城市的旅行商问题找到高质量路线。霍华德大学Kurian团队在40多次实验中测量各分支的胞质振荡，发现构成最终路线的分支之间同步性上升、低频功率被放大；到光反馈期中点，同步性差异就能100%预测黏菌最终选择的路线。主频随问题规模大致成比例降低，功率放大随规模呈平方增长，且与路线接近最短路的程度相关。这为“无脑计算”提供了可测的物理机制线索。",
+   "en": "The slime mold Physarum polycephalum has no neurons yet finds good routes for 4- to 8-city traveling-salesperson problems in a light-feedback setup. In more than 40 experiments, Philip Kurian's team at Howard University tracked cytoplasmic oscillations and found that branches forming the final route synchronize and amplify low-frequency power; by the midpoint of the feedback period the synchrony difference predicted the chosen route 100% of the time. The dominant frequency falls roughly in proportion to problem size, amplification grows quadratically, and both track how close the route is to optimal: a measurable mechanism for 'brainless' computation.",
+   "links": [
+    {
+     "label": "DOI 10.1126/sciadv.aeh5542",
+     "url": "https://doi.org/10.1126/sciadv.aeh5542"
+    },
+    {
+     "label": "Howard Univ. via BrightSurf",
+     "url": "https://www.brightsurf.com/news/12DQKO21/howard-university-researchers-discover-how-slime-molds-solve-complex-optimization-problems-without-a-brain.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "地球科学/古DNA",
+   "tag_en": "Geoscience / Ancient DNA",
+   "title_zh": "Nature Communications：石笋中微生物DNA随年代逐渐断裂受损，可作为记录时间的“分子时钟”",
+   "title_en": "Nature Communications: microbial DNA in a stalagmite decays steadily with age, keeping a molecular record of time",
+   "zh": "德国耶拿大学Winkler、Küsel与马普所Warinner等人分析了老挝Tham Doun Mai洞穴一根长约60厘米、生长约3.8万年的石笋。越老的生长层中微生物DNA片段越短、末端化学损伤越明显，损伤参数随年龄大体上升。作者强调这还不是通用的“DNA时钟”，要用于绝对定年还需更多石笋和不同环境的校准。但这表明洞穴沉积物可以长期保存可读的古微生物DNA，为重建过去气候和生态提供新档案。",
+   "en": "Lucia Winkler, Kirsten Küsel (Jena) and Christina Warinner (Max Planck, Leipzig) and colleagues studied a 60 cm stalagmite from Tham Doun Mai Cave in northern Laos that grew over about 38,000 years. Older layers hold shorter, more damaged microbial DNA, and the damage parameter generally rises with age. The authors stress it is not yet a universal DNA clock; absolute dating needs calibration across more stalagmites and settings. Still, cave deposits can preserve readable ancient microbial DNA, a new archive for reconstructing past climate and ecosystems.",
+   "links": [
+    {
+     "label": "DOI 10.1038/s41467-026-79804-y",
+     "url": "https://doi.org/10.1038/s41467-026-79804-y"
+    },
+    {
+     "label": "Univ. Jena via BrightSurf",
+     "url": "https://www.brightsurf.com/news/L7VER5N8/dna-as-a-timekeeper.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "医学/血液肿瘤",
+   "tag_en": "Medicine / Hematology",
+   "title_zh": "ASH 2026：维奈克拉+阿扎胞苷+吉瑞替尼三药方案治疗老年或体弱FLT3突变急性髓系白血病，总缓解率76%",
+   "title_en": "ASH 2026: venetoclax + azacitidine + gilteritinib triplet gives a 76% remission rate in older or frail patients with FLT3-mutated AML",
+   "zh": "约25%–35%的急性髓系白血病（AML）患者携带FLT3突变，预后较差。MD安德森癌症中心Daver团队的II期VICEROY研究在标准方案维奈克拉+阿扎胞苷基础上加入FLT3抑制剂吉瑞替尼，治疗54名新诊断、年老或体弱的患者：总缓解率75.9%，完全缓解率51.9%（达到主要终点），1年和2年生存率分别为78%和68%，近三分之一患者进入干细胞移植。最常见副作用为中性粒细胞减少（48%）。这是单臂小样本会议摘要（第901号），尚无对照组，结论需III期试验确认。",
+   "en": "FLT3 mutations occur in about 25–35% of acute myeloid leukemia and carry a poor outlook. Naval Daver's phase 2 VICEROY study at MD Anderson added the FLT3 inhibitor gilteritinib to standard venetoclax plus azacitidine in 54 newly diagnosed older or frail patients: overall remission 75.9%, complete remission 51.9% (meeting the primary endpoint), one- and two-year survival 78% and 68%, and nearly a third proceeded to stem-cell transplant. Neutropenia (48%) was the most common side effect. This is a small single-arm meeting abstract (No. 901) without a control group; a phase 3 trial is needed.",
+   "links": [
+    {
+     "label": "MD Anderson",
+     "url": "https://www.mdanderson.org/newsroom/ash-2026--triplet-regimen-yields-strong-remission-rates-in-hard-.h00-159860868.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "物理/精密测量",
+   "tag_en": "Physics / Precision measurement",
+   "title_zh": "PRL：魏茨曼研究所首次直接比对钙离子与锶离子“多离子光钟”，频率比精度提高约一个数量级",
+   "title_en": "PRL: Weizmann physicists directly compare multi-ion optical clocks based on Ca⁺ and Sr⁺, pinning their frequency ratio about ten times more precisely",
+   "zh": "单离子光钟极其准确，但每次只用一个离子，信号弱、需要长时间平均。以色列魏茨曼科学研究所Sokolik、Ozeri与Akerman用最多9个⁴⁰Ca⁺离子和6个⁸⁸Sr⁺离子组成的离子链各建一台光钟并直接比对：两钟联合频率稳定度在1秒时为1.37×10⁻¹⁵，测得频率比 Sr/Ca = 1.082076536381896986(18)，比以往间接测量精确约一个数量级，并把Ca⁺钟跃迁的绝对频率不确定度降低到原来的三分之一。主要误差来自室温黑体辐射。多离子方案是提高光钟稳定度、迈向重新定义“秒”的路线之一。",
+   "en": "Single-ion optical clocks are extremely accurate but slow to average because one ion gives a weak signal. Yosef Sokolik, Roee Ozeri and Nitzan Akerman at the Weizmann Institute built clocks from chains of up to nine ⁴⁰Ca⁺ and six ⁸⁸Sr⁺ ions and compared them directly: joint stability was 1.37×10⁻¹⁵ at one second, and the Sr/Ca frequency ratio came out as 1.082076536381896986(18), about ten times more precise than earlier indirect values, cutting the uncertainty of the absolute Ca⁺ frequency threefold. Room-temperature blackbody radiation is the main systematic. Multi-ion clocks are one route toward redefining the second.",
+   "links": [
+    {
+     "label": "DOI 10.1103/kny3-9tsz",
+     "url": "https://doi.org/10.1103/kny3-9tsz"
+    },
+    {
+     "label": "arXiv:2602.05626",
+     "url": "https://arxiv.org/abs/2602.05626"
+    }
+   ]
+  }
+ ],
+ "study": [
+  {
+   "id": "calc",
+   "zh": "微积分",
+   "en": "Calculus",
+   "refs": "MIT 18.01/18.02 · Stanford Math 19–21, 51 · Strang《Calculus》(MIT OCW 免费) · Stewart《Calculus》 · Apostol《Calculus》(进阶)",
+   "lesson_no": 7,
+   "total": 36,
+   "lesson": 6,
+   "title_zh": "链式法则",
+   "title_en": "The chain rule",
+   "reading": "Stewart §3.4 · Strang, Calculus §4.1 · MIT 18.01 Lecture 4 (chain rule) · Apostol §4.10 (进阶)",
+   "lecture": [
+    [
+     "h",
+     "1. 复合函数：函数套函数",
+     "1. Composite functions: a function inside a function"
+    ],
+    [
+     "p",
+     "很多函数是“套”出来的：$y=(x^2+1)^{10}$ 可以看成先算 $u=g(x)=x^2+1$，再算 $y=f(u)=u^{10}$，记作 $y=f(g(x))=(f\\circ g)(x)$。把它展开成 21 项的多项式再求导当然可以，但太笨。链式法则告诉我们：复合函数的导数等于“外层导数（在内层处取值）乘以内层导数”。",
+     "Many functions are built by nesting: $y=(x^2+1)^{10}$ is first $u=g(x)=x^2+1$, then $y=f(u)=u^{10}$, written $y=f(g(x))=(f\\circ g)(x)$. Expanding into a 21-term polynomial works but is clumsy. The chain rule says the derivative of a composition is the outer derivative (evaluated at the inner function) times the inner derivative."
+    ],
+    [
+     "m",
+     "(f\\circ g)'(x)=f'\\big(g(x)\\big)\\,g'(x)\\qquad\\text{即}\\qquad \\frac{dy}{dx}=\\frac{dy}{du}\\cdot\\frac{du}{dx}"
+    ],
+    [
+     "p",
+     "直觉：若 $u$ 的变化速度是 $x$ 的 3 倍，$y$ 的变化速度是 $u$ 的 2 倍，那么 $y$ 的变化速度是 $x$ 的 $2\\times3=6$ 倍。变化率沿着“链条”相乘。",
+     "Intuition: if $u$ changes 3 times as fast as $x$, and $y$ changes 2 times as fast as $u$, then $y$ changes $2\\times3=6$ times as fast as $x$. Rates multiply along the chain."
+    ],
+    [
+     "h",
+     "2. 证明（以及一个陷阱）",
+     "2. Proof (and a trap)"
+    ],
+    [
+     "p",
+     "天真的证明：$\\frac{\\Delta y}{\\Delta x}=\\frac{\\Delta y}{\\Delta u}\\cdot\\frac{\\Delta u}{\\Delta x}$，令 $\\Delta x\\to0$。陷阱在于 $\\Delta u=g(x+h)-g(x)$ 可能对很多小的 $h$ 等于 0，此时不能除以 $\\Delta u$。修补办法：在 $u=g(x)$ 处定义辅助函数 $\\varphi(k)=\\frac{f(u+k)-f(u)}{k}$（$k\\neq0$），$\\varphi(0)=f'(u)$。由 $f$ 在 $u$ 可导，$\\varphi$ 在 0 处连续，而且对一切 $k$（包括 0）都有 $f(u+k)-f(u)=\\varphi(k)\\,k$。",
+     "Naive proof: $\\frac{\\Delta y}{\\Delta x}=\\frac{\\Delta y}{\\Delta u}\\cdot\\frac{\\Delta u}{\\Delta x}$, then let $\\Delta x\\to0$. The trap: $\\Delta u=g(x+h)-g(x)$ may be 0 for many small $h$, and we cannot divide by 0. Fix: at $u=g(x)$ define $\\varphi(k)=\\frac{f(u+k)-f(u)}{k}$ for $k\\neq0$ and $\\varphi(0)=f'(u)$. Because $f$ is differentiable at $u$, $\\varphi$ is continuous at 0, and $f(u+k)-f(u)=\\varphi(k)\\,k$ holds for every $k$, including 0."
+    ],
+    [
+     "p",
+     "取 $k=g(x+h)-g(x)$，则 $\\frac{f(g(x+h))-f(g(x))}{h}=\\varphi(k)\\cdot\\frac{g(x+h)-g(x)}{h}$。当 $h\\to0$ 时，$g$ 可导从而连续，所以 $k\\to0$，$\\varphi(k)\\to f'(g(x))$；第二个因子 $\\to g'(x)$。相乘即得链式法则。",
+     "Put $k=g(x+h)-g(x)$. Then $\\frac{f(g(x+h))-f(g(x))}{h}=\\varphi(k)\\cdot\\frac{g(x+h)-g(x)}{h}$. As $h\\to0$, $g$ is differentiable hence continuous, so $k\\to0$ and $\\varphi(k)\\to f'(g(x))$; the second factor $\\to g'(x)$. Multiply to get the chain rule."
+    ],
+    [
+     "h",
+     "3. 例题与广义幂函数法则",
+     "3. Worked examples and the general power rule"
+    ],
+    [
+     "m",
+     "\\frac{d}{dx}\\,[u(x)]^n=n\\,[u(x)]^{n-1}\\,u'(x)"
+    ],
+    [
+     "ul",
+     [
+      "$y=(x^2+1)^{10}$：外层 $u^{10}$ 的导数 $10u^9$，内层导数 $2x$，所以 $y'=20x(x^2+1)^9$。",
+      "$y=\\sqrt{1+x^2}=(1+x^2)^{1/2}$：$y'=\\frac12(1+x^2)^{-1/2}\\cdot2x=\\frac{x}{\\sqrt{1+x^2}}$。",
+      "$y=\\frac{1}{(3x-2)^4}=(3x-2)^{-4}$：$y'=-4(3x-2)^{-5}\\cdot3=-\\frac{12}{(3x-2)^5}$（$x\\neq\\frac23$）。",
+      "三层：$y=\\big((x^3+1)^2+1\\big)^5$：$y'=5\\big((x^3+1)^2+1\\big)^4\\cdot2(x^3+1)\\cdot3x^2$。从外往里，一层一层乘。"
+     ],
+     [
+      "$y=(x^2+1)^{10}$: outer $u^{10}$ has derivative $10u^9$, inner derivative $2x$, so $y'=20x(x^2+1)^9$.",
+      "$y=\\sqrt{1+x^2}=(1+x^2)^{1/2}$: $y'=\\frac12(1+x^2)^{-1/2}\\cdot2x=\\frac{x}{\\sqrt{1+x^2}}$.",
+      "$y=\\frac{1}{(3x-2)^4}=(3x-2)^{-4}$: $y'=-4(3x-2)^{-5}\\cdot3=-\\frac{12}{(3x-2)^5}$ ($x\\neq\\frac23$).",
+      "Three layers: $y=\\big((x^3+1)^2+1\\big)^5$: $y'=5\\big((x^3+1)^2+1\\big)^4\\cdot2(x^3+1)\\cdot3x^2$. Work from the outside in, multiplying layer by layer."
+     ]
+    ],
+    [
+     "h",
+     "4. 应用：随时间变化的量",
+     "4. Application: quantities that change in time"
+    ],
+    [
+     "p",
+     "气球半径 $r$ 随时间 $t$ 增大，体积 $V=\\frac43\\pi r^3$。由链式法则 $\\frac{dV}{dt}=\\frac{dV}{dr}\\cdot\\frac{dr}{dt}=4\\pi r^2\\frac{dr}{dt}$。若 $r=5$ cm 时 $\\frac{dr}{dt}=2$ cm/s，则 $\\frac{dV}{dt}=4\\pi\\cdot25\\cdot2=200\\pi\\approx628$ cm³/s。注意 $4\\pi r^2$ 正是球面积：体积的增长率 = 表面积 × 半径增长率。（第10课“相关变化率”会系统展开。）",
+     "A balloon's radius $r$ grows with time $t$ and its volume is $V=\\frac43\\pi r^3$. By the chain rule $\\frac{dV}{dt}=\\frac{dV}{dr}\\cdot\\frac{dr}{dt}=4\\pi r^2\\frac{dr}{dt}$. If $\\frac{dr}{dt}=2$ cm/s when $r=5$ cm, then $\\frac{dV}{dt}=4\\pi\\cdot25\\cdot2=200\\pi\\approx628$ cm³/s. Note $4\\pi r^2$ is the surface area: volume grows at surface area times the radial speed. (Related rates are developed in Lesson 10.)"
+    ],
+    [
+     "key",
+     "核心：$(f\\circ g)'=f'(g)\\cdot g'$。识别“外层”和“内层”，外层求导时内层原样保留，再乘内层导数。证明的关键是避免除以可能为零的 $\\Delta u$。",
+     "Key: $(f\\circ g)'=f'(g)\\cdot g'$. Identify the outer and inner functions, differentiate the outer while keeping the inner unchanged, then multiply by the inner derivative. The proof's key step avoids dividing by a $\\Delta u$ that might be 0."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第6课回顾：乘积法则 $(fg)'=f'g+fg'$，商法则 $(f/g)'=(f'g-fg')/g^2$（$g\\neq0$）；证明用“加一项减一项”和“可导必连续”。今天的链式法则与它们配合，就能对任何由多项式、根式和分式组合而成的函数求导。",
+     "Lesson 6 recap: product rule $(fg)'=f'g+fg'$ and quotient rule $(f/g)'=(f'g-fg')/g^2$ ($g\\neq0$), proved by adding and subtracting a term and using 'differentiable implies continuous'. Combined with today's chain rule they handle any function built from polynomials, roots and fractions."
+    ],
+    [
+     "p",
+     "第5课回顾：导数定义 $f'(a)=\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}$；幂函数法则 $(x^r)'=rx^{r-1}$。今天的链式法则证明再次直接回到这个定义。",
+     "Lesson 5 recap: $f'(a)=\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}$ and the power rule $(x^r)'=rx^{r-1}$. Today's proof of the chain rule goes straight back to this definition."
+    ],
+    [
+     "m",
+     "(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "求 $y=(2x^3-5x)^7$ 的导数（不必展开）。",
+     "q_en": "Differentiate $y=(2x^3-5x)^7$ (no need to expand).",
+     "a_zh": "外层 $u^7$，内层 $u=2x^3-5x$，$u'=6x^2-5$。$y'=7(2x^3-5x)^6(6x^2-5)$。",
+     "a_en": "Outer $u^7$, inner $u=2x^3-5x$ with $u'=6x^2-5$. $y'=7(2x^3-5x)^6(6x^2-5)$."
+    },
+    {
+     "q_zh": "设 $y=\\sqrt{x^2+4x+8}$。求 $y'$，以及曲线在 $x=0$ 处的切线方程。",
+     "q_en": "Let $y=\\sqrt{x^2+4x+8}$. Find $y'$ and the tangent line to the curve at $x=0$.",
+     "a_zh": "$y'=\\frac{2x+4}{2\\sqrt{x^2+4x+8}}=\\frac{x+2}{\\sqrt{x^2+4x+8}}$。$x=0$ 时 $y=\\sqrt8=2\\sqrt2$，斜率 $\\frac{2}{\\sqrt8}=\\frac{1}{\\sqrt2}\\approx0.707$。切线：$y=2\\sqrt2+\\frac{x}{\\sqrt2}$。",
+     "a_en": "$y'=\\frac{2x+4}{2\\sqrt{x^2+4x+8}}=\\frac{x+2}{\\sqrt{x^2+4x+8}}$. At $x=0$, $y=\\sqrt8=2\\sqrt2$ and the slope is $\\frac{2}{\\sqrt8}=\\frac{1}{\\sqrt2}\\approx0.707$. Tangent: $y=2\\sqrt2+\\frac{x}{\\sqrt2}$."
+    },
+    {
+     "q_zh": "已知 $f,g$ 处处可导，且 $g(1)=2$，$g'(1)=-3$，$f'(2)=5$。求 (a) $h(x)=f(g(x))$ 的 $h'(1)$；(b) $k(x)=[g(x)]^3$ 的 $k'(1)$；(c) $m(x)=g(x^2)$ 的 $m'(1)$。",
+     "q_en": "Suppose $f,g$ are differentiable everywhere with $g(1)=2$, $g'(1)=-3$, $f'(2)=5$. Find (a) $h'(1)$ for $h(x)=f(g(x))$; (b) $k'(1)$ for $k(x)=[g(x)]^3$; (c) $m'(1)$ for $m(x)=g(x^2)$.",
+     "a_zh": "(a) $h'(1)=f'(g(1))\\,g'(1)=f'(2)\\cdot(-3)=-15$。(b) $k'(1)=3[g(1)]^2g'(1)=3\\cdot4\\cdot(-3)=-36$。(c) $m'(x)=g'(x^2)\\cdot2x$，$m'(1)=g'(1)\\cdot2=-6$。",
+     "a_en": "(a) $h'(1)=f'(g(1))\\,g'(1)=f'(2)\\cdot(-3)=-15$. (b) $k'(1)=3[g(1)]^2g'(1)=3\\cdot4\\cdot(-3)=-36$. (c) $m'(x)=g'(x^2)\\cdot2x$, so $m'(1)=g'(1)\\cdot2=-6$."
+    },
+    {
+     "q_zh": "（较难）设 $f$ 处处可导。若 $f$ 是偶函数（对一切 $x$ 有 $f(-x)=f(x)$），用链式法则证明 $f'$ 是奇函数（$f'(-x)=-f'(x)$）；再证明：若 $f$ 是奇函数（$f(-x)=-f(x)$），则 $f'$ 是偶函数。用 $f(x)=x^4$ 和 $f(x)=x^3$ 验证。",
+     "q_en": "(Harder) Let $f$ be differentiable everywhere. If $f$ is even ($f(-x)=f(x)$ for all $x$), use the chain rule to prove $f'$ is odd ($f'(-x)=-f'(x)$); then prove that if $f$ is odd ($f(-x)=-f(x)$), $f'$ is even. Check with $f(x)=x^4$ and $f(x)=x^3$.",
+     "a_zh": "对 $f(-x)=f(x)$ 两边求导：左边由链式法则（内层 $-x$，导数 $-1$）得 $-f'(-x)$，右边 $f'(x)$，所以 $f'(-x)=-f'(x)$，$f'$ 为奇函数。同理对 $f(-x)=-f(x)$ 求导得 $-f'(-x)=-f'(x)$，即 $f'(-x)=f'(x)$。验证：$(x^4)'=4x^3$ 是奇函数；$(x^3)'=3x^2$ 是偶函数。",
+     "a_en": "Differentiate both sides of $f(-x)=f(x)$: by the chain rule (inner $-x$ with derivative $-1$) the left gives $-f'(-x)$ and the right $f'(x)$, so $f'(-x)=-f'(x)$ and $f'$ is odd. Likewise differentiating $f(-x)=-f(x)$ gives $-f'(-x)=-f'(x)$, i.e. $f'(-x)=f'(x)$. Check: $(x^4)'=4x^3$ is odd; $(x^3)'=3x^2$ is even."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "用介值定理证明方程 $x^3+x-1=0$ 在区间 $(0,1)$ 内至少有一个实根。（已知：多项式在整个实数轴上连续；介值定理：若 $f$ 在 $[a,b]$ 上连续且 $N$ 介于 $f(a)$ 与 $f(b)$ 之间，则存在 $c\\in(a,b)$ 使 $f(c)=N$。）",
+     "q_en": "Use the intermediate value theorem to show $x^3+x-1=0$ has at least one real root in $(0,1)$. (Given: polynomials are continuous on all of $\\mathbb R$; IVT: if $f$ is continuous on $[a,b]$ and $N$ lies strictly between $f(a)$ and $f(b)$, there is $c\\in(a,b)$ with $f(c)=N$.)",
+     "a_zh": "$f(x)=x^3+x-1$ 连续，$f(0)=-1<0$，$f(1)=1>0$，$N=0$ 介于两者之间，故存在 $c\\in(0,1)$ 使 $f(c)=0$。",
+     "a_en": "$f(x)=x^3+x-1$ is continuous with $f(0)=-1<0$ and $f(1)=1>0$; $N=0$ lies between them, so some $c\\in(0,1)$ has $f(c)=0$.",
+     "from_zh": "第4课：连续性与介值定理",
+     "from_en": "Lesson 4: Continuity and the IVT"
+    },
+    {
+     "q_zh": "求 $\\lim_{x\\to2}\\frac{x^2-4}{x-2}$，并说明为什么不能直接把 $x=2$ 代入。",
+     "q_en": "Find $\\lim_{x\\to2}\\frac{x^2-4}{x-2}$ and explain why you cannot simply substitute $x=2$.",
+     "a_zh": "直接代入得 $\\frac00$，无定义。对 $x\\neq2$，$\\frac{x^2-4}{x-2}=\\frac{(x-2)(x+2)}{x-2}=x+2$，极限只看 $x\\neq2$ 的值，所以极限为 $2+2=4$。",
+     "a_en": "Substitution gives $\\frac00$, undefined. For $x\\neq2$, $\\frac{x^2-4}{x-2}=\\frac{(x-2)(x+2)}{x-2}=x+2$, and the limit only depends on $x\\neq2$, so it equals $2+2=4$.",
+     "from_zh": "第2课：极限的直觉与运算法则",
+     "from_en": "Lesson 2: Limits and limit laws"
+    }
+   ]
+  },
+  {
+   "id": "linalg",
+   "zh": "线性代数",
+   "en": "Linear Algebra",
+   "refs": "MIT 18.06 (Gilbert Strang) · Stanford Math 51 · Strang《Introduction to Linear Algebra》 · Axler《Linear Algebra Done Right》(进阶)",
+   "lesson_no": 7,
+   "total": 30,
+   "lesson": 6,
+   "title_zh": "LU分解",
+   "title_en": "LU factorization",
+   "reading": "Strang, Introduction to Linear Algebra §2.6 (Elimination = Factorization: A = LU) · MIT 18.06 Lecture 4 (Factorization into A = LU) · Stanford Math 51 notes on elimination",
+   "lecture": [
+    [
+     "h",
+     "1. 消元就是乘以矩阵",
+     "1. Elimination is multiplication by matrices"
+    ],
+    [
+     "p",
+     "第4课的高斯消元，每一步“第 $i$ 行减去 $\\ell_{ij}$ 倍第 $j$ 行”都等于左乘一个初等矩阵 $E_{ij}$（单位矩阵在 $(i,j)$ 位置放 $-\\ell_{ij}$）。对 3×3 矩阵，若不需要换行，$E_{32}E_{31}E_{21}A=U$，$U$ 是上三角矩阵，对角线上是主元。",
+     "Each step of Gaussian elimination (Lesson 4), 'subtract $\\ell_{ij}$ times row $j$ from row $i$', is left-multiplication by an elementary matrix $E_{ij}$ (the identity with $-\\ell_{ij}$ in position $(i,j)$). For a 3×3 matrix needing no row exchanges, $E_{32}E_{31}E_{21}A=U$, upper triangular with the pivots on its diagonal."
+    ],
+    [
+     "p",
+     "把 $E$ 们移到右边：$A=E_{21}^{-1}E_{31}^{-1}E_{32}^{-1}U=LU$。每个 $E_{ij}^{-1}$ 只是把 $-\\ell_{ij}$ 换成 $+\\ell_{ij}$（把减掉的加回来）。奇妙的是按这个顺序相乘时，乘数原封不动地落在各自位置，没有交叉项：",
+     "Move the $E$'s to the right side: $A=E_{21}^{-1}E_{31}^{-1}E_{32}^{-1}U=LU$. Each $E_{ij}^{-1}$ just turns $-\\ell_{ij}$ into $+\\ell_{ij}$ (add back what was subtracted). Remarkably, in this order the multipliers land exactly in their own positions with no cross terms:"
+    ],
+    [
+     "m",
+     "A=LU,\\qquad L=\\begin{bmatrix}1&0&0\\\\ \\ell_{21}&1&0\\\\ \\ell_{31}&\\ell_{32}&1\\end{bmatrix},\\qquad U=\\begin{bmatrix}d_1&*&*\\\\0&d_2&*\\\\0&0&d_3\\end{bmatrix}"
+    ],
+    [
+     "h",
+     "2. 完整例题",
+     "2. A full example"
+    ],
+    [
+     "p",
+     "$A=\\begin{bmatrix}2&1&1\\\\4&-6&0\\\\-2&7&2\\end{bmatrix}$。$\\ell_{21}=4/2=2$：第2行 − 2×第1行 → $[0,-8,-2]$。$\\ell_{31}=-2/2=-1$：第3行 − (−1)×第1行 → $[0,8,3]$。$\\ell_{32}=8/(-8)=-1$：第3行 − (−1)×新第2行 → $[0,0,1]$。",
+     "$A=\\begin{bmatrix}2&1&1\\\\4&-6&0\\\\-2&7&2\\end{bmatrix}$. $\\ell_{21}=4/2=2$: row 2 − 2×row 1 → $[0,-8,-2]$. $\\ell_{31}=-2/2=-1$: row 3 − (−1)×row 1 → $[0,8,3]$. $\\ell_{32}=8/(-8)=-1$: row 3 − (−1)×new row 2 → $[0,0,1]$."
+    ],
+    [
+     "m",
+     "\\begin{bmatrix}2&1&1\\\\4&-6&0\\\\-2&7&2\\end{bmatrix}=\\begin{bmatrix}1&0&0\\\\2&1&0\\\\-1&-1&1\\end{bmatrix}\\begin{bmatrix}2&1&1\\\\0&-8&-2\\\\0&0&1\\end{bmatrix}"
+    ],
+    [
+     "p",
+     "验算第3行：$-1\\cdot[2,1,1]+(-1)\\cdot[0,-8,-2]+1\\cdot[0,0,1]=[-2,7,2]$ ✓。用 $LU$ 解 $Ax=b$，$b=(5,-2,9)$：先前代 $Lc=b$：$c_1=5$，$c_2=-2-2\\cdot5=-12$，$c_3=9+5+(-12)=2$；再回代 $Ux=c$：$x_3=2$，$-8x_2-4=-12\\Rightarrow x_2=1$，$2x_1+1+2=5\\Rightarrow x_1=1$。所以 $x=(1,1,2)$。",
+     "Check row 3: $-1\\cdot[2,1,1]+(-1)\\cdot[0,-8,-2]+1\\cdot[0,0,1]=[-2,7,2]$ ✓. To solve $Ax=b$ with $b=(5,-2,9)$: forward-substitute $Lc=b$: $c_1=5$, $c_2=-2-2\\cdot5=-12$, $c_3=9+5+(-12)=2$; then back-substitute $Ux=c$: $x_3=2$, $-8x_2-4=-12\\Rightarrow x_2=1$, $2x_1+1+2=5\\Rightarrow x_1=1$. So $x=(1,1,2)$."
+    ],
+    [
+     "h",
+     "3. 为什么要分解？LDU 与计算量",
+     "3. Why factor? LDU and operation counts"
+    ],
+    [
+     "ul",
+     [
+      "一次分解，多次求解：对 $n\\times n$ 矩阵，分解约需 $\\frac13n^3$ 次乘加，而每个新的右端 $b$ 只需约 $n^2$ 次（前代 + 回代）。$n=1000$ 时约 3.3 亿次 vs 100 万次。",
+      "$LDU$：把 $U$ 的每行除以主元，$A=LDU$，$D=\\mathrm{diag}(d_1,\\dots,d_n)$，$L,U$ 对角线全为 1。若所有主元非零，这个分解唯一。",
+      "前提：消元过程中不出现零主元。若某主元为 0 必须换行，就得到 $PA=LU$（$P$ 是置换矩阵，下一课讲）。",
+      "对称矩阵 $A=A^T$ 时，$U=DL^T$，于是 $A=LDL^T$，计算量减半。"
+     ],
+     [
+      "Factor once, solve many times: for an $n\\times n$ matrix, factoring costs about $\\frac13n^3$ multiply-adds, while each new right side $b$ costs about $n^2$ (forward + back substitution). For $n=1000$: about 330 million vs 1 million.",
+      "$LDU$: divide each row of $U$ by its pivot to get $A=LDU$ with $D=\\mathrm{diag}(d_1,\\dots,d_n)$ and 1's on the diagonals of $L$ and $U$. If all pivots are nonzero this factorization is unique.",
+      "Requirement: no zero pivot appears during elimination. If one does, rows must be exchanged, giving $PA=LU$ with a permutation matrix $P$ (next lesson).",
+      "For a symmetric $A=A^T$, $U=DL^T$, so $A=LDL^T$ and the work is halved."
+     ]
+    ],
+    [
+     "key",
+     "核心：消元 = 分解。$L$ 记录乘数 $\\ell_{ij}$（对角线为 1），$U$ 是消元结果（对角线为主元）。解 $Ax=b$ 就是 $Lc=b$ 前代、$Ux=c$ 回代。",
+     "Key: elimination = factorization. $L$ stores the multipliers $\\ell_{ij}$ (1's on the diagonal); $U$ is the result of elimination (pivots on the diagonal). Solving $Ax=b$ means forward-substituting $Lc=b$ and back-substituting $Ux=c$."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第6课回顾：逆矩阵满足 $A^{-1}A=AA^{-1}=I$；$(AB)^{-1}=B^{-1}A^{-1}$（顺序颠倒）；2×2 时 $\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}^{-1}=\\frac{1}{ad-bc}\\begin{bmatrix}d&-b\\\\-c&a\\end{bmatrix}$（$ad-bc\\neq0$）。今天 $L=E_{21}^{-1}E_{31}^{-1}E_{32}^{-1}$ 正是用了“乘积的逆 = 逆的乘积倒序”。",
+     "Lesson 6 recap: $A^{-1}A=AA^{-1}=I$; $(AB)^{-1}=B^{-1}A^{-1}$ (order reversed); for 2×2, $\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}^{-1}=\\frac{1}{ad-bc}\\begin{bmatrix}d&-b\\\\-c&a\\end{bmatrix}$ when $ad-bc\\neq0$. Today's $L=E_{21}^{-1}E_{31}^{-1}E_{32}^{-1}$ uses exactly 'the inverse of a product is the product of inverses in reverse order'."
+    ],
+    [
+     "p",
+     "第5课回顾：矩阵乘法的“行视角”——$EA$ 的每一行是 $A$ 各行的线性组合。初等矩阵 $E_{21}$ 左乘 $A$ 时只改动第2行，正是这个视角。",
+     "Lesson 5 recap: the row picture of multiplication says each row of $EA$ is a combination of the rows of $A$. Left-multiplying by $E_{21}$ changes only row 2, exactly this view."
+    ],
+    [
+     "m",
+     "(AB)^{-1}=B^{-1}A^{-1},\\qquad E_{21}=\\begin{bmatrix}1&0&0\\\\-\\ell_{21}&1&0\\\\0&0&1\\end{bmatrix},\\ E_{21}^{-1}=\\begin{bmatrix}1&0&0\\\\ \\ell_{21}&1&0\\\\0&0&1\\end{bmatrix}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "求 $A=\\begin{bmatrix}1&2\\\\3&8\\end{bmatrix}$ 的 $LU$ 分解（$L$ 为单位下三角矩阵，即下三角且对角线全为 1），并验算 $LU=A$。",
+     "q_en": "Find the $LU$ factorization of $A=\\begin{bmatrix}1&2\\\\3&8\\end{bmatrix}$ ($L$ unit lower triangular, i.e. lower triangular with 1's on the diagonal), and check $LU=A$.",
+     "a_zh": "$\\ell_{21}=3$，第2行 − 3×第1行 = $[0,2]$。$L=\\begin{bmatrix}1&0\\\\3&1\\end{bmatrix}$，$U=\\begin{bmatrix}1&2\\\\0&2\\end{bmatrix}$。验算：$LU$ 第2行 $=3[1,2]+[0,2]=[3,8]$ ✓。",
+     "a_en": "$\\ell_{21}=3$; row 2 − 3×row 1 $=[0,2]$. $L=\\begin{bmatrix}1&0\\\\3&1\\end{bmatrix}$, $U=\\begin{bmatrix}1&2\\\\0&2\\end{bmatrix}$. Check: row 2 of $LU$ is $3[1,2]+[0,2]=[3,8]$ ✓."
+    },
+    {
+     "q_zh": "$A=\\begin{bmatrix}1&1&1\\\\1&2&2\\\\1&2&3\\end{bmatrix}$。(a) 求 $A=LU$（$L$ 为单位下三角）。(b) 用前代和回代解 $Ax=(3,5,6)^T$。",
+     "q_en": "$A=\\begin{bmatrix}1&1&1\\\\1&2&2\\\\1&2&3\\end{bmatrix}$. (a) Find $A=LU$ with $L$ unit lower triangular. (b) Solve $Ax=(3,5,6)^T$ by forward and back substitution.",
+     "a_zh": "(a) $\\ell_{21}=\\ell_{31}=1$：第2、3行变为 $[0,1,1]$、$[0,1,2]$；$\\ell_{32}=1$：第3行变为 $[0,0,1]$。$L=\\begin{bmatrix}1&0&0\\\\1&1&0\\\\1&1&1\\end{bmatrix}$，$U=\\begin{bmatrix}1&1&1\\\\0&1&1\\\\0&0&1\\end{bmatrix}$。(b) $Lc=b$：$c_1=3$，$c_2=5-3=2$，$c_3=6-3-2=1$。$Ux=c$：$x_3=1$，$x_2=2-1=1$，$x_1=3-1-1=1$。$x=(1,1,1)$，验算 $A x=(3,5,6)$ ✓。",
+     "a_en": "(a) $\\ell_{21}=\\ell_{31}=1$: rows 2 and 3 become $[0,1,1]$ and $[0,1,2]$; $\\ell_{32}=1$: row 3 becomes $[0,0,1]$. $L=\\begin{bmatrix}1&0&0\\\\1&1&0\\\\1&1&1\\end{bmatrix}$, $U=\\begin{bmatrix}1&1&1\\\\0&1&1\\\\0&0&1\\end{bmatrix}$. (b) $Lc=b$: $c_1=3$, $c_2=5-3=2$, $c_3=6-3-2=1$. $Ux=c$: $x_3=1$, $x_2=2-1=1$, $x_1=3-1-1=1$. $x=(1,1,1)$; check $Ax=(3,5,6)$ ✓."
+    },
+    {
+     "q_zh": "已知 $L=\\begin{bmatrix}1&0\\\\4&1\\end{bmatrix}$，$U=\\begin{bmatrix}2&3\\\\0&5\\end{bmatrix}$。(a) 求 $A=LU$。(b) 写出 $A=LDU'$，其中 $D$ 为对角矩阵、$U'$ 为对角线全为 1 的上三角矩阵。",
+     "q_en": "Given $L=\\begin{bmatrix}1&0\\\\4&1\\end{bmatrix}$ and $U=\\begin{bmatrix}2&3\\\\0&5\\end{bmatrix}$: (a) compute $A=LU$; (b) write $A=LDU'$ with $D$ diagonal and $U'$ upper triangular with 1's on its diagonal.",
+     "a_zh": "(a) $A=\\begin{bmatrix}2&3\\\\8&17\\end{bmatrix}$（第2行 $=4[2,3]+[0,5]=[8,17]$）。(b) $D=\\begin{bmatrix}2&0\\\\0&5\\end{bmatrix}$，$U'=\\begin{bmatrix}1&\\frac32\\\\0&1\\end{bmatrix}$（$U$ 各行除以主元）。",
+     "a_en": "(a) $A=\\begin{bmatrix}2&3\\\\8&17\\end{bmatrix}$ (row 2 $=4[2,3]+[0,5]=[8,17]$). (b) $D=\\begin{bmatrix}2&0\\\\0&5\\end{bmatrix}$, $U'=\\begin{bmatrix}1&\\frac32\\\\0&1\\end{bmatrix}$ (each row of $U$ divided by its pivot)."
+    },
+    {
+     "q_zh": "（较难）证明 $A=\\begin{bmatrix}0&1\\\\1&1\\end{bmatrix}$ 不能写成 $A=LU$，其中 $L$ 为单位下三角矩阵、$U$ 为上三角矩阵。再说明交换两行后的矩阵 $PA$ 的 $LU$ 分解是什么。",
+     "q_en": "(Harder) Prove that $A=\\begin{bmatrix}0&1\\\\1&1\\end{bmatrix}$ cannot be written as $A=LU$ with $L$ unit lower triangular and $U$ upper triangular. Then give the $LU$ factorization of $PA$, the matrix with the two rows swapped.",
+     "a_zh": "设 $L=\\begin{bmatrix}1&0\\\\ \\ell&1\\end{bmatrix}$，$U=\\begin{bmatrix}u_{11}&u_{12}\\\\0&u_{22}\\end{bmatrix}$，则 $LU=\\begin{bmatrix}u_{11}&u_{12}\\\\ \\ell u_{11}&\\ell u_{12}+u_{22}\\end{bmatrix}$。比较 $(1,1)$ 元得 $u_{11}=0$，于是 $(2,1)$ 元 $\\ell u_{11}=0\\neq1$，矛盾。换行后 $PA=\\begin{bmatrix}1&1\\\\0&1\\end{bmatrix}$ 已是上三角，$L=I$，$U=PA$。",
+     "a_en": "Let $L=\\begin{bmatrix}1&0\\\\ \\ell&1\\end{bmatrix}$, $U=\\begin{bmatrix}u_{11}&u_{12}\\\\0&u_{22}\\end{bmatrix}$; then $LU=\\begin{bmatrix}u_{11}&u_{12}\\\\ \\ell u_{11}&\\ell u_{12}+u_{22}\\end{bmatrix}$. The $(1,1)$ entry forces $u_{11}=0$, so the $(2,1)$ entry is $\\ell u_{11}=0\\neq1$, a contradiction. After the swap, $PA=\\begin{bmatrix}1&1\\\\0&1\\end{bmatrix}$ is already upper triangular: $L=I$, $U=PA$."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "用消元法解方程组 $x+y=3$，$2x-y=0$，并指出主元。",
+     "q_en": "Solve $x+y=3$, $2x-y=0$ by elimination and name the pivots.",
+     "a_zh": "第2个方程减去 2 倍第1个：$-3y=-6$，$y=2$；回代 $x=1$。主元为 1 和 −3。",
+     "a_en": "Subtract 2 times equation 1 from equation 2: $-3y=-6$, so $y=2$; back-substitute $x=1$. Pivots: 1 and −3.",
+     "from_zh": "第4课：高斯消元",
+     "from_en": "Lesson 4: Gaussian elimination"
+    },
+    {
+     "q_zh": "求向量 $u=(1,1,0)$ 与 $v=(1,0,1)$ 的夹角。（夹角公式 $\\cos\\theta=\\frac{u\\cdot v}{\\|u\\|\\,\\|v\\|}$，$0\\le\\theta\\le\\pi$。）",
+     "q_en": "Find the angle between $u=(1,1,0)$ and $v=(1,0,1)$. (Use $\\cos\\theta=\\frac{u\\cdot v}{\\|u\\|\\,\\|v\\|}$, $0\\le\\theta\\le\\pi$.)",
+     "a_zh": "$u\\cdot v=1$，$\\|u\\|=\\|v\\|=\\sqrt2$，$\\cos\\theta=\\frac12$，$\\theta=60^\\circ=\\frac\\pi3$。",
+     "a_en": "$u\\cdot v=1$, $\\|u\\|=\\|v\\|=\\sqrt2$, $\\cos\\theta=\\frac12$, $\\theta=60^\\circ=\\frac\\pi3$.",
+     "from_zh": "第2课：长度与点积",
+     "from_en": "Lesson 2: Lengths and dot products"
+    }
+   ]
+  },
+  {
+   "id": "prob",
+   "zh": "概率与统计",
+   "en": "Probability & Statistics",
+   "refs": "MIT 18.05 · Harvard Stat 110 · Stanford Stat 116/117 · Blitzstein & Hwang《Introduction to Probability》 · DeGroot & Schervish《Probability and Statistics》",
+   "lesson_no": 7,
+   "total": 30,
+   "lesson": 6,
+   "title_zh": "离散随机变量与分布",
+   "title_en": "Discrete random variables",
+   "reading": "Blitzstein & Hwang, Introduction to Probability §3.1–3.4 · Harvard Stat 110 Lectures 7–8 · MIT 6.041 Lecture 5 (discrete random variables, PMFs)",
+   "lecture": [
+    [
+     "h",
+     "1. 随机变量是一个函数",
+     "1. A random variable is a function"
+    ],
+    [
+     "p",
+     "随机变量 $X$ 是从样本空间 $\\Omega$ 到实数的函数：每个结果 $\\omega$ 对应一个数 $X(\\omega)$。例：掷两枚均匀骰子，$\\Omega$ 有 36 个等可能结果，$S=$ 点数之和是一个随机变量。若 $X$ 只取有限个或可列个值，称为离散随机变量。",
+     "A random variable $X$ is a function from the sample space $\\Omega$ to the real numbers: each outcome $\\omega$ gets a number $X(\\omega)$. Example: roll two fair dice; $\\Omega$ has 36 equally likely outcomes, and $S=$ the sum is a random variable. If $X$ takes finitely or countably many values it is discrete."
+    ],
+    [
+     "h",
+     "2. 概率质量函数（PMF）与分布函数（CDF）",
+     "2. The PMF and the CDF"
+    ],
+    [
+     "m",
+     "p_X(x)=P(X=x),\\qquad p_X(x)\\ge0,\\qquad \\sum_x p_X(x)=1,\\qquad F_X(x)=P(X\\le x)=\\sum_{t\\le x}p_X(t)"
+    ],
+    [
+     "p",
+     "两枚骰子之和：$p_S(s)=\\frac{6-|s-7|}{36}$，$s=2,\\dots,12$。例如 $P(S=7)=\\frac6{36}$，$P(S=2)=\\frac1{36}$。CDF 是阶梯函数，从 0 单调不减地跳到 1，跳跃高度就是 PMF 的值。",
+     "Sum of two dice: $p_S(s)=\\frac{6-|s-7|}{36}$ for $s=2,\\dots,12$, e.g. $P(S=7)=\\frac6{36}$ and $P(S=2)=\\frac1{36}$. The CDF is a staircase rising from 0 to 1, never decreasing, with jumps equal to the PMF values."
+    ],
+    [
+     "h",
+     "3. 三个基本分布",
+     "3. Three basic distributions"
+    ],
+    [
+     "ul",
+     [
+      "<b>伯努利</b> $\\mathrm{Bern}(p)$：$P(X=1)=p$，$P(X=0)=1-p$。一次“成功/失败”试验的指示变量。",
+      "<b>二项</b> $\\mathrm{Bin}(n,p)$：$n$ 次独立、成功概率都为 $p$ 的试验中成功的次数，$P(X=k)=\\binom nk p^k(1-p)^{n-k}$，$k=0,\\dots,n$。$\\binom nk$ 数出“哪 $k$ 次成功”的方式（第2课），独立性（第6课）让每种方式的概率是 $p^k(1-p)^{n-k}$。由二项式定理，总和为 $(p+1-p)^n=1$。",
+      "<b>几何</b> $\\mathrm{Geom}(p)$（本课约定从 1 开始数）：独立重复试验直到第一次成功所用的次数，$P(X=k)=(1-p)^{k-1}p$，$k=1,2,\\dots$。由等比级数，总和 $=p\\cdot\\frac{1}{1-(1-p)}=1$；且 $P(X>k)=(1-p)^k$（前 $k$ 次全失败）。"
+     ],
+     [
+      "<b>Bernoulli</b> $\\mathrm{Bern}(p)$: $P(X=1)=p$, $P(X=0)=1-p$; the indicator of one success/failure trial.",
+      "<b>Binomial</b> $\\mathrm{Bin}(n,p)$: the number of successes in $n$ independent trials each with success probability $p$; $P(X=k)=\\binom nk p^k(1-p)^{n-k}$, $k=0,\\dots,n$. $\\binom nk$ counts which $k$ trials succeed (Lesson 2) and independence (Lesson 6) gives each pattern probability $p^k(1-p)^{n-k}$. By the binomial theorem the total is $(p+1-p)^n=1$.",
+      "<b>Geometric</b> $\\mathrm{Geom}(p)$ (counting from 1 in this lesson): the number of independent trials up to and including the first success; $P(X=k)=(1-p)^{k-1}p$, $k=1,2,\\dots$. The geometric series sums to $p\\cdot\\frac{1}{1-(1-p)}=1$, and $P(X>k)=(1-p)^k$ (the first $k$ trials all fail)."
+     ]
+    ],
+    [
+     "h",
+     "4. 例题",
+     "4. Worked example"
+    ],
+    [
+     "p",
+     "一枚硬币正面概率 $p=0.3$，独立抛 5 次，$X$ 为正面次数，$X\\sim\\mathrm{Bin}(5,0.3)$。$P(X=2)=\\binom52(0.3)^2(0.7)^3=10\\times0.09\\times0.343=0.3087$。$P(X\\ge1)=1-P(X=0)=1-0.7^5=1-0.16807=0.83193$。“至少一次”用补事件计算最方便。",
+     "A coin lands heads with probability $p=0.3$ and is tossed 5 times independently; $X$ = number of heads, $X\\sim\\mathrm{Bin}(5,0.3)$. $P(X=2)=\\binom52(0.3)^2(0.7)^3=10\\times0.09\\times0.343=0.3087$. $P(X\\ge1)=1-P(X=0)=1-0.7^5=1-0.16807=0.83193$. 'At least one' is easiest through the complement."
+    ],
+    [
+     "key",
+     "核心：随机变量把结果变成数；离散分布由 PMF 完整描述（非负、总和为 1）。伯努利、二项、几何分布都来自“独立重复试验”。下一课讲期望。",
+     "Key: a random variable turns outcomes into numbers; a discrete distribution is fully described by its PMF (nonnegative, summing to 1). Bernoulli, binomial and geometric distributions all come from independent repeated trials. Expectation comes next."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第6课回顾：事件 $A,B$ 独立当且仅当 $P(A\\cap B)=P(A)P(B)$；多个事件“相互独立”要求任意子集都满足乘积公式，两两独立不够。今天二项分布的公式正依赖 $n$ 次试验相互独立。",
+     "Lesson 6 recap: $A,B$ are independent iff $P(A\\cap B)=P(A)P(B)$; mutual independence of several events needs the product rule for every subcollection, pairwise is not enough. Today's binomial formula relies on the $n$ trials being mutually independent."
+    ],
+    [
+     "p",
+     "第5课回顾：全概率公式 $P(A)=\\sum_iP(A\\mid B_i)P(B_i)$（$B_i$ 划分样本空间）与贝叶斯公式 $P(B_j\\mid A)=\\frac{P(A\\mid B_j)P(B_j)}{P(A)}$。",
+     "Lesson 5 recap: total probability $P(A)=\\sum_iP(A\\mid B_i)P(B_i)$ for a partition $B_i$, and Bayes' rule $P(B_j\\mid A)=\\frac{P(A\\mid B_j)P(B_j)}{P(A)}$."
+    ],
+    [
+     "m",
+     "P(A\\cap B)=P(A)P(B),\\qquad P(B_j\\mid A)=\\frac{P(A\\mid B_j)P(B_j)}{\\sum_iP(A\\mid B_i)P(B_i)}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "掷两枚均匀的六面骰子（两枚独立，36 种结果等可能），$X$ 为两个点数中的较大者。求 $X$ 的 PMF，并验证总和为 1。",
+     "q_en": "Roll two fair six-sided dice (independent, all 36 outcomes equally likely); let $X$ be the larger of the two numbers. Find the PMF of $X$ and check it sums to 1.",
+     "a_zh": "$P(X\\le k)=\\left(\\frac k6\\right)^2$，所以 $P(X=k)=\\frac{k^2-(k-1)^2}{36}=\\frac{2k-1}{36}$，$k=1,\\dots,6$：$\\frac1{36},\\frac3{36},\\frac5{36},\\frac7{36},\\frac9{36},\\frac{11}{36}$，总和 $\\frac{36}{36}=1$。",
+     "a_en": "$P(X\\le k)=\\left(\\frac k6\\right)^2$, so $P(X=k)=\\frac{k^2-(k-1)^2}{36}=\\frac{2k-1}{36}$ for $k=1,\\dots,6$: $\\frac1{36},\\frac3{36},\\frac5{36},\\frac7{36},\\frac9{36},\\frac{11}{36}$, summing to $\\frac{36}{36}=1$."
+    },
+    {
+     "q_zh": "一份测验有 10 道单选题，每题 4 个选项且只有一个正确。某学生对每题独立地随机猜一个选项（每个选项等可能）。求 (a) 恰好答对 3 题的概率；(b) 至少答对 1 题的概率。",
+     "q_en": "A quiz has 10 multiple-choice questions, each with 4 options and exactly one correct. A student guesses on each question independently, choosing each option with equal probability. Find (a) P(exactly 3 correct); (b) P(at least 1 correct).",
+     "a_zh": "答对数 $X\\sim\\mathrm{Bin}(10,\\frac14)$。(a) $\\binom{10}3\\left(\\frac14\\right)^3\\left(\\frac34\\right)^7=120\\cdot\\frac1{64}\\cdot\\frac{2187}{16384}\\approx0.2503$。(b) $1-\\left(\\frac34\\right)^{10}=1-\\frac{59049}{1048576}\\approx0.9437$。",
+     "a_en": "$X\\sim\\mathrm{Bin}(10,\\frac14)$. (a) $\\binom{10}3\\left(\\frac14\\right)^3\\left(\\frac34\\right)^7=120\\cdot\\frac1{64}\\cdot\\frac{2187}{16384}\\approx0.2503$. (b) $1-\\left(\\frac34\\right)^{10}=1-\\frac{59049}{1048576}\\approx0.9437$."
+    },
+    {
+     "q_zh": "独立重复一个成功概率为 $p=0.2$ 的试验，$X$ 为第一次成功时的试验序号（$X=1,2,\\dots$）。求 (a) $P(X=3)$；(b) $P(X>4)$；(c) CDF $F(k)=P(X\\le k)$ 对正整数 $k$ 的表达式。",
+     "q_en": "Independent trials each succeed with probability $p=0.2$; $X$ is the index of the first success ($X=1,2,\\dots$). Find (a) $P(X=3)$; (b) $P(X>4)$; (c) a formula for the CDF $F(k)=P(X\\le k)$ at positive integers $k$.",
+     "a_zh": "(a) $0.8^2\\times0.2=0.128$。(b) 前 4 次全失败：$0.8^4=0.4096$。(c) $F(k)=1-0.8^k$。",
+     "a_en": "(a) $0.8^2\\times0.2=0.128$. (b) The first 4 trials all fail: $0.8^4=0.4096$. (c) $F(k)=1-0.8^k$."
+    },
+    {
+     "q_zh": "（较难）设 $X\\sim\\mathrm{Geom}(p)$，$0<p<1$，$P(X=k)=(1-p)^{k-1}p$，$k=1,2,\\dots$。证明“无记忆性”：对任意正整数 $m,n$，$P(X>m+n\\mid X>m)=P(X>n)$。用一句话解释其含义。",
+     "q_en": "(Harder) Let $X\\sim\\mathrm{Geom}(p)$, $0<p<1$, with $P(X=k)=(1-p)^{k-1}p$ for $k=1,2,\\dots$. Prove the memoryless property: for all positive integers $m,n$, $P(X>m+n\\mid X>m)=P(X>n)$. Explain its meaning in one sentence.",
+     "a_zh": "$P(X>k)=(1-p)^k$（前 $k$ 次全失败）。因为 $\\{X>m+n\\}\\subseteq\\{X>m\\}$，$P(X>m+n\\mid X>m)=\\frac{(1-p)^{m+n}}{(1-p)^m}=(1-p)^n=P(X>n)$。含义：已经失败了 $m$ 次，并不会让成功“更快到来”，未来等待时间的分布与从头开始一样。",
+     "a_en": "$P(X>k)=(1-p)^k$ (the first $k$ trials fail). Since $\\{X>m+n\\}\\subseteq\\{X>m\\}$, $P(X>m+n\\mid X>m)=\\frac{(1-p)^{m+n}}{(1-p)^m}=(1-p)^n=P(X>n)$. Meaning: having already failed $m$ times does not bring success any closer; the remaining wait has the same distribution as starting fresh."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "从一副标准 52 张扑克牌（含 4 张 A）中不放回地抽 2 张，每次抽取时剩余各牌等可能。求 (a) 已知第一张是 A，第二张也是 A 的概率；(b) 两张都是 A 的概率。",
+     "q_en": "Draw 2 cards without replacement from a standard 52-card deck containing 4 aces, each remaining card equally likely at each draw. Find (a) P(second is an ace | first is an ace); (b) P(both are aces).",
+     "a_zh": "(a) 剩 51 张中有 3 张 A：$\\frac3{51}=\\frac1{17}$。(b) $\\frac4{52}\\cdot\\frac3{51}=\\frac1{221}\\approx0.0045$。",
+     "a_en": "(a) 3 aces remain among 51 cards: $\\frac3{51}=\\frac1{17}$. (b) $\\frac4{52}\\cdot\\frac3{51}=\\frac1{221}\\approx0.0045$.",
+     "from_zh": "第4课：条件概率",
+     "from_en": "Lesson 4: Conditional probability"
+    },
+    {
+     "q_zh": "从 10 名学生中 (a) 选出一个 3 人小组（不分职务），有几种方式？(b) 选出班长、副班长、学习委员各一人（同一人不能兼任），有几种方式？",
+     "q_en": "From 10 students, how many ways are there to (a) choose a 3-person committee (no roles); (b) choose a president, vice-president and secretary (no one holds two roles)?",
+     "a_zh": "(a) $\\binom{10}3=120$。(b) $10\\times9\\times8=720$。两者相差 $3!=6$ 倍，因为每个 3 人组有 6 种分配职务的方式。",
+     "a_en": "(a) $\\binom{10}3=120$. (b) $10\\times9\\times8=720$. They differ by a factor $3!=6$, the number of ways to assign roles within a group of 3.",
+     "from_zh": "第2课：计数原理",
+     "from_en": "Lesson 2: Counting"
+    }
+   ]
+  },
+  {
+   "id": "genetics",
+   "zh": "遗传学",
+   "en": "Genetics",
+   "refs": "MIT 7.03 Genetics · Stanford Bio 82 · Griffiths《Introduction to Genetic Analysis》 · Hartwell《Genetics: From Genes to Genomes》",
+   "lesson_no": 7,
+   "total": 24,
+   "lesson": 6,
+   "title_zh": "基因互作与上位性",
+   "title_en": "Gene interaction and epistasis",
+   "reading": "Griffiths et al., Introduction to Genetic Analysis, chapter on gene interaction (complementation, epistasis, modified ratios) · MIT 7.03 Genetics lectures on complementation and epistasis",
+   "lecture": [
+    [
+     "h",
+     "1. 当两个基因作用于同一性状",
+     "1. When two genes act on the same trait"
+    ],
+    [
+     "p",
+     "第2课的双杂合子自交 $AaBb\\times AaBb$，在两对基因自由组合、各自完全显性且各基因型存活率相同时，给出 $9\\,A\\_B\\_ : 3\\,A\\_bb : 3\\,aaB\\_ : 1\\,aabb$。若两对基因控制两个不同性状，就看到 9:3:3:1。但如果它们参与同一个性状（例如同一条色素合成通路），一些基因型类别会表现出相同的表型，比例就被“合并”成 9:7、9:3:4、12:3:1、15:1 等。这些比例的总和仍是 16，提示背后仍是两对自由组合的基因。",
+     "From Lesson 2, the dihybrid self-cross $AaBb\\times AaBb$ gives $9\\,A\\_B\\_ : 3\\,A\\_bb : 3\\,aaB\\_ : 1\\,aabb$ when the genes assort independently, each shows complete dominance, and all genotypes survive equally. If the genes control two different traits we see 9:3:3:1. If they act on the same trait, for example in one pigment pathway, some genotype classes share a phenotype and the ratio collapses into 9:7, 9:3:4, 12:3:1, 15:1 and so on. The sixteenths remain, signalling two independently assorting genes."
+    ],
+    [
+     "h",
+     "2. 上位性的定义",
+     "2. What epistasis means"
+    ],
+    [
+     "p",
+     "若一个基因的某个基因型掩盖了另一个基因的效应，就说前者对后者<b>上位</b>（epistatic），后者<b>下位</b>（hypostatic）。注意它与“显性”不同：显性描述同一基因座上两个等位基因之间的关系，上位性描述不同基因座之间的关系。生化解释：若通路是 前体 →(酶A)→ 中间物 →(酶B)→ 产物，那么缺少酶A（$aa$）时，不论B基因是什么，都得不到产物，A对B上位。",
+     "When a genotype at one gene masks the effect of another gene, the first is <b>epistatic</b> and the second <b>hypostatic</b>. This differs from dominance, which relates two alleles at the same locus; epistasis relates different loci. Biochemically, in a pathway precursor →(enzyme A)→ intermediate →(enzyme B)→ product, lacking enzyme A ($aa$) blocks the product whatever gene B is, so A is epistatic to B."
+    ],
+    [
+     "h",
+     "3. 常见的修饰比例",
+     "3. Common modified ratios"
+    ],
+    [
+     "ul",
+     [
+      "<b>9:7 互补作用</b>：两个基因都至少有一个显性等位基因才显示性状。例：香豌豆两个纯合白花品系 $AAbb\\times aaBB$，$F_1$ 全为紫花 $AaBb$，$F_2$ 紫:白 = 9:7。两个白花突变“互补”，说明它们在不同基因上。",
+      "<b>9:3:4 隐性上位</b>：例：拉布拉多犬毛色。$B\\_$ 黑、$bb$ 棕（巧克力色），但 $ee$ 时色素无法沉积到毛中，无论B为何都呈黄色。$F_2$：黑 $B\\_E\\_$ 9，棕 $bbE\\_$ 3，黄 $\\_\\_ee$ 3+1=4。",
+      "<b>12:3:1 显性上位</b>：例：西葫芦果皮颜色。$W\\_$ 为白色（显性抑制着色），$ww$ 时 $Y\\_$ 黄、$yy$ 绿。$F_2$：白 12，黄 3，绿 1。",
+      "<b>15:1 重复基因</b>：两个基因功能相同，只要有一个显性等位基因就显示显性表型。例：荠菜的三角形与卵形蒴果，卵形只出现在 $aabb$。",
+      "<b>13:3 显性抑制</b>：一个基因的显性等位基因抑制另一个基因的表达，只有 $aaB\\_$ 类显示性状（3/16）。"
+     ],
+     [
+      "<b>9:7 complementation</b>: the trait needs at least one dominant allele at both genes. Example: two true-breeding white sweet-pea lines $AAbb\\times aaBB$ give all-purple $F_1$ $AaBb$ and $F_2$ purple:white = 9:7. The two white mutations 'complement', so they lie in different genes.",
+      "<b>9:3:4 recessive epistasis</b>: Labrador coat colour. $B\\_$ is black and $bb$ brown (chocolate), but $ee$ prevents pigment from being deposited in hair, giving yellow whatever $B$ is. $F_2$: black $B\\_E\\_$ 9, brown $bbE\\_$ 3, yellow $\\_\\_ee$ 3+1=4.",
+      "<b>12:3:1 dominant epistasis</b>: summer squash colour. $W\\_$ is white (dominant suppression of colour); in $ww$ plants $Y\\_$ is yellow and $yy$ green. $F_2$: white 12, yellow 3, green 1.",
+      "<b>15:1 duplicate genes</b>: two genes with the same function; one dominant allele at either suffices. Example: triangular vs ovate seed capsules in shepherd's purse; ovate appears only in $aabb$.",
+      "<b>13:3 dominant suppression</b>: a dominant allele of one gene suppresses the other gene, so only $aaB\\_$ shows the trait (3/16)."
+     ]
+    ],
+    [
+     "h",
+     "4. 如何判断与检验",
+     "4. Recognising and testing a ratio"
+    ],
+    [
+     "p",
+     "拿到 $F_2$ 数据后：(1) 看表型类别数和比例是否接近以 16 为分母的某种组合；(2) 写出假设模型的期望数；(3) 用第3课的卡方检验 $\\chi^2=\\sum\\frac{(O-E)^2}{E}$，自由度 = 类别数 − 1。例：$F_2$ 中 94 紫、66 白，共 160。按 9:7 期望 90 与 70，$\\chi^2=\\frac{16}{90}+\\frac{16}{70}\\approx0.41$，自由度 1，远小于 0.05 显著性水平的临界值 3.84，数据与 9:7 一致。",
+     "Given $F_2$ data: (1) count phenotype classes and see whether the ratio fits some grouping of sixteenths; (2) compute expected counts under the model; (3) apply the Lesson 3 chi-square test $\\chi^2=\\sum\\frac{(O-E)^2}{E}$ with degrees of freedom = classes − 1. Example: 94 purple and 66 white of 160. Under 9:7 the expectations are 90 and 70, $\\chi^2=\\frac{16}{90}+\\frac{16}{70}\\approx0.41$ with 1 df, far below the 0.05 critical value 3.84, so the data fit 9:7."
+    ],
+    [
+     "key",
+     "核心：修饰比例（9:7、9:3:4、12:3:1、15:1、13:3）都是 9:3:3:1 的合并，提示两对自由组合的基因作用于同一性状。上位性是基因座之间的掩盖关系，常可用生化通路解释。",
+     "Key: modified ratios (9:7, 9:3:4, 12:3:1, 15:1, 13:3) are groupings of 9:3:3:1, signalling two independently assorting genes acting on one trait. Epistasis is masking between loci and is usually explained by a biochemical pathway."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第6课回顾：X连锁隐性性状在男性（XY，半合子）中更常见；患病男性的致病X只传给女儿；携带者母亲的儿子有 1/2 患病。交叉遗传和正反交结果不同是X连锁的标志。",
+     "Lesson 6 recap: X-linked recessive traits are more common in males (XY, hemizygous); an affected male passes his X only to daughters; sons of a carrier mother are affected with probability 1/2. Criss-cross inheritance and different reciprocal-cross results are the signatures of X linkage."
+    ],
+    [
+     "p",
+     "第5课回顾：减数分裂中同源染色体分离（分离定律的细胞学基础），非同源染色体独立排列（自由组合定律的基础）。今天的修饰比例都以自由组合为前提，即两个基因位于不同染色体上（或相距很远）。",
+     "Lesson 5 recap: in meiosis homologues separate (the cellular basis of segregation) and non-homologous chromosomes align independently (the basis of independent assortment). Today's modified ratios all assume independent assortment, i.e. genes on different chromosomes or far apart."
+    ],
+    [
+     "m",
+     "AaBb\\times AaBb\\ \\Rightarrow\\ 9\\,A\\_B\\_:3\\,A\\_bb:3\\,aaB\\_:1\\,aabb"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "拉布拉多犬毛色由两对自由组合的基因决定：$B$（黑）对 $b$（棕）完全显性；$E$ 对 $e$ 完全显性，$ee$ 个体的毛呈黄色，不论 B 基因型如何；$E\\_$ 个体按 B 基因型显黑或棕。各基因型存活率相同。两只 $BbEe$ 黑色犬交配，(a) 后代黑:棕:黄的期望比例是多少？(b) 若共产 160 只幼犬，各色期望数是多少？",
+     "q_en": "Labrador coat colour is set by two independently assorting genes: $B$ (black) is completely dominant to $b$ (brown); $E$ is completely dominant to $e$, and $ee$ dogs are yellow whatever their B genotype, while $E\\_$ dogs are black or brown according to B. All genotypes survive equally. Two $BbEe$ black dogs are mated. (a) What is the expected black:brown:yellow ratio? (b) Out of 160 puppies, how many of each colour are expected?",
+     "a_zh": "(a) 黑 $B\\_E\\_$ = 9/16，棕 $bbE\\_$ = 3/16，黄 $\\_\\_ee$ = 4/16，即 9:3:4。(b) 90 黑、30 棕、40 黄。",
+     "a_en": "(a) Black $B\\_E\\_$ = 9/16, brown $bbE\\_$ = 3/16, yellow $\\_\\_ee$ = 4/16: 9:3:4. (b) 90 black, 30 brown, 40 yellow."
+    },
+    {
+     "q_zh": "香豌豆两个纯合白花品系杂交，$F_1$ 全部为紫花；$F_1$ 自交，$F_2$ 中紫花 :白花 ≈ 9:7。已知花色由两对自由组合的基因 $A/a$、$B/b$ 控制，各自完全显性。请提出一个符合数据的遗传模型，写出两个亲本和 $F_1$ 的基因型，并用色素合成通路解释。",
+     "q_en": "Two true-breeding white sweet-pea lines are crossed; the $F_1$ are all purple, and $F_1$ selfing gives $F_2$ purple:white ≈ 9:7. Flower colour is controlled by two independently assorting genes $A/a$ and $B/b$, each with complete dominance. Propose a model that fits, give the genotypes of the parents and $F_1$, and explain with a pigment pathway.",
+     "a_zh": "模型：只有同时具有 $A\\_$ 和 $B\\_$ 才开紫花（9/16），其余 $A\\_bb$、$aaB\\_$、$aabb$ 都是白花（3+3+1=7/16）。亲本 $AAbb$ 与 $aaBB$，$F_1$ 为 $AaBb$。通路：白色前体 →(酶A)→ 白色中间物 →(酶B)→ 紫色色素；缺任何一个酶都得不到紫色。两个白花品系分别缺不同的酶，杂交后互补。",
+     "a_en": "Model: purple requires both $A\\_$ and $B\\_$ (9/16); $A\\_bb$, $aaB\\_$ and $aabb$ are white (3+3+1=7/16). Parents $AAbb$ and $aaBB$; $F_1$ $AaBb$. Pathway: white precursor →(enzyme A)→ white intermediate →(enzyme B)→ purple pigment; losing either enzyme blocks the colour. Each white line lacks a different enzyme, so the cross complements."
+    },
+    {
+     "q_zh": "西葫芦果皮颜色杂交的 $F_2$ 中观察到：白 98、黄 26、绿 8（共 132）。(a) 这接近哪种修饰比例？(b) 用卡方检验判断数据是否与该比例相符。（假设两对基因自由组合；自由度为 2 时，0.05 显著性水平的卡方临界值为 5.99。）",
+     "q_en": "An $F_2$ for summer-squash colour shows 98 white, 26 yellow, 8 green (132 total). (a) Which modified ratio does this approach? (b) Use a chi-square test to decide whether the data fit it. (Assume two independently assorting genes; with 2 degrees of freedom the 0.05 critical value is 5.99.)",
+     "a_zh": "(a) 12:3:1（显性上位）。(b) 期望：$132\\times\\frac{12}{16}=99$，$132\\times\\frac3{16}=24.75$，$132\\times\\frac1{16}=8.25$。$\\chi^2=\\frac{1^2}{99}+\\frac{1.25^2}{24.75}+\\frac{0.25^2}{8.25}\\approx0.010+0.063+0.008=0.081$，远小于 5.99，不能拒绝 12:3:1。",
+     "a_en": "(a) 12:3:1 (dominant epistasis). (b) Expected: $132\\times\\frac{12}{16}=99$, $132\\times\\frac3{16}=24.75$, $132\\times\\frac1{16}=8.25$. $\\chi^2=\\frac{1^2}{99}+\\frac{1.25^2}{24.75}+\\frac{0.25^2}{8.25}\\approx0.010+0.063+0.008=0.081$, far below 5.99, so 12:3:1 is not rejected."
+    },
+    {
+     "q_zh": "（较难）沿用第1题的拉布拉多毛色模型（$B$ 黑对 $b$ 棕完全显性，$ee$ 为黄色且掩盖 B，两基因自由组合）。(a) $BbEe$ 黑犬与 $bbee$ 黄犬测交，后代黑:棕:黄的期望比例是多少？(b) 一只黄色犬与一只棕色犬交配，产下的 12 只幼犬全为黑色。推断两只亲本最可能的基因型，并说明理由。",
+     "q_en": "(Harder) Use the Labrador model of Exercise 1 ($B$ black completely dominant to $b$ brown; $ee$ is yellow and masks B; the genes assort independently). (a) A $BbEe$ black dog is test-crossed to a $bbee$ yellow dog; what is the expected black:brown:yellow ratio? (b) A yellow dog mated to a brown dog produces 12 puppies, all black. Infer the most likely genotypes of the parents and explain.",
+     "a_zh": "(a) 后代 $BbEe$ 黑、$bbEe$ 棕、$Bbee$ 黄、$bbee$ 黄各 1/4，黑:棕:黄 = 1:1:2。(b) 黑色幼犬需要 $B\\_E\\_$。棕色亲本为 $bbE\\_$，只能提供 $b$，所以 $B$ 必来自黄色亲本（$\\_\\_ee$），它只能提供 $e$，故 $E$ 来自棕色亲本。12 只全黑：若黄色亲本为 $Bbee$，每只幼犬为黑的概率至多 1/2，12 只全黑的概率至多 $(1/2)^{12}\\approx0.00024$；若棕色亲本为 $bbEe$ 也同理。所以最可能是黄色 $BBee$ × 棕色 $bbEE$，所有幼犬为 $BbEe$。",
+     "a_en": "(a) Offspring $BbEe$ black, $bbEe$ brown, $Bbee$ yellow, $bbee$ yellow, each 1/4: black:brown:yellow = 1:1:2. (b) Black pups need $B\\_E\\_$. The brown parent is $bbE\\_$ and can give only $b$, so $B$ comes from the yellow parent ($\\_\\_ee$), which can give only $e$, so $E$ comes from the brown parent. If the yellow parent were $Bbee$, each pup would be black with probability at most 1/2, and 12 black pups would have probability at most $(1/2)^{12}\\approx0.00024$; likewise if the brown parent were $bbEe$. So most likely yellow $BBee$ × brown $bbEE$, giving all $BbEe$ pups."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "某常染色体隐性遗传病完全外显（$aa$ 必然患病，$AA$ 与 $Aa$ 都不患病）。一对表型正常的夫妇已有一个患病孩子。(a) 他们下一个孩子患病的概率是多少？(b) 他们一个表型正常的孩子是携带者（$Aa$）的概率是多少？",
+     "q_en": "An autosomal recessive disease is fully penetrant ($aa$ is always affected; $AA$ and $Aa$ never are). Two unaffected parents already have one affected child. (a) What is the probability their next child is affected? (b) What is the probability that one of their unaffected children is a carrier ($Aa$)?",
+     "a_zh": "患病孩子说明父母都是 $Aa$。(a) $Aa\\times Aa$ 中 $aa$ 占 1/4。(b) 在不患病的孩子中，$AA:Aa=1:2$，所以携带者概率为 2/3。",
+     "a_en": "An affected child means both parents are $Aa$. (a) $aa$ is 1/4 of $Aa\\times Aa$ offspring. (b) Among unaffected children $AA:Aa=1:2$, so the carrier probability is 2/3.",
+     "from_zh": "第4课：系谱分析",
+     "from_en": "Lesson 4: Pedigree analysis"
+    },
+    {
+     "q_zh": "$AaBbCc\\times AaBbCc$，三对基因自由组合，各自完全显性。求后代 (a) 为 $aabbcc$ 的概率；(b) 三个性状全部表现显性（$A\\_B\\_C\\_$）的概率。",
+     "q_en": "$AaBbCc\\times AaBbCc$ with three independently assorting genes, each completely dominant. Find the probability that an offspring is (a) $aabbcc$; (b) dominant for all three traits ($A\\_B\\_C\\_$).",
+     "a_zh": "(a) $\\left(\\frac14\\right)^3=\\frac1{64}$。(b) $\\left(\\frac34\\right)^3=\\frac{27}{64}$。",
+     "a_en": "(a) $\\left(\\frac14\\right)^3=\\frac1{64}$. (b) $\\left(\\frac34\\right)^3=\\frac{27}{64}$.",
+     "from_zh": "第2课：自由组合定律与概率",
+     "from_en": "Lesson 2: Independent assortment and probability"
+    }
+   ]
+  },
+  {
+   "id": "molbio",
+   "zh": "分子生物学",
+   "en": "Molecular Biology",
+   "refs": "MIT 7.28 / 7.05 · Stanford Bio 83 · Alberts《Molecular Biology of the Cell》 · Watson《Molecular Biology of the Gene》 · Lodish《Molecular Cell Biology》",
+   "lesson_no": 7,
+   "total": 24,
+   "lesson": 6,
+   "title_zh": "转录（真核）与RNA聚合酶II",
+   "title_en": "Eukaryotic transcription and Pol II",
+   "reading": "Alberts et al., Molecular Biology of the Cell, Ch. 6 (From DNA to RNA) · Watson et al., Molecular Biology of the Gene, chapter on transcription mechanisms · MIT 7.28 / Harvard MCB 52 lectures on eukaryotic transcription",
+   "lecture": [
+    [
+     "h",
+     "1. 三种RNA聚合酶分工",
+     "1. Three RNA polymerases divide the work"
+    ],
+    [
+     "ul",
+     [
+      "<b>Pol I</b>：在核仁中合成 45S 前体 rRNA（加工成 28S、18S、5.8S rRNA）。",
+      "<b>Pol II</b>：合成所有蛋白质编码基因的 mRNA 前体，以及大多数 snRNA 和 microRNA 前体。",
+      "<b>Pol III</b>：合成 tRNA、5S rRNA、U6 snRNA 等小 RNA。",
+      "毒蕈中的 α-鹅膏蕈碱可区分三者：Pol II 对其极敏感，Pol III 中等敏感，Pol I 不敏感。"
+     ],
+     [
+      "<b>Pol I</b>: makes the 45S pre-rRNA in the nucleolus (processed into 28S, 18S and 5.8S rRNA).",
+      "<b>Pol II</b>: makes the precursors of all protein-coding mRNAs, plus most snRNAs and microRNA precursors.",
+      "<b>Pol III</b>: makes tRNAs, 5S rRNA, U6 snRNA and other small RNAs.",
+      "The mushroom toxin α-amanitin distinguishes them: Pol II is highly sensitive, Pol III moderately, Pol I insensitive."
+     ]
+    ],
+    [
+     "h",
+     "2. 核心启动子与通用转录因子",
+     "2. Core promoters and general transcription factors"
+    ],
+    [
+     "p",
+     "与细菌不同，真核 RNA 聚合酶自己不能识别启动子，没有 σ 因子，而要靠<b>通用转录因子</b>（GTF）。常见核心启动子元件：TATA 框（共有序列 TATAAA，约在转录起点上游 −30 处）、起始子 Inr（跨越起点）、下游启动子元件 DPE（约 +30）、TFIIB 识别元件 BRE。",
+     "Unlike bacteria, eukaryotic RNA polymerases cannot recognise promoters on their own and have no σ factor; they rely on <b>general transcription factors</b> (GTFs). Common core-promoter elements: the TATA box (consensus TATAAA, around −30 upstream of the start site), the initiator Inr (spanning the start), the downstream promoter element DPE (around +30) and the TFIIB recognition element BRE."
+    ],
+    [
+     "p",
+     "预起始复合物（PIC）的经典组装顺序：TFIID（含 TATA 结合蛋白 TBP，把 DNA 弯折约 80°）结合 TATA 框 → TFIIA、TFIIB 加入 → Pol II 与 TFIIF 一起就位 → TFIIE → TFIIH。TFIIH 有两项关键活性：解旋酶（XPB 亚基）利用 ATP 打开约 11–15 bp 的 DNA 形成转录泡；激酶（CDK7）磷酸化 Pol II 最大亚基 C 端结构域（CTD）。",
+     "The classic assembly order of the preinitiation complex (PIC): TFIID (containing TATA-binding protein TBP, which bends DNA by about 80°) binds the TATA box → TFIIA and TFIIB join → Pol II arrives with TFIIF → TFIIE → TFIIH. TFIIH has two key activities: a helicase (XPB subunit) that uses ATP to open about 11–15 bp of DNA into a bubble, and a kinase (CDK7) that phosphorylates the C-terminal domain (CTD) of Pol II's largest subunit."
+    ],
+    [
+     "h",
+     "3. CTD 密码：转录与加工的协调",
+     "3. The CTD code: coupling transcription and processing"
+    ],
+    [
+     "p",
+     "CTD 由七肽重复 Tyr-Ser-Pro-Thr-Ser-Pro-Ser（YSPTSPS）组成，人类 52 次、酵母 26 次。起始时第5位丝氨酸被 TFIIH 磷酸化（Ser5-P），招募加帽酶给新生 RNA 的 5′ 端加上 7-甲基鸟苷帽；延伸中 P-TEFb（CDK9）磷酸化第2位丝氨酸（Ser2-P），招募剪接和 3′ 端加工因子。所以染色质免疫沉淀（ChIP）显示 Ser5-P 集中在基因 5′ 端，Ser2-P 越靠近 3′ 端越高。",
+     "The CTD is a heptad repeat Tyr-Ser-Pro-Thr-Ser-Pro-Ser (YSPTSPS), 52 copies in humans and 26 in yeast. At initiation TFIIH phosphorylates Ser5 (Ser5-P), recruiting capping enzymes that add a 7-methylguanosine cap to the RNA's 5′ end; during elongation P-TEFb (CDK9) phosphorylates Ser2 (Ser2-P), recruiting splicing and 3′-processing factors. ChIP therefore shows Ser5-P concentrated near the 5′ end and Ser2-P rising toward the 3′ end."
+    ],
+    [
+     "p",
+     "许多基因上 Pol II 在起点下游 20–60 nt 处暂停（由 DSIF 和 NELF 维持），P-TEFb 磷酸化这些因子后才释放进入高效延伸，这是重要的调控点。",
+     "On many genes Pol II pauses 20–60 nt downstream of the start (held by DSIF and NELF); P-TEFb phosphorylates these factors to release it into productive elongation, a major control point."
+    ],
+    [
+     "h",
+     "4. 调控与终止",
+     "4. Regulation and termination"
+    ],
+    [
+     "ul",
+     [
+      "激活因子结合增强子（可在数千至数万 bp 外，通过 DNA 成环靠近启动子），经<b>中介体</b>（Mediator）复合物把信号传给 Pol II。",
+      "染色质是障碍（第3课）：激活因子招募组蛋白乙酰转移酶和 ATP 依赖的染色质重塑复合物，使核小体让路。",
+      "终止：Pol II 转录过 poly(A) 信号 AAUAAA 后，RNA 在其下游约 10–30 nt 处被切开并加 poly(A) 尾；残留在 Pol II 上的 RNA 被 5′→3′ 外切酶 Xrn2 降解并“追上”聚合酶，使其脱离 DNA（鱼雷模型）。",
+      "与细菌相比：真核细胞的转录在细胞核、翻译在细胞质，两者在空间上分开，因此 mRNA 必须先加工、再输出。"
+     ],
+     [
+      "Activators bind enhancers (thousands to tens of thousands of bp away, brought near by DNA looping) and signal to Pol II through the <b>Mediator</b> complex.",
+      "Chromatin is a barrier (Lesson 3): activators recruit histone acetyltransferases and ATP-dependent remodelers that move nucleosomes aside.",
+      "Termination: after Pol II passes the poly(A) signal AAUAAA, the RNA is cut about 10–30 nt downstream and a poly(A) tail is added; the RNA still attached to Pol II is chewed by the 5′→3′ exonuclease Xrn2, which catches the polymerase and dislodges it (torpedo model).",
+      "Contrast with bacteria: transcription happens in the nucleus and translation in the cytoplasm, so mRNA must be processed and exported first."
+     ]
+    ],
+    [
+     "key",
+     "核心：Pol II 依赖通用转录因子在核心启动子上组装预起始复合物；TFIIH 解旋并磷酸化 CTD Ser5；CTD 的磷酸化模式（Ser5→Ser2）把转录与加帽、剪接、加尾偶联起来。",
+     "Key: Pol II needs general transcription factors to build a PIC on the core promoter; TFIIH opens DNA and phosphorylates CTD Ser5; the CTD phosphorylation pattern (Ser5 → Ser2) couples transcription to capping, splicing and polyadenylation."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第6课回顾：细菌 RNA 聚合酶核心酶 + σ 因子构成全酶，σ70 识别 −35（TTGACA）和 −10（TATAAT）元件；终止有内在终止子（GC 富集发夹 + U 串）和 Rho 依赖型两类。今天对比：真核没有 σ，改用一整套 GTF。",
+     "Lesson 6 recap: bacterial core RNA polymerase plus σ forms the holoenzyme; σ70 reads the −35 (TTGACA) and −10 (TATAAT) elements; termination is intrinsic (GC-rich hairpin + U run) or Rho-dependent. Today's contrast: eukaryotes have no σ and use a full set of GTFs instead."
+    ],
+    [
+     "p",
+     "第5课回顾：TFIIH 也参与核苷酸切除修复（NER），它的 XPB、XPD 解旋酶亚基突变可导致着色性干皮病。这说明转录和 DNA 修复共用部分机器，转录偶联修复优先修复正在转录的模板链。",
+     "Lesson 5 recap: TFIIH also works in nucleotide excision repair (NER); mutations in its XPB and XPD helicase subunits can cause xeroderma pigmentosum. Transcription and repair share machinery, and transcription-coupled repair fixes the transcribed strand first."
+    ],
+    [
+     "m",
+     "\\text{TFIID(TBP)}\\to\\text{TFIIA, TFIIB}\\to\\text{Pol II·TFIIF}\\to\\text{TFIIE}\\to\\text{TFIIH}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "在体外核提取物转录实验中，已知 α-鹅膏蕈碱约 0.01–1 µg/mL 即抑制 Pol II，Pol III 需约 10–100 µg/mL 才被抑制，Pol I 在这些浓度下都不受抑制。加入 1 µg/mL α-鹅膏蕈碱后，下列哪些 RNA 的合成会停止：(i) 18S rRNA；(ii) 珠蛋白 mRNA 前体；(iii) tRNA；(iv) 5S rRNA？",
+     "q_en": "In a nuclear-extract transcription assay, α-amanitin inhibits Pol II at about 0.01–1 µg/mL, Pol III only at about 10–100 µg/mL, and Pol I not at all at these doses. With 1 µg/mL α-amanitin, which of these stop being made: (i) 18S rRNA; (ii) globin pre-mRNA; (iii) tRNA; (iv) 5S rRNA?",
+     "a_zh": "只有 (ii) 停止，因为 mRNA 前体由 Pol II 合成。18S rRNA 由 Pol I 合成；tRNA 和 5S rRNA 由 Pol III 合成，1 µg/mL 不足以抑制。",
+     "a_en": "Only (ii) stops, because pre-mRNA is made by Pol II. 18S rRNA is made by Pol I, and tRNA and 5S rRNA by Pol III, which 1 µg/mL does not inhibit."
+    },
+    {
+     "q_zh": "说明 TFIIH 的两种酶活性分别是什么、在转录起始中各起什么作用。若加入一种只抑制 TFIIH 解旋酶、不影响其激酶的药物，PIC 能否组装？转录能否起始？",
+     "q_en": "Name TFIIH's two enzymatic activities and their roles in initiation. If a drug blocks only the TFIIH helicase, not its kinase, can the PIC assemble? Can transcription start?",
+     "a_zh": "解旋酶（XPB，消耗 ATP）把启动子 DNA 解开形成转录泡，使模板链进入 Pol II 活性中心；激酶（CDK7）磷酸化 CTD Ser5，帮助 Pol II 离开启动子并招募加帽酶。药物存在时 PIC 仍能组装（组装依赖蛋白–DNA 和蛋白–蛋白结合），但 DNA 不能被打开，因此转录不能起始。",
+     "a_en": "The helicase (XPB, ATP-dependent) melts promoter DNA into a bubble so the template strand enters Pol II's active site; the kinase (CDK7) phosphorylates CTD Ser5, helping Pol II escape the promoter and recruiting capping enzymes. With the drug the PIC still assembles (assembly relies on protein–DNA and protein–protein binding), but the DNA cannot be opened, so transcription cannot start."
+    },
+    {
+     "q_zh": "对一个长 20 kb 的活跃基因做 ChIP 实验（ChIP 测量某抗体识别的蛋白结合在基因各位置的相对量）。抗 CTD Ser5-P 抗体信号在转录起点附近最高、向 3′ 端递减；抗 Ser2-P 抗体信号在起点附近很低、向 3′ 端逐渐升高并在 poly(A) 位点附近最高。请解释这一分布，并说明各自招募了什么加工因子。",
+     "q_en": "ChIP (which measures how much of the protein recognised by an antibody sits at each position of a gene) is done on an active 20 kb gene. The CTD Ser5-P signal is highest near the start site and falls toward the 3′ end; the Ser2-P signal is low near the start, rises along the gene and peaks near the poly(A) site. Explain the pattern and name the processing factors each mark recruits.",
+     "a_zh": "Ser5 在起始时被 TFIIH（CDK7）磷酸化，随后在延伸中被磷酸酶逐渐去除，所以 5′ 端最高；它招募加帽酶，使 5′ 帽在 RNA 刚长出约 20–30 nt 时就加上。Ser2 由 P-TEFb（CDK9）在暂停释放和延伸中逐步磷酸化并累积，到 3′ 端最高；它招募剪接因子以及切割/多腺苷酸化因子，使 3′ 端加工在 poly(A) 位点进行。",
+     "a_en": "Ser5 is phosphorylated by TFIIH (CDK7) at initiation and gradually removed by phosphatases during elongation, so it peaks at the 5′ end; it recruits capping enzymes so the cap is added when the RNA is only about 20–30 nt long. Ser2 is phosphorylated by P-TEFb (CDK9) from pause release onward and accumulates, peaking at the 3′ end; it recruits splicing factors and the cleavage/polyadenylation machinery that processes the 3′ end at the poly(A) site."
+    },
+    {
+     "q_zh": "（较难）某基因的核心启动子只有 TATA 框（TATAAA），没有 Inr 和 DPE；其 3′ 端 poly(A) 信号为 AATAAA（RNA 中为 AAUAAA）。预测以下两种突变各自的后果并说明理由：(a) TATA 框突变为 TAGAAA，使 TBP 结合能力大幅下降；(b) poly(A) 信号突变为 AAGAAA，使切割/多腺苷酸化因子 CPSF 无法识别。",
+     "q_en": "(Harder) A gene's core promoter has only a TATA box (TATAAA), with no Inr or DPE; its 3′ poly(A) signal is AATAAA (AAUAAA in RNA). Predict and explain the result of each mutation: (a) the TATA box becomes TAGAAA, sharply reducing TBP binding; (b) the poly(A) signal becomes AAGAAA, so the cleavage/polyadenylation factor CPSF cannot recognise it.",
+     "a_zh": "(a) TBP（TFIID）结合是此启动子 PIC 组装的第一步，又没有 Inr/DPE 可替代，所以 PIC 很少形成，转录起始大幅减少，起点也可能变得不准确，mRNA 水平显著下降。(b) 转录本不能在正常位点被切割和加尾：Pol II 会继续向下游转录（通读），终止推迟；没有 poly(A) 尾的 RNA 输出效率低、在核内易被降解，成熟 mRNA 和蛋白质大幅减少。",
+     "a_en": "(a) TBP (TFIID) binding is the first step of PIC assembly here and there is no Inr/DPE to compensate, so few PICs form, initiation drops sharply and start sites may become imprecise; mRNA levels fall markedly. (b) The transcript is not cleaved and polyadenylated at the normal site: Pol II reads through downstream and termination is delayed; RNA without a poly(A) tail is poorly exported and degraded in the nucleus, so mature mRNA and protein fall sharply."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "大肠杆菌基因组为环状，约 $4.6\\times10^6$ bp，从唯一的复制起点 oriC 双向复制，两个复制叉各以约 1000 nt/s 的速度前进，直到在对侧相遇。忽略起始和终止所需时间，复制整个基因组大约需要多久？",
+     "q_en": "The E. coli genome is circular, about $4.6\\times10^6$ bp, replicated bidirectionally from a single origin oriC; each of the two forks moves at about 1000 nt/s until they meet on the opposite side. Ignoring initiation and termination time, roughly how long does replicating the whole genome take?",
+     "a_zh": "每个叉复制一半：$2.3\\times10^6$ nt ÷ 1000 nt/s = 2300 s ≈ 38 分钟。",
+     "a_en": "Each fork copies half: $2.3\\times10^6$ nt ÷ 1000 nt/s = 2300 s ≈ 38 minutes.",
+     "from_zh": "第4课：DNA复制机制",
+     "from_en": "Lesson 4: DNA replication"
+    },
+    {
+     "q_zh": "在 0.15 M Na⁺ 的标准盐溶液中，长双链 DNA 的熔解温度可用经验公式 $T_m\\,(^\\circ\\mathrm C)\\approx69.3+0.41\\times(\\%\\mathrm{GC})$ 估计。比较 GC 含量 40% 和 60% 的两种 DNA 的 $T_m$，并解释为何 GC 含量高的 DNA 更稳定。",
+     "q_en": "In standard 0.15 M Na⁺ saline, the melting temperature of long duplex DNA is estimated by the empirical formula $T_m\\,(^\\circ\\mathrm C)\\approx69.3+0.41\\times(\\%\\mathrm{GC})$. Compare $T_m$ for DNAs with 40% and 60% GC, and explain why GC-rich DNA is more stable.",
+     "a_zh": "40%：$69.3+16.4=85.7\\,^\\circ$C；60%：$69.3+24.6=93.9\\,^\\circ$C。GC 对有三个氢键（AT 两个），更重要的是含 GC 的相邻碱基对堆积作用更强，所以需要更高温度才能解链。",
+     "a_en": "40%: $69.3+16.4=85.7\\,^\\circ$C; 60%: $69.3+24.6=93.9\\,^\\circ$C. GC pairs have three hydrogen bonds (AT two), and more importantly GC-containing neighbours stack more strongly, so more heat is needed to melt them.",
+     "from_zh": "第2课：DNA双螺旋的物理化学",
+     "from_en": "Lesson 2: Physical chemistry of the double helix"
+    }
+   ]
+  },
+  {
+   "id": "biochem",
+   "zh": "生物化学",
+   "en": "Biochemistry",
+   "refs": "MIT 7.05 / 5.07 · Stanford Biochem 200 · Lehninger《Principles of Biochemistry》 · Berg/Stryer《Biochemistry》",
+   "lesson_no": 7,
+   "total": 25,
+   "lesson": 6,
+   "title_zh": "肌红蛋白、血红蛋白与协同性",
+   "title_en": "Myoglobin, hemoglobin and cooperativity",
+   "reading": "Lehninger, Principles of Biochemistry §5.1 (oxygen-binding proteins) · Berg, Tymoczko & Stryer, Biochemistry Ch. 7 (Hemoglobin) · MIT 7.05 lectures on ligand binding and allostery",
+   "lecture": [
+    [
+     "h",
+     "1. 血红素与氧结合",
+     "1. Heme and oxygen binding"
+    ],
+    [
+     "p",
+     "肌红蛋白（Mb，肌肉中储氧，单链 153 个残基）和血红蛋白（Hb，红细胞中运氧，$\\alpha_2\\beta_2$ 四聚体）都用血红素结合 O₂：卟啉环中心的 Fe²⁺ 与近端组氨酸（His F8）配位，另一侧结合 O₂；远端组氨酸（His E7）与结合的 O₂ 形成氢键，并在空间上使 CO 不能以最有利的直线方式结合，把血红素对 CO 的偏好从游离血红素的约 2 万倍降到约 200 倍。",
+     "Myoglobin (Mb, oxygen storage in muscle, one 153-residue chain) and hemoglobin (Hb, oxygen transport in red cells, an $\\alpha_2\\beta_2$ tetramer) both bind O₂ with heme: the Fe²⁺ at the centre of the porphyrin is coordinated by the proximal histidine (His F8) and binds O₂ on the other face; the distal histidine (His E7) hydrogen-bonds the bound O₂ and sterically prevents CO from binding in its preferred linear geometry, cutting heme's preference for CO from about 20,000-fold (free heme) to about 200-fold."
+    ],
+    [
+     "h",
+     "2. 肌红蛋白：双曲线",
+     "2. Myoglobin: a hyperbola"
+    ],
+    [
+     "p",
+     "对 $\\mathrm{Mb}+\\mathrm{O_2}\\rightleftharpoons\\mathrm{MbO_2}$，饱和度 $Y$（被占据结合位点的比例）为下式，$P_{50}$ 是半饱和时的氧分压。Mb 的 $P_{50}\\approx2.8$ torr（约 0.37 kPa），亲和力很高。",
+     "For $\\mathrm{Mb}+\\mathrm{O_2}\\rightleftharpoons\\mathrm{MbO_2}$ the fractional saturation $Y$ (fraction of sites occupied) is given below, where $P_{50}$ is the O₂ partial pressure at half saturation. For Mb $P_{50}\\approx2.8$ torr (about 0.37 kPa): very high affinity."
+    ],
+    [
+     "m",
+     "Y_{\\mathrm{Mb}}=\\frac{p_{\\mathrm{O_2}}}{p_{\\mathrm{O_2}}+P_{50}}\\qquad\\qquad Y_{\\mathrm{Hill}}=\\frac{p^n}{p^n+P_{50}^n}\\quad\\Longleftrightarrow\\quad\\log\\frac{Y}{1-Y}=n\\log p-n\\log P_{50}"
+    ],
+    [
+     "h",
+     "3. 血红蛋白：S 形曲线与协同性",
+     "3. Hemoglobin: a sigmoid curve and cooperativity"
+    ],
+    [
+     "p",
+     "Hb 的结合曲线呈 S 形，$P_{50}\\approx26$ torr，希尔系数 $n\\approx2.8$。$n>1$ 表示正协同：一个亚基结合 O₂ 后，其余亚基亲和力升高。结构基础：脱氧态为低亲和的 T 态，铁原子略偏出卟啉平面；结合 O₂ 后铁移入平面，拉动 His F8 和 F 螺旋，$\\alpha_1\\beta_1$ 与 $\\alpha_2\\beta_2$ 二聚体之间相对旋转约 15°，转为高亲和的 R 态。两种模型：MWC 协同模型（全部亚基一起在 T 与 R 之间切换）和 KNF 序贯模型（逐个亚基改变）；真实的 Hb 兼有两者特征。",
+     "Hb's binding curve is sigmoid with $P_{50}\\approx26$ torr and Hill coefficient $n\\approx2.8$. $n>1$ means positive cooperativity: once one subunit binds O₂, the others bind more tightly. Structurally, deoxy-Hb is the low-affinity T state with iron slightly out of the porphyrin plane; O₂ binding pulls iron into the plane, tugging His F8 and helix F, and the $\\alpha_1\\beta_1$ and $\\alpha_2\\beta_2$ dimers rotate about 15° relative to each other into the high-affinity R state. Two models: MWC (concerted, all subunits switch together) and KNF (sequential, one subunit at a time); real Hb shows features of both."
+    ],
+    [
+     "h",
+     "4. 例题：为什么协同性有利于运输",
+     "4. Worked example: why cooperativity helps transport"
+    ],
+    [
+     "p",
+     "设肺泡 $p_{\\mathrm{O_2}}=100$ torr，活动肌肉组织 $20$ torr。Hb（$n=2.8$，$P_{50}=26$）：$Y(100)\\approx0.978$，$Y(20)\\approx0.324$，每运一趟卸下约 65% 的氧。若是 Mb 那样的非协同蛋白（$n=1$，$P_{50}=2.8$）：$Y(100)\\approx0.973$，$Y(20)\\approx0.877$，只卸下约 10%。若 $n=1$ 而 $P_{50}$ 设在中间，又会在肺里装不满。S 形曲线让 Hb 在肺中几乎饱和、在组织中大量释放。",
+     "Take alveolar $p_{\\mathrm{O_2}}=100$ torr and active muscle $20$ torr. Hb ($n=2.8$, $P_{50}=26$): $Y(100)\\approx0.978$, $Y(20)\\approx0.324$, delivering about 65% of its oxygen per trip. A non-cooperative protein like Mb ($n=1$, $P_{50}=2.8$): $Y(100)\\approx0.973$, $Y(20)\\approx0.877$, delivering only about 10%. With $n=1$ and a middle $P_{50}$, it would not load fully in the lungs. The sigmoid lets Hb load almost fully in the lungs and unload heavily in tissue."
+    ],
+    [
+     "h",
+     "5. 别构调节剂",
+     "5. Allosteric effectors"
+    ],
+    [
+     "ul",
+     [
+      "<b>玻尔效应</b>：H⁺ 和 CO₂ 升高时 Hb 亲和力下降（曲线右移）。代谢活跃的组织酸性更强、CO₂ 更多，因此释放更多 O₂。H⁺ 使 β 链 His146 等基团质子化，形成稳定 T 态的盐桥；CO₂ 与 N 端氨基形成氨基甲酸酯。",
+      "<b>2,3-BPG</b>：结合在 T 态两条 β 链之间带正电荷的中央空腔，稳定 T 态，使 $P_{50}$ 从约 1 torr（纯化 Hb）升到约 26 torr。高原适应时 BPG 增加。",
+      "<b>胎儿血红蛋白</b>（$\\alpha_2\\gamma_2$）：γ 链第 143 位为丝氨酸而非组氨酸，少一个正电荷，与 BPG 结合较弱，所以对 O₂ 亲和力高于母体 Hb，能从胎盘中的母血夺取氧。",
+      "<b>CO 中毒</b>：CO 占据部分位点后，剩余位点被锁在高亲和状态，曲线左移，氧难以在组织中释放。"
+     ],
+     [
+      "<b>Bohr effect</b>: more H⁺ and CO₂ lower Hb's affinity (right shift). Active tissue is more acidic and richer in CO₂, so it receives more O₂. H⁺ protonates groups such as β His146, forming salt bridges that stabilise T; CO₂ forms carbamates with N-terminal amino groups.",
+      "<b>2,3-BPG</b>: binds the positively charged central cavity between the two β chains in the T state, stabilising T and raising $P_{50}$ from about 1 torr (stripped Hb) to about 26 torr. BPG rises during high-altitude adaptation.",
+      "<b>Fetal hemoglobin</b> ($\\alpha_2\\gamma_2$): position 143 of γ is serine instead of histidine, removing a positive charge, so BPG binds more weakly and affinity for O₂ is higher than maternal Hb's, letting the fetus take O₂ from maternal blood in the placenta.",
+      "<b>CO poisoning</b>: once CO occupies some sites, the remaining sites are locked in high affinity, shifting the curve left so oxygen is hard to release in tissue."
+     ]
+    ],
+    [
+     "key",
+     "核心：Mb 双曲线（$n=1$）适合储氧；Hb S 形曲线（$n\\approx2.8$）来自 T↔R 别构转换，使它在肺中装满、在组织中卸载。H⁺、CO₂、2,3-BPG 稳定 T 态、使曲线右移。",
+     "Key: Mb's hyperbola ($n=1$) suits storage; Hb's sigmoid ($n\\approx2.8$) comes from the T↔R allosteric switch, letting it load in the lungs and unload in tissue. H⁺, CO₂ and 2,3-BPG stabilise T and shift the curve right."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第6课回顾：蛋白质折叠由疏水效应驱动，天然态的 $\\Delta G$ 通常只比去折叠态低 20–60 kJ/mol；分子伴侣（如 Hsp70、GroEL/ES）防止聚集而非决定结构；安芬森实验说明一级序列决定三维结构。Hb 的 T↔R 转换说明折叠好的蛋白质仍可在几种构象间切换。",
+     "Lesson 6 recap: folding is driven by the hydrophobic effect, and the native state is usually only 20–60 kJ/mol more stable than the unfolded state; chaperones (Hsp70, GroEL/ES) prevent aggregation rather than dictating structure; Anfinsen's experiment shows sequence determines structure. Hb's T↔R switch shows a folded protein can still flip between conformations."
+    ],
+    [
+     "p",
+     "第5课回顾：四级结构是多个亚基的排列。Hb 的 $\\alpha_2\\beta_2$ 四级结构正是协同性的前提：只有一条链的 Mb 不可能有协同性。",
+     "Lesson 5 recap: quaternary structure is the arrangement of subunits. Hb's $\\alpha_2\\beta_2$ quaternary structure is the precondition for cooperativity: single-chain Mb cannot be cooperative."
+    ],
+    [
+     "m",
+     "\\Delta G_{\\text{fold}}=\\Delta H-T\\Delta S\\approx-20\\ \\text{to}\\ -60\\ \\mathrm{kJ/mol}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "肌红蛋白的氧结合服从 $Y=\\frac{p}{p+P_{50}}$，$P_{50}=2.8$ torr。求 $p_{\\mathrm{O_2}}=2.8$、10、30 torr 时的饱和度 $Y$。",
+     "q_en": "Myoglobin follows $Y=\\frac{p}{p+P_{50}}$ with $P_{50}=2.8$ torr. Find $Y$ at $p_{\\mathrm{O_2}}=2.8$, 10 and 30 torr.",
+     "a_zh": "$Y(2.8)=0.5$；$Y(10)=\\frac{10}{12.8}\\approx0.781$；$Y(30)=\\frac{30}{32.8}\\approx0.915$。",
+     "a_en": "$Y(2.8)=0.5$; $Y(10)=\\frac{10}{12.8}\\approx0.781$; $Y(30)=\\frac{30}{32.8}\\approx0.915$."
+    },
+    {
+     "q_zh": "设某血红蛋白服从希尔方程 $Y=\\frac{p^n}{p^n+P_{50}^n}$，$n=3$，$P_{50}=26$ torr。(a) 求 $p=13$ 和 $52$ torr 时的 $Y$。(b) 证明对一般的 $n$，使 $Y$ 从 0.1 升到 0.9 所需的分压之比为 $p_{0.9}/p_{0.1}=81^{1/n}$，并比较 $n=1$ 与 $n=3$。",
+     "q_en": "A hemoglobin follows the Hill equation $Y=\\frac{p^n}{p^n+P_{50}^n}$ with $n=3$, $P_{50}=26$ torr. (a) Find $Y$ at $p=13$ and $52$ torr. (b) Show that for general $n$ the pressure ratio needed to raise $Y$ from 0.1 to 0.9 is $p_{0.9}/p_{0.1}=81^{1/n}$, and compare $n=1$ with $n=3$.",
+     "a_zh": "(a) $p=13$：$(1/2)^3=\\frac18$，$Y=\\frac{1/8}{1+1/8}=\\frac19\\approx0.111$；$p=52$：$2^3=8$，$Y=\\frac89\\approx0.889$。(b) 由 $\\frac{Y}{1-Y}=\\left(\\frac p{P_{50}}\\right)^n$：$Y=0.9$ 时为 9，$Y=0.1$ 时为 $\\frac19$，相除得 $\\left(\\frac{p_{0.9}}{p_{0.1}}\\right)^n=81$。$n=1$ 需要 81 倍；$n=3$ 只需 $81^{1/3}\\approx4.33$ 倍，所以协同蛋白像开关一样灵敏。",
+     "a_en": "(a) $p=13$: $(1/2)^3=\\frac18$, $Y=\\frac{1/8}{1+1/8}=\\frac19\\approx0.111$; $p=52$: $2^3=8$, $Y=\\frac89\\approx0.889$. (b) From $\\frac{Y}{1-Y}=\\left(\\frac p{P_{50}}\\right)^n$: this equals 9 at $Y=0.9$ and $\\frac19$ at $Y=0.1$; dividing, $\\left(\\frac{p_{0.9}}{p_{0.1}}\\right)^n=81$. For $n=1$ an 81-fold change is needed; for $n=3$ only $81^{1/3}\\approx4.33$-fold, so a cooperative protein behaves like a sensitive switch."
+    },
+    {
+     "q_zh": "测得某血红蛋白样品在 $p_{\\mathrm{O_2}}=15$ torr 时 $Y=0.20$，在 $40$ torr 时 $Y=0.80$。假设它服从希尔方程，求希尔系数 $n$ 和 $P_{50}$。",
+     "q_en": "A hemoglobin sample has $Y=0.20$ at $p_{\\mathrm{O_2}}=15$ torr and $Y=0.80$ at $40$ torr. Assuming it follows the Hill equation, find the Hill coefficient $n$ and $P_{50}$.",
+     "a_zh": "希尔图：$\\log\\frac{Y}{1-Y}$ 对 $\\log p$ 是斜率为 $n$ 的直线。$\\frac{0.8}{0.2}=4$，$\\frac{0.2}{0.8}=\\frac14$，所以 $n=\\frac{\\log4-\\log(1/4)}{\\log40-\\log15}=\\frac{\\log16}{\\log(8/3)}\\approx\\frac{1.204}{0.426}\\approx2.83$。由对称性，$Y=0.5$ 在两点的几何平均处：$P_{50}=\\sqrt{15\\times40}=\\sqrt{600}\\approx24.5$ torr。",
+     "a_en": "Hill plot: $\\log\\frac{Y}{1-Y}$ vs $\\log p$ is a line of slope $n$. $\\frac{0.8}{0.2}=4$ and $\\frac{0.2}{0.8}=\\frac14$, so $n=\\frac{\\log4-\\log(1/4)}{\\log40-\\log15}=\\frac{\\log16}{\\log(8/3)}\\approx\\frac{1.204}{0.426}\\approx2.83$. By symmetry $Y=0.5$ falls at the geometric mean: $P_{50}=\\sqrt{15\\times40}=\\sqrt{600}\\approx24.5$ torr."
+    },
+    {
+     "q_zh": "（较难）母体血红蛋白 $P_{50}=26$ torr，胎儿血红蛋白 $P_{50}=19$ torr，两者都服从希尔方程且 $n=2.8$。胎盘中氧分压约为 30 torr。(a) 分别计算两者在 30 torr 时的饱和度。(b) 用结构原因解释胎儿 Hb 亲和力更高，并说明这对胎儿供氧的意义。",
+     "q_en": "(Harder) Maternal hemoglobin has $P_{50}=26$ torr and fetal hemoglobin $P_{50}=19$ torr; both follow the Hill equation with $n=2.8$. Placental $p_{\\mathrm{O_2}}$ is about 30 torr. (a) Compute each one's saturation at 30 torr. (b) Give the structural reason fetal Hb has higher affinity and why it matters for oxygen supply to the fetus.",
+     "a_zh": "(a) 母体：$(30/26)^{2.8}\\approx1.49$，$Y\\approx\\frac{1.49}{2.49}\\approx0.60$；胎儿：$(30/19)^{2.8}\\approx3.59$，$Y\\approx\\frac{3.59}{4.59}\\approx0.78$。(b) 胎儿 Hb 为 $\\alpha_2\\gamma_2$，γ143 是丝氨酸（β143 为组氨酸），中央空腔正电荷减少，2,3-BPG 结合较弱，T 态较不稳定，曲线左移。在同一分压下胎儿 Hb 饱和度更高，因此氧从母血（释放）净转移到胎血（摄取）。",
+     "a_en": "(a) Maternal: $(30/26)^{2.8}\\approx1.49$, $Y\\approx\\frac{1.49}{2.49}\\approx0.60$; fetal: $(30/19)^{2.8}\\approx3.59$, $Y\\approx\\frac{3.59}{4.59}\\approx0.78$. (b) Fetal Hb is $\\alpha_2\\gamma_2$ and γ143 is serine (β143 is histidine), so the central cavity has less positive charge, 2,3-BPG binds weakly, T is less stable and the curve shifts left. At the same pressure fetal Hb is more saturated, so oxygen moves net from maternal blood (unloading) to fetal blood (loading)."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "一条由 150 个氨基酸残基组成的线性多肽链，在由游离氨基酸缩合形成时，(a) 形成了多少个肽键？(b) 脱去了多少分子水？(c) 若 20 种标准氨基酸可任意排列，长度为 3 的不同三肽共有多少种？",
+     "q_en": "For a linear polypeptide of 150 amino-acid residues formed by condensing free amino acids: (a) how many peptide bonds form? (b) how many water molecules are released? (c) if the 20 standard amino acids can appear in any order, how many different tripeptides exist?",
+     "a_zh": "(a) 149 个。(b) 149 分子水（每形成一个肽键脱去一分子水）。(c) $20^3=8000$ 种。",
+     "a_en": "(a) 149. (b) 149 water molecules (one per peptide bond). (c) $20^3=8000$.",
+     "from_zh": "第4课：肽键与蛋白质一级结构",
+     "from_en": "Lesson 4: Peptide bonds and primary structure"
+    },
+    {
+     "q_zh": "在 $T=310$ K 下计算细胞中 ATP 水解（ATP + H₂O → ADP + Pi）的实际自由能变化 $\\Delta G$。已知：$\\Delta G^{\\circ\\prime}=-30.5$ kJ/mol（pH 7 生化标准态），$R=8.314$ J/(mol·K)，[ATP] = 5.0 mM，[ADP] = 0.50 mM，[Pi] = 5.0 mM；浓度以 1 M 为标准态代入，水的活度取 1。",
+     "q_en": "Compute the actual free-energy change $\\Delta G$ of ATP hydrolysis (ATP + H₂O → ADP + Pi) in a cell at $T=310$ K. Given: $\\Delta G^{\\circ\\prime}=-30.5$ kJ/mol (biochemical standard state, pH 7), $R=8.314$ J/(mol·K), [ATP] = 5.0 mM, [ADP] = 0.50 mM, [Pi] = 5.0 mM; enter concentrations relative to 1 M and take water's activity as 1.",
+     "a_zh": "$Q=\\frac{[\\mathrm{ADP}][\\mathrm{Pi}]}{[\\mathrm{ATP}]}=\\frac{(5.0\\times10^{-4})(5.0\\times10^{-3})}{5.0\\times10^{-3}}=5.0\\times10^{-4}$。$RT\\ln Q=2.577\\times(-7.60)\\approx-19.6$ kJ/mol。$\\Delta G=-30.5-19.6\\approx-50.1$ kJ/mol，比标准值更负，说明细胞把 ATP/ADP 比维持在远离平衡处。",
+     "a_en": "$Q=\\frac{[\\mathrm{ADP}][\\mathrm{Pi}]}{[\\mathrm{ATP}]}=\\frac{(5.0\\times10^{-4})(5.0\\times10^{-3})}{5.0\\times10^{-3}}=5.0\\times10^{-4}$. $RT\\ln Q=2.577\\times(-7.60)\\approx-19.6$ kJ/mol. $\\Delta G=-30.5-19.6\\approx-50.1$ kJ/mol, more negative than standard because cells hold the ATP/ADP ratio far from equilibrium.",
+     "from_zh": "第2课：生物热力学：自由能",
+     "from_en": "Lesson 2: Bioenergetics"
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "zh": "普通物理学",
+   "en": "General Physics",
+   "refs": "MIT 8.01/8.02 · Princeton PHY 103/104 · Stanford Physics 41/43 · Halliday, Resnick & Walker《Fundamentals of Physics》 · Kleppner & Kolenkow《An Introduction to Mechanics》 · Purcell《Electricity and Magnetism》",
+   "lesson_no": 7,
+   "total": 34,
+   "lesson": 6,
+   "title_zh": "功与动能",
+   "title_en": "Work and kinetic energy",
+   "reading": "Halliday, Resnick & Walker, Fundamentals of Physics Ch. 7 (Kinetic Energy and Work) · MIT 8.01 (work–kinetic energy theorem) · Kleppner & Kolenkow, An Introduction to Mechanics Ch. 5 (进阶)",
+   "lecture": [
+    [
+     "h",
+     "1. 恒力做的功",
+     "1. Work done by a constant force"
+    ],
+    [
+     "p",
+     "物体在恒力 $\\vec F$ 作用下发生位移 $\\vec d$，力做的功是两者的点积（第2课向量）：$W=\\vec F\\cdot\\vec d=Fd\\cos\\theta$，$\\theta$ 是力与位移的夹角。单位焦耳：1 J = 1 N·m。功是标量，可正可负：$\\theta<90^\\circ$ 做正功，$\\theta>90^\\circ$ 做负功（如动摩擦力），$\\theta=90^\\circ$ 不做功（如水平面上的支持力、匀速圆周运动中的向心力）。",
+     "When a constant force $\\vec F$ acts on an object that is displaced by $\\vec d$, the work is their dot product (vectors, Lesson 2): $W=\\vec F\\cdot\\vec d=Fd\\cos\\theta$, where $\\theta$ is the angle between force and displacement. Unit: joule, 1 J = 1 N·m. Work is a scalar and can be negative: positive for $\\theta<90^\\circ$, negative for $\\theta>90^\\circ$ (kinetic friction), zero for $\\theta=90^\\circ$ (the normal force on a level floor, the centripetal force in uniform circular motion)."
+    ],
+    [
+     "h",
+     "2. 动能定理",
+     "2. The work–kinetic energy theorem"
+    ],
+    [
+     "p",
+     "一维中合力 $F$ 恒定，加速度 $a=F/m$。由运动学（第1课）$v^2=v_0^2+2ad$，两边乘 $\\frac m2$：$\\frac12mv^2-\\frac12mv_0^2=mad=Fd$。定义动能 $K=\\frac12mv^2$，得：",
+     "In 1D with constant net force $F$, $a=F/m$. Kinematics (Lesson 1) gives $v^2=v_0^2+2ad$; multiply by $\\frac m2$: $\\frac12mv^2-\\frac12mv_0^2=mad=Fd$. Defining kinetic energy $K=\\frac12mv^2$:"
+    ],
+    [
+     "m",
+     "W_{\\text{net}}=\\Delta K=\\tfrac12mv_f^2-\\tfrac12mv_i^2"
+    ],
+    [
+     "p",
+     "合力做的总功等于动能的改变。这个结论对变力和曲线运动同样成立（把路径切成小段，每小段近似恒力，再求和）。它的好处是只需始末状态，不必知道中间的加速度随时间如何变化。",
+     "The total work by the net force equals the change in kinetic energy. It also holds for varying forces and curved paths (cut the path into small pieces with nearly constant force and add). Its power is that it needs only the start and end states, not how acceleration varied in between."
+    ],
+    [
+     "h",
+     "3. 变力：弹簧",
+     "3. A varying force: the spring"
+    ],
+    [
+     "p",
+     "变力在一维中做的功等于 $F$–$x$ 图像下的（带符号）面积，即 $W=\\int F\\,dx$（积分将在第17–18课学习）。理想弹簧 $F=-kx$（胡克定律），从 $x_1$ 移到 $x_2$ 时弹簧力做功为三角形面积之差：",
+     "Work by a varying force in 1D is the signed area under the $F$–$x$ graph, $W=\\int F\\,dx$ (integrals come in Lessons 17–18). For an ideal spring $F=-kx$ (Hooke's law), moving from $x_1$ to $x_2$ the spring does work equal to a difference of triangle areas:"
+    ],
+    [
+     "m",
+     "W_{\\text{spring}}=-\\tfrac12k\\left(x_2^2-x_1^2\\right)"
+    ],
+    [
+     "h",
+     "4. 例题与功率",
+     "4. Worked example and power"
+    ],
+    [
+     "p",
+     "质量 2.0 kg 的木块静止在水平地面上，用 10 N 的水平力推动 3.0 m，动摩擦因数 $\\mu_k=0.20$，$g=9.8$ m/s²。摩擦力 $f=\\mu_kmg=3.92$ N。推力做功 30 J，摩擦力做功 $-11.76$ J，重力与支持力不做功。$W_{\\text{net}}=18.24$ J，故 $v=\\sqrt{2\\times18.24/2.0}\\approx4.27$ m/s。<b>功率</b>是做功的快慢：$P=\\frac{dW}{dt}=\\vec F\\cdot\\vec v$，单位瓦特（1 W = 1 J/s）。",
+     "A 2.0 kg block starts at rest on a level floor and is pushed 3.0 m by a 10 N horizontal force, with $\\mu_k=0.20$ and $g=9.8$ m/s². Friction $f=\\mu_kmg=3.92$ N. The push does 30 J, friction $-11.76$ J, gravity and the normal force zero. $W_{\\text{net}}=18.24$ J, so $v=\\sqrt{2\\times18.24/2.0}\\approx4.27$ m/s. <b>Power</b> is the rate of doing work: $P=\\frac{dW}{dt}=\\vec F\\cdot\\vec v$, in watts (1 W = 1 J/s)."
+    ],
+    [
+     "key",
+     "核心：$W=\\vec F\\cdot\\vec d$；合力的总功 = 动能变化 $\\Delta(\\frac12mv^2)$。垂直于运动方向的力不做功。变力的功是 $F$–$x$ 图下的面积，弹簧为 $-\\frac12k(x_2^2-x_1^2)$。",
+     "Key: $W=\\vec F\\cdot\\vec d$; total work by the net force = change in kinetic energy $\\Delta(\\frac12mv^2)$. Forces perpendicular to the motion do no work. Work by a varying force is the area under $F$–$x$; for a spring it is $-\\frac12k(x_2^2-x_1^2)$."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第6课回顾：匀速圆周运动的加速度指向圆心，大小 $a_c=\\frac{v^2}{r}$，所需合力 $F_c=\\frac{mv^2}{r}$。今天的观点：向心力始终垂直于速度，所以不做功，速率（动能）保持不变。",
+     "Lesson 6 recap: uniform circular motion has acceleration toward the centre of size $a_c=\\frac{v^2}{r}$, requiring net force $F_c=\\frac{mv^2}{r}$. Today's view: the centripetal force is always perpendicular to the velocity, so it does no work and the speed (kinetic energy) stays constant."
+    ],
+    [
+     "p",
+     "第5课回顾：动摩擦力 $f_k=\\mu_kN$，方向与相对滑动方向相反；静摩擦力 $f_s\\le\\mu_sN$。在斜面上 $N=mg\\cos\\theta$（无其他垂直于斜面的力时）。",
+     "Lesson 5 recap: kinetic friction $f_k=\\mu_kN$ opposes sliding; static friction $f_s\\le\\mu_sN$. On an incline $N=mg\\cos\\theta$ when no other force acts perpendicular to the surface."
+    ],
+    [
+     "m",
+     "a_c=\\frac{v^2}{r},\\qquad f_k=\\mu_kN"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "一辆质量 1500 kg 的汽车在平直公路上从 10 m/s 加速到 25 m/s。求合力对汽车做的总功。",
+     "q_en": "A 1500 kg car on a straight level road speeds up from 10 m/s to 25 m/s. Find the total work done on it by the net force.",
+     "a_zh": "$W=\\frac12m(v_f^2-v_i^2)=\\frac12\\times1500\\times(625-100)=750\\times525=3.94\\times10^5$ J。",
+     "a_en": "$W=\\frac12m(v_f^2-v_i^2)=\\frac12\\times1500\\times(625-100)=750\\times525=3.94\\times10^5$ J."
+    },
+    {
+     "q_zh": "用绳子拉一个 40 kg 的箱子沿水平地面前进 8.0 m，绳的拉力恒为 150 N、方向与水平成 30° 斜向上；箱子与地面的动摩擦因数 $\\mu_k=0.25$，$g=9.8$ m/s²，箱子从静止开始。求 (a) 拉力、摩擦力、重力、支持力各做的功；(b) 箱子最终速度。",
+     "q_en": "A 40 kg crate starting from rest is pulled 8.0 m across a level floor by a rope with constant tension 150 N at 30° above the horizontal; $\\mu_k=0.25$ and $g=9.8$ m/s². Find (a) the work done by tension, friction, gravity and the normal force; (b) the crate's final speed.",
+     "a_zh": "(a) 拉力：$150\\times8.0\\times\\cos30^\\circ\\approx1039$ J。支持力 $N=mg-T\\sin30^\\circ=392-75=317$ N，摩擦力 $f=0.25\\times317=79.25$ N，做功 $-79.25\\times8.0=-634$ J。重力和支持力垂直于位移，做功 0。(b) $W_{\\text{net}}\\approx405$ J，$v=\\sqrt{2\\times405/40}\\approx4.50$ m/s。",
+     "a_en": "(a) Tension: $150\\times8.0\\times\\cos30^\\circ\\approx1039$ J. Normal force $N=mg-T\\sin30^\\circ=392-75=317$ N, so friction $f=0.25\\times317=79.25$ N does $-79.25\\times8.0=-634$ J. Gravity and the normal force are perpendicular to the displacement: 0. (b) $W_{\\text{net}}\\approx405$ J, $v=\\sqrt{2\\times405/40}\\approx4.50$ m/s."
+    },
+    {
+     "q_zh": "劲度系数 $k=400$ N/m 的理想轻弹簧被压缩 0.10 m，把一个 0.050 kg 的小木块沿光滑水平面弹出（弹簧恢复原长时木块离开弹簧）。求弹簧对木块做的功和木块离开时的速度。",
+     "q_en": "An ideal massless spring with $k=400$ N/m is compressed 0.10 m and launches a 0.050 kg block along a frictionless horizontal surface (the block leaves when the spring reaches its natural length). Find the work done by the spring on the block and the block's launch speed.",
+     "a_zh": "$W=-\\frac12k(0^2-0.10^2)=\\frac12\\times400\\times0.010=2.0$ J。$v=\\sqrt{2W/m}=\\sqrt{2\\times2.0/0.050}=\\sqrt{80}\\approx8.9$ m/s。",
+     "a_en": "$W=-\\frac12k(0^2-0.10^2)=\\frac12\\times400\\times0.010=2.0$ J. $v=\\sqrt{2W/m}=\\sqrt{2\\times2.0/0.050}=\\sqrt{80}\\approx8.9$ m/s."
+    },
+    {
+     "q_zh": "（较难）质量 2.0 kg 的木块从倾角 30° 的斜面顶端由静止滑下 3.0 m，动摩擦因数 $\\mu_k=0.15$，$g=9.8$ m/s²，忽略空气阻力。(a) 用动能定理求滑到 3.0 m 处的速度。(b) 证明结果与质量无关，并写出 $v^2$ 的一般表达式。(c) 用牛顿第二定律与运动学验算。",
+     "q_en": "(Harder) A 2.0 kg block slides from rest 3.0 m down a 30° incline with $\\mu_k=0.15$, $g=9.8$ m/s², and no air resistance. (a) Use the work–energy theorem to find its speed after 3.0 m. (b) Show the result is independent of mass and give a general formula for $v^2$. (c) Check with Newton's second law and kinematics.",
+     "a_zh": "(a) 重力做功 $mgL\\sin30^\\circ=2.0\\times9.8\\times3.0\\times0.5=29.4$ J；摩擦力做功 $-\\mu_kmg\\cos30^\\circ L=-0.15\\times2.0\\times9.8\\times0.866\\times3.0\\approx-7.64$ J；支持力不做功。$W_{\\text{net}}\\approx21.76$ J，$v=\\sqrt{2\\times21.76/2.0}\\approx4.66$ m/s。(b) $\\frac12mv^2=mgL(\\sin\\theta-\\mu_k\\cos\\theta)$，$m$ 约去：$v^2=2gL(\\sin\\theta-\\mu_k\\cos\\theta)$。(c) $a=g(\\sin\\theta-\\mu_k\\cos\\theta)=9.8\\times(0.5-0.130)\\approx3.63$ m/s²，$v^2=2aL\\approx21.8$ m²/s²，$v\\approx4.66$ m/s ✓。",
+     "a_en": "(a) Gravity does $mgL\\sin30^\\circ=2.0\\times9.8\\times3.0\\times0.5=29.4$ J; friction does $-\\mu_kmg\\cos30^\\circ L=-0.15\\times2.0\\times9.8\\times0.866\\times3.0\\approx-7.64$ J; the normal force does none. $W_{\\text{net}}\\approx21.76$ J, $v=\\sqrt{2\\times21.76/2.0}\\approx4.66$ m/s. (b) $\\frac12mv^2=mgL(\\sin\\theta-\\mu_k\\cos\\theta)$; $m$ cancels: $v^2=2gL(\\sin\\theta-\\mu_k\\cos\\theta)$. (c) $a=g(\\sin\\theta-\\mu_k\\cos\\theta)=9.8\\times(0.5-0.130)\\approx3.63$ m/s², $v^2=2aL\\approx21.8$ m²/s², $v\\approx4.66$ m/s ✓."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "质量 60 kg 的人站在电梯里的体重秤上，电梯以 2.0 m/s² 的加速度竖直向上加速，$g=9.8$ m/s²。秤的读数（秤对人的支持力）是多少牛顿？",
+     "q_en": "A 60 kg person stands on a bathroom scale in an elevator accelerating upward at 2.0 m/s², with $g=9.8$ m/s². What does the scale read (the normal force on the person) in newtons?",
+     "a_zh": "牛顿第二定律（向上为正）：$N-mg=ma$，$N=m(g+a)=60\\times11.8=708$ N。",
+     "a_en": "Newton's second law (up positive): $N-mg=ma$, so $N=m(g+a)=60\\times11.8=708$ N.",
+     "from_zh": "第4课：牛顿运动定律",
+     "from_en": "Lesson 4: Newton's laws"
+    },
+    {
+     "q_zh": "一个球以 20 m/s 的速度、与水平方向成 30° 斜向上抛出。求速度的水平分量和竖直分量。（$\\sin30^\\circ=0.5$，$\\cos30^\\circ\\approx0.866$）",
+     "q_en": "A ball is thrown at 20 m/s at 30° above the horizontal. Find the horizontal and vertical components of its velocity. ($\\sin30^\\circ=0.5$, $\\cos30^\\circ\\approx0.866$)",
+     "a_zh": "$v_x=20\\cos30^\\circ\\approx17.3$ m/s，$v_y=20\\sin30^\\circ=10.0$ m/s。",
+     "a_en": "$v_x=20\\cos30^\\circ\\approx17.3$ m/s, $v_y=20\\sin30^\\circ=10.0$ m/s.",
+     "from_zh": "第2课：向量与二维运动",
+     "from_en": "Lesson 2: Vectors and 2D motion"
+    }
+   ]
+  }
+ ]
+}
