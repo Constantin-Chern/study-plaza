@@ -1,39 +1,39 @@
 {
  "subjects": {
   "calc": {
-   "last_lesson_index": 6,
-   "last_title": "链式法则",
-   "last_date": "2026-12-14"
+   "last_lesson_index": 7,
+   "last_title": "三角函数的导数",
+   "last_date": "2026-12-15"
   },
   "linalg": {
-   "last_lesson_index": 6,
-   "last_title": "LU分解",
-   "last_date": "2026-12-14"
+   "last_lesson_index": 7,
+   "last_title": "转置与置换矩阵",
+   "last_date": "2026-12-15"
   },
   "prob": {
-   "last_lesson_index": 6,
-   "last_title": "离散随机变量与分布",
-   "last_date": "2026-12-14"
+   "last_lesson_index": 7,
+   "last_title": "伯努利、二项与超几何分布",
+   "last_date": "2026-12-15"
   },
   "genetics": {
-   "last_lesson_index": 6,
-   "last_title": "基因互作与上位性",
-   "last_date": "2026-12-14"
+   "last_lesson_index": 7,
+   "last_title": "互补测试",
+   "last_date": "2026-12-15"
   },
   "molbio": {
-   "last_lesson_index": 6,
-   "last_title": "转录（真核）与RNA聚合酶II",
-   "last_date": "2026-12-14"
+   "last_lesson_index": 7,
+   "last_title": "RNA加工与剪接",
+   "last_date": "2026-12-15"
   },
   "biochem": {
-   "last_lesson_index": 6,
-   "last_title": "肌红蛋白、血红蛋白与协同性",
-   "last_date": "2026-12-14"
+   "last_lesson_index": 7,
+   "last_title": "酶催化原理",
+   "last_date": "2026-12-15"
   },
   "physics": {
-   "last_lesson_index": 6,
-   "last_title": "功与动能",
-   "last_date": "2026-12-14"
+   "last_lesson_index": 7,
+   "last_title": "势能与机械能守恒",
+   "last_date": "2026-12-15"
   }
  },
  "history": [
@@ -119,6 +119,18 @@
     "molbio": 6,
     "biochem": 6,
     "physics": 6
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "lessons": {
+    "calc": 7,
+    "linalg": 7,
+    "prob": 7,
+    "genetics": 7,
+    "molbio": 7,
+    "biochem": 7,
+    "physics": 7
    }
   }
  ]
