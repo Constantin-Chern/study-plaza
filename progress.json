@@ -1,39 +1,39 @@
 {
  "subjects": {
   "calc": {
-   "last_lesson_index": 7,
-   "last_title": "三角函数的导数",
-   "last_date": "2026-12-15"
+   "last_lesson_index": 8,
+   "last_title": "指数、对数与反函数求导",
+   "last_date": "2026-12-16"
   },
   "linalg": {
-   "last_lesson_index": 7,
-   "last_title": "转置与置换矩阵",
-   "last_date": "2026-12-15"
+   "last_lesson_index": 8,
+   "last_title": "向量空间与子空间",
+   "last_date": "2026-12-16"
   },
   "prob": {
-   "last_lesson_index": 7,
-   "last_title": "伯努利、二项与超几何分布",
-   "last_date": "2026-12-15"
+   "last_lesson_index": 8,
+   "last_title": "期望及其线性性",
+   "last_date": "2026-12-16"
   },
   "genetics": {
-   "last_lesson_index": 7,
-   "last_title": "互补测试",
-   "last_date": "2026-12-15"
+   "last_lesson_index": 8,
+   "last_title": "连锁与重组",
+   "last_date": "2026-12-16"
   },
   "molbio": {
-   "last_lesson_index": 7,
-   "last_title": "RNA加工与剪接",
-   "last_date": "2026-12-15"
+   "last_lesson_index": 8,
+   "last_title": "遗传密码与tRNA",
+   "last_date": "2026-12-16"
   },
   "biochem": {
-   "last_lesson_index": 7,
-   "last_title": "酶催化原理",
-   "last_date": "2026-12-15"
+   "last_lesson_index": 8,
+   "last_title": "米氏动力学",
+   "last_date": "2026-12-16"
   },
   "physics": {
-   "last_lesson_index": 7,
-   "last_title": "势能与机械能守恒",
-   "last_date": "2026-12-15"
+   "last_lesson_index": 8,
+   "last_title": "动量与碰撞",
+   "last_date": "2026-12-16"
   }
  },
  "history": [
@@ -131,6 +131,18 @@
     "molbio": 7,
     "biochem": 7,
     "physics": 7
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "lessons": {
+    "calc": 8,
+    "linalg": 8,
+    "prob": 8,
+    "genetics": 8,
+    "molbio": 8,
+    "biochem": 8,
+    "physics": 8
    }
   }
  ]
