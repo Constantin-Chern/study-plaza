@@ -1,0 +1,1337 @@
+{
+ "date": "2026-12-17",
+ "built_utc": "2026-12-17T05:58Z",
+ "note": {
+  "zh": "本期于美东时间12月17日凌晨（北京时间12月17日下午）发布，覆盖美东12月15日晚至16日（周三）的事件。BBC、纽约时报、路透社和联合早报的网站拒绝本站的自动抓取；今天链接了两条联合早报原文（特习晚宴、贸易休战延期）、一条BBC原文和一条路透社原文，其余为交叉报道同一事件的可信媒体。科学栏目以12月16日出版的《自然》论文为主，另有一篇未经同行评审的数学预印本。",
+  "en": "This edition went out early on Dec. 17 US Eastern time (afternoon of Dec. 17 in Beijing) and covers the evening of Dec. 15 through Wednesday, Dec. 16 ET. BBC, NYT, Reuters and Lianhe Zaobao block this site's automated builder; today we link two Lianhe Zaobao originals (the Trump–Xi dinner and the trade-truce extension), one BBC original and one Reuters original, plus credible outlets cross-reporting the same events. Science leans on Nature papers published Dec. 16, plus one math preprint that is not yet peer reviewed."
+ },
+ "politics": [
+  {
+   "tag_zh": "中美关系",
+   "tag_en": "US–China",
+   "title_zh": "特朗普在多拉尔为习近平设两个半小时私人晚宴；美方称将向中国出口更多芯片，台湾问题仍是焦点",
+   "title_en": "Trump hosts Xi for a 2.5-hour private dinner at Doral; Washington signals more chip exports to China as Taiwan stays the flashpoint",
+   "zh": "G20峰会结束后，特朗普12月15日晚在迈阿密多拉尔度假村为中国最高领导人设私人晚宴，持续约两个半小时，这是两人今年第四次会晤（5月特朗普访华、9月习近平访美、11月深圳会晤）。据联合早报，议题包括人工智能安全护栏、将于1月10日到期的贸易休战、稀土与台湾；北京称双方达成“重要共识”，中方主动提出台湾问题。16日美方表示愿向中国出口更多芯片，财长贝森特称H200级别的英伟达芯片可以对华销售，这推动美股半导体板块大涨。两国在芯片出口管制上的松动与反复，直接影响全球科技供应链。",
+   "en": "After the G20, Trump hosted China's leader for a private dinner at the Doral resort in Miami on the evening of Dec. 15. It lasted about two and a half hours, their fourth meeting this year (Trump's May visit to China, Xi's September White House visit, a November meeting in Shenzhen). Lianhe Zaobao reports the agenda covered AI guardrails, the trade truce that expires Jan. 10, rare earths and Taiwan; Beijing said the two reached 'important consensus' and that Xi raised Taiwan. On Dec. 16 the US said it would export more chips to China, and Treasury Secretary Bessent said H200-class Nvidia chips could be sold there, fuelling a rally in chip stocks. Any easing of export controls reshapes global tech supply chains.",
+   "links": [
+    {
+     "label": "联合早报",
+     "url": "https://www.zaobao.com/news/china/story20261216-10161246"
+    },
+    {
+     "label": "联合早报（晶片合作）",
+     "url": "https://www.zaobao.com/news/china/story20261216-10163648"
+    },
+    {
+     "label": "ReadMarkets 转载",
+     "url": "https://www.readmarkets.com/news/20261216-vdjyb8"
+    }
+   ]
+  },
+  {
+   "tag_zh": "贸易",
+   "tag_en": "Trade",
+   "title_zh": "美贸易代表格里尔：倾向把1月10日到期的中美贸易休战“短期延长”，称稀土供应改善但未达预期",
+   "title_en": "USTR Greer favours a 'short' extension of the US–China trade truce that expires Jan. 10, saying rare-earth supply has improved but not enough",
+   "zh": "美国贸易代表格里尔在G20峰会期间对路透社表示，双方正考虑短期延长11月在韩国釜山达成的贸易休战；他倾向短期而非长期延长，以便双方专注于落实协议，但没有说明具体期限。休战为双边关税设了上限（此前一度升到三位数），并要求稀土供应恢复到限制前水平。格里尔说稀土供应已有改善，但数量和速度未达到美方预期。特朗普称休战将延长，中国会购买更多大豆。休战若到期失效，高关税可能重新生效，这是2027年初全球贸易最大的风险点之一。",
+   "en": "US Trade Representative Jamieson Greer told Reuters at the G20 that the two sides are weighing a short extension of the truce reached in Busan, South Korea, in November. He prefers a short rather than long extension to keep both sides focused on implementation, but gave no length. The truce caps bilateral tariffs, which had reached triple digits, and aims to restore rare-earth supplies to pre-restriction levels. Greer said supply has improved but its volume and pace fall short of US expectations. Trump said the truce will be extended and China will buy more soybeans. If it lapses, high tariffs could return, one of the largest trade risks for early 2027.",
+   "links": [
+    {
+     "label": "联合早报",
+     "url": "https://www.zaobao.com/news/china/story20261216-10160551"
+    },
+    {
+     "label": "ReadMarkets 转载",
+     "url": "https://www.readmarkets.com/news/20261216-yrjd40"
+    }
+   ]
+  },
+  {
+   "tag_zh": "美股/市场",
+   "tag_en": "Markets",
+   "title_zh": "芯片股午后急升，费城半导体指数涨约6%，标普500涨1.16%；美元指数创21个月新高，10年期美债收益率升至4.91%",
+   "title_en": "A late chip rally lifts the SOX about 6% and the S&P 500 1.16%; the dollar hits a 21-month high and the 10-year yield rises to 4.91%",
+   "zh": "前一天道指抹去全年涨幅后，美股12月16日反弹：道指收于47,914点（+0.42%），标普500收于6,973点（+1.16%），纳指收于23,448点（+1.48%）。推动力是对华芯片出口放宽的消息和Jabil上调业绩指引，费城半导体指数收涨约6%。数据面偏弱：11月零售销售环比持平，工业产出下降0.1%（预期+0.1%），12月综合PMI初值降至51.3。10年期美债收益率升至约4.91%，美元指数涨到约106.35，为21个月高点，黄金跌2.66%至每盎司约3,639美元。股市反弹与利率、美元同步走高并存，说明市场仍在消化美联储继续加息的预期。",
+   "en": "A day after the Dow erased its 2026 gain, US stocks bounced on Dec. 16: the Dow closed at 47,914 (+0.42%), the S&P 500 at 6,973 (+1.16%) and the Nasdaq at 23,448 (+1.48%). News of looser chip exports to China and a guidance raise from Jabil drove a late surge, and the Philadelphia semiconductor index closed up about 6%. Data were soft: November retail sales were flat, industrial production fell 0.1% (vs. +0.1% expected), and the December flash composite PMI slipped to 51.3. The 10-year Treasury yield rose to about 4.91%, the dollar index reached about 106.35, a 21-month high, and gold fell 2.66% to about $3,639 an ounce. Stocks rising alongside yields and the dollar shows markets still pricing more Fed hikes.",
+   "links": [
+    {
+     "label": "Investrade 收盘回顾",
+     "url": "https://investrade.com/market-review-december-16-2026/"
+    },
+    {
+     "label": "新浪财经（零售销售）",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwf1838895.shtml"
+    }
+   ]
+  },
+  {
+   "tag_zh": "美联储",
+   "tag_en": "Federal Reserve",
+   "title_zh": "纽约联储威廉姆斯称明年可能需进一步加息，鲍曼称遏制通胀是首要任务；市场押注1月再加息25个基点",
+   "title_en": "NY Fed's Williams says more hikes may be needed next year and Bowman calls inflation the top priority; markets bet on another 25 bp hike in January",
+   "zh": "美联储上周以12比0把利率上调25个基点至4.00%–4.25%，并预计2027年至少再加息两次。纽约联储主席威廉姆斯12月15日说，通胀“仍然过高”，明年可能需要进一步收紧；他描述了“双轨经济”：AI相关支出强劲，住房和非AI投资走弱，并认为AI带来的价格压力比关税和能源冲击更持久。负责监管的副主席鲍曼16日表示，遏制顽固通胀是首要任务，但警告就业市场比失业率显示的更弱，新进入者找工作很难。高盛已把下次加息预期提前到1月26–27日会议。",
+   "en": "Last week the Fed voted 12–0 to raise its target range 25 basis points to 4.00%–4.25% and projected at least two more hikes in 2027. New York Fed President John Williams said on Dec. 15 that inflation is 'far too high' and more tightening may be needed next year. He described a 'two-track' economy in which AI spending is strong while housing and non-AI investment weaken, and said AI-driven price pressure is more persistent than tariff or energy shocks. Vice Chair for Supervision Michelle Bowman said on Dec. 16 that stubborn inflation is her top priority but warned the labour market is weaker than the unemployment rate suggests, especially for new entrants. Goldman Sachs moved its next-hike call to the Jan. 26–27 meeting.",
+   "links": [
+    {
+     "label": "CNBC (Williams)",
+     "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+    },
+    {
+     "label": "新浪财经（鲍曼）",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaee6800827.shtml"
+    },
+    {
+     "label": "ReadMarkets（威廉姆斯）",
+     "url": "https://www.readmarkets.com/news/20261216-6lg54s"
+    }
+   ]
+  },
+  {
+   "tag_zh": "半导体",
+   "tag_en": "Semiconductors",
+   "title_zh": "台积电选定得州布拉索斯县，斥资226亿美元新建2纳米及更先进制程的芯片厂",
+   "title_en": "TSMC picks Brazos County, Texas, for a $22.6bn fab making chips at 2 nm or more advanced nodes",
+   "zh": "得州州长阿博特12月15日宣布，台积电将在得州布拉索斯县投资226亿美元建设芯片制造厂。项目文件显示，工厂计划生产2纳米或更先进制程的芯片，州政府称一期将创造2,099个就业岗位。台积电此前已承诺在亚利桑那州投资2,650亿美元，那里生产英伟达Blackwell芯片以及AMD、苹果的芯片。这是台积电在美国的第二个大型制造基地，意味着最先进制程不再只集中在台湾，也是美国芯片回流政策的重要成果。",
+   "en": "Texas Gov. Greg Abbott announced on Dec. 15 that TSMC will invest $22.6 billion in a chip plant in Brazos County, Texas. Project filings say it will make chips at 2 nm or more advanced nodes, and the state says the first phase will create 2,099 jobs. TSMC has already committed $265 billion to Arizona, where it makes Nvidia Blackwell chips and chips for AMD and Apple. This is TSMC's second major US manufacturing hub, so the most advanced nodes will no longer sit only in Taiwan, a significant result for US chip reshoring policy.",
+   "links": [
+    {
+     "label": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeimhs1307284.shtml"
+    },
+    {
+     "label": "ReadMarkets 转载",
+     "url": "https://www.readmarkets.com/news/20261216-o1d0en"
+    }
+   ]
+  },
+  {
+   "tag_zh": "科技/供应链",
+   "tag_en": "Tech / Supply chain",
+   "title_zh": "苹果与美光签85亿美元协议，在弗吉尼亚生产调制解调器专用内存芯片；资金来自关税退款再投资",
+   "title_en": "Apple signs an $8.5bn deal with Micron to make modem memory chips in Virginia, funded by reinvested tariff refunds",
+   "zh": "苹果12月16日宣布与美光达成85亿美元协议，扩大美国本土内存芯片生产：美光将在弗吉尼亚工厂为苹果的蜂窝调制解调器生产专用内存芯片，美光股价当天涨约6%。苹果说这笔钱来自关税退款的再投资，兑现库克今年早些时候把退款用于美国制造的承诺；苹果前一天还说首批在休斯敦组装的Mac mini已开始发货。不过协议只涉及调制解调器内存，并不缓解目前推高消费电子成本的主内存芯片短缺。",
+   "en": "Apple announced on Dec. 16 an $8.5 billion agreement with Micron to expand US memory-chip output: Micron will make memory dedicated to Apple's cellular modems at its Virginia plant, and Micron shares rose about 6% that day. Apple said the money comes from reinvesting tariff refunds, fulfilling Tim Cook's earlier pledge to spend them on US manufacturing; a day earlier it said the first Mac minis assembled in Houston had begun shipping. The deal covers only modem memory, so it does not relieve the shortage of main memory chips that is raising costs across consumer electronics.",
+   "links": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
+    },
+    {
+     "label": "ReadMarkets 转载",
+     "url": "https://www.readmarkets.com/news/20261216-5nqljr"
+    }
+   ]
+  },
+  {
+   "tag_zh": "科技财报",
+   "tag_en": "Tech earnings",
+   "title_zh": "甲骨文第二财季营收增38%至221亿美元，云收入增80%；资本开支几乎翻三倍至310亿美元",
+   "title_en": "Oracle's fiscal Q2 revenue rises 38% to $22.1bn and cloud revenue 80%; capital spending nearly triples to $31bn",
+   "zh": "甲骨文公布2026财年第二季度业绩：总营收221亿美元，同比增长38%；云收入增长80%至143亿美元；为建设AI数据中心，资本开支几乎增至原来的三倍，达到310亿美元。公司维持全年900亿至950亿美元的预期。在市场担忧AI投资泡沫、“AI交易”估值回落之际，甲骨文的数据显示AI算力需求仍在快速增长，但巨额开支能否带来相应利润，是投资者最关心的问题。",
+   "en": "Oracle reported fiscal second-quarter revenue of $22.1 billion, up 38% from a year earlier, with cloud revenue up 80% to $14.3 billion. Capital spending, mostly on AI data centres, nearly tripled to $31 billion, and the company kept its full-year outlook of $90 billion to $95 billion. With investors worried about an AI bubble and the 'AI trade' de-rating, Oracle's numbers show demand for AI computing is still growing fast; whether such heavy spending turns into matching profits is the question investors care about most.",
+   "links": [
+    {
+     "label": "CFO Dive",
+     "url": "https://www.cfodive.com/news/oracle-reports-revenue-boost-usage-based-pricing-ai/877329/"
+    },
+    {
+     "label": "Sheets.works 摘要",
+     "url": "https://sheets.works/news/oracle-s-revenue-jumps-38-as-spending-on-data-centers-nearly-8069/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "英国经济",
+   "tag_en": "UK economy",
+   "title_zh": "英国11月通胀率持平于3.6%，低于预期；英国央行周四议息，市场预计加息至4.25%",
+   "title_en": "UK inflation holds at 3.6% in November, below forecasts; the Bank of England is expected to raise rates to 4.25% on Thursday",
+   "zh": "英国国家统计局12月16日公布，11月消费者物价指数同比上涨3.6%，与上月持平，低于经济学家预期的3.7%；汽油价格下降抵消了服装和食品价格上涨，核心通胀率为2.8%。英国央行将于12月17日（周四）公布利率决定，市场普遍预计加息至4.25%，这将是今年第二次加息。通胀略低于预期给了央行一点回旋余地，但在美联储同样加息的背景下，全球主要央行仍处于收紧周期。",
+   "en": "The Office for National Statistics said on Dec. 16 that consumer prices rose 3.6% in the year to November, unchanged from October and below the 3.7% economists expected; cheaper petrol offset higher clothing and food prices, and core inflation was 2.8%. The Bank of England announces its decision on Thursday, Dec. 17, and is widely expected to raise its rate to 4.25%, its second increase this year. The slight downside surprise gives the Bank some room, but with the Fed also hiking, major central banks remain in a tightening cycle.",
+   "links": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo"
+    },
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates"
+    }
+   ]
+  },
+  {
+   "tag_zh": "俄乌战争",
+   "tag_en": "Russia–Ukraine",
+   "title_zh": "俄乌在白俄罗斯各释放500名战俘，开启战争以来最大规模交换（共3,404人）；泽连斯基称若能结束战争愿意下台",
+   "title_en": "Russia and Ukraine each free 500 POWs in Belarus, starting the war's largest swap (3,404 people); Zelenskyy says he would step aside if it ended the war",
+   "zh": "12月15日，俄乌双方在白俄罗斯各释放500名战俘，这是12月11日宣布、覆盖3,404名被俘人员的交换的第一批，也是战争以来规模最大的一次；协议是上月在阿布扎比经美国斡旋谈成的，16日继续交换。数小时后，俄军空袭基辅造成5人死亡。泽连斯基同日表示，如果能结束战争，他愿意下台、不再参选，并愿在中立国与普京会面；但战时状态禁止选举，任何投票都需要先停火60至90天。大规模换俘是少有的互信信号，但停火与政治解决仍很遥远。",
+   "en": "On Dec. 15 Russia and Ukraine each freed 500 prisoners of war in Belarus, the first part of a swap announced on Dec. 11 that covers 3,404 captives, the largest of the war; it was negotiated in US-mediated talks in Abu Dhabi last month and continued on Dec. 16. Hours later a Russian strike killed five people in Kyiv. Zelenskyy said the same day he would step down and not run again if that ended the war, and would meet Putin in a neutral country; but martial law bars elections, and any vote would need a ceasefire of 60 to 90 days first. Mass exchanges are a rare sign of trust, but a ceasefire and political settlement remain far off.",
+   "links": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.com/news/articles/cm4gn138dl9wo"
+    },
+    {
+     "label": "Reuters (Zelenskiy)",
+     "url": "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/"
+    },
+    {
+     "label": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side"
+    }
+   ]
+  },
+  {
+   "tag_zh": "G20/全球治理",
+   "tag_en": "G20 / Global governance",
+   "title_zh": "G20在巴西缺席背书的情况下通过《多拉尔宣言》，打破“全体一致”惯例；宣言未提乌克兰和气候变化",
+   "title_en": "The G20 adopts the 'Doral Declaration' without Brazil's endorsement, breaking its consensus practice; the text omits Ukraine and climate change",
+   "zh": "G20迈阿密峰会12月15日通过《多拉尔宣言》，除巴西外的所有成员及17个嘉宾国背书，被排除在峰会之外的南非也不在名单上。这打破了G20只发表全体成员都同意文件的惯例。巴西反对美国起草的贸易和能源措辞；中国在较弱的“最惠国”贸易表述被删除后签署。宣言没有提到俄罗斯入侵乌克兰，也没有提气候变化。分析认为，这显示G20正从共识平台变为东道国主导议程的场合，其协调全球经济的能力受到削弱。",
+   "en": "The G20 summit in Miami adopted the 'Doral Declaration' on Dec. 15, endorsed by every member except Brazil and by 17 guest countries; South Africa, excluded from the summit, was also absent. This broke the G20's practice of issuing only texts all members back. Brazil fought US-drafted language on trade and energy; China signed after weaker 'most favoured nation' trade wording was removed. The declaration does not mention Russia's invasion of Ukraine or climate change. Analysts say it shows the G20 shifting from a consensus forum to one shaped by the host's agenda, weakening its role in coordinating the world economy.",
+   "links": [
+    {
+     "label": "SCMP",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight"
+    },
+    {
+     "label": "10 Things 汇总",
+     "url": "https://www.10things.news/p/10-things-global-news-16th-december-a90"
+    }
+   ]
+  }
+ ],
+ "science": [
+  {
+   "tag_zh": "物理/超导",
+   "tag_en": "Physics / Superconductivity",
+   "title_zh": "《自然》：镧-钪三元氢化物在约250 GPa高压下超导起始温度接近270 K（约−3 °C），接近冰点",
+   "title_en": "Nature: a ternary lanthanum–scandium hydride shows a superconducting onset near 270 K (about −3 °C) at roughly 250 GPa",
+   "zh": "德国马普化学研究所与马普物质结构与动力学研究所的团队用聚焦离子束把约20平方微米的前驱体放到金刚石对顶砧上，在高压下氢化并激光加热，得到La–Sc–H样品。四个样品在258–267 K之间进入超导，不含钪的参照样品要到250 K以下才超导；约260 K处还观察到与超导相位相干相关的磁阻滞回和振荡。这是迄今最接近“室温超导”的可信证据之一，但样品含多种晶相，具体是哪一相导致超导尚不清楚，而且需要约250万个大气压。",
+   "en": "Teams at the Max Planck Institute for Chemistry and the MPI for the Structure and Dynamics of Matter used a focused ion beam to place a ~20 µm² precursor on a diamond anvil, then hydrogenated and laser-heated it under pressure to make La–Sc–H. Four samples became superconducting between 258 and 267 K, while scandium-free reference samples did so only below 250 K; magnetoresistance hysteresis and oscillations near 260 K point to phase coherence. It is among the most credible evidence yet for near-room-temperature superconductivity, but the samples contain several phases, the responsible one is unclear, and about 2.5 million atmospheres are required.",
+   "links": [
+    {
+     "label": "DOI: 10.1038/s41586-026-11367-w",
+     "url": "https://doi.org/10.1038/s41586-026-11367-w"
+    },
+    {
+     "label": "MPIC 新闻稿 (BrightSurf)",
+     "url": "https://www.brightsurf.com/news/80E0POY8/superconductivity-in-high-pressure-hydrides-confirmed-near-the-ice-point.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "神经科学/连接组",
+   "tag_en": "Neuroscience / Connectome",
+   "title_zh": "《自然》系列26篇论文：重建约25,000个小鼠神经元的完整形态与跨脑连接，绘制迄今最详细的全脑接线图",
+   "title_en": "A 26-paper Nature package reconstructs about 25,000 mouse neurons across the whole brain, the most detailed wiring diagram yet",
+   "zh": "由美国NIH“脑计划”资助，冷泉港实验室、艾伦研究所、南加州大学等机构在《自然》系列期刊同时发表26篇论文。核心论文重建了全脑约25,000个神经元的树突与轴突，揭示长程投射的规律。配套研究发现，皮层-丘脑-基底节网络分成五个平行模块（运动、视觉、听觉、情绪、决策与记忆整合），还发现一类此前未知、直接连到高级丘脑区域的深层皮层神经元；另一篇显示视觉皮层神经元的基因表达类型能预测其连接方式。这为理解大脑如何组织信息提供了“单细胞级”的地图。",
+   "en": "Funded by the NIH BRAIN Initiative, Cold Spring Harbor Laboratory, the Allen Institute, USC and partners published 26 papers across Nature journals. The flagship paper reconstructs the dendrites and axons of about 25,000 neurons across the mouse brain, revealing rules of long-range projection. Companion studies split the cortico-thalamic-basal ganglia network into five parallel modules (movement, vision, sound, emotion, and decision/memory integration) and find a previously unknown class of deep-layer cortical neurons that project straight to higher-order thalamus; another shows a visual-cortex neuron's gene-expression type predicts its wiring. It is a single-cell-resolution map of how the brain routes information.",
+   "links": [
+    {
+     "label": "DOI: 10.1038/s41586-026-11381-y",
+     "url": "https://doi.org/10.1038/s41586-026-11381-y"
+    },
+    {
+     "label": "艾伦研究所新闻稿 (BrightSurf)",
+     "url": "https://www.brightsurf.com/news/8Y4G0NZL/the-largest-most-detailed-3d-wiring-diagram-of-the-mouse-brain-to-date-reconstructs-around-25000-neurons.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "天文/早期宇宙",
+   "tag_en": "Astronomy / Early universe",
+   "title_zh": "《自然》：双子座南望远镜发现迄今化学上最“原始”的星系UMP-DLA-1，碳丰度约为太阳系的1/11,000",
+   "title_en": "Nature: Gemini South finds UMP-DLA-1, the most chemically pristine galaxy yet, with carbon about 11,000 times rarer than in the Solar System",
+   "zh": "海德堡大学与马普天文研究所领导的团队用双子座南望远镜的GHOST光谱仪，观测宇宙年龄约11亿年时的一个吸收系统，发现其中碳的丰度约为太阳系的1/11,000，是迄今测到金属含量最低的星系，可能只有不到1万颗恒星。第一代恒星（星族III）应由几乎只含氢和氦的气体形成；这样接近原始状态的气体让天文学家能直接检验第一代恒星和最早超新星如何为宇宙“播种”重元素。",
+   "en": "A team led by Heidelberg University and the Max Planck Institute for Astronomy used the GHOST spectrograph on Gemini South to study an absorber seen when the universe was about 1.1 billion years old. Its carbon is about 11,000 times rarer than in the Solar System, the lowest metal content ever measured in a galaxy, which may hold fewer than 10,000 stars. The first stars (Population III) should have formed from almost pure hydrogen and helium; gas this close to pristine lets astronomers test directly how the first stars and supernovae seeded the cosmos with heavy elements.",
+   "links": [
+    {
+     "label": "DOI: 10.1038/s41586-026-11349-y",
+     "url": "https://doi.org/10.1038/s41586-026-11349-y"
+    },
+    {
+     "label": "新闻稿 (BrightSurf)",
+     "url": "https://www.brightsurf.com/news/19NDMKQ1/astronomers-discover-most-chemically-pristine-galaxy-ever-observed.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "进化/基因组",
+   "tag_en": "Evolution / Genomics",
+   "title_zh": "《自然》：形态5.4亿年基本不变的鳃曳虫，基因组也保留了蜕皮动物祖先的大部分结构",
+   "title_en": "Nature: priapulid worms, nearly unchanged in shape for 540 million years, also keep most of the ancestral ecdysozoan genome",
+   "zh": "圣安德鲁斯大学等六国团队测序了两种鳃曳虫（priapulid）的高质量全基因组。与节肢动物、线虫等其他蜕皮动物相比，鳃曳虫保留了更多祖先的基因内容和染色体排列。比较发现，节肢动物和线虫中的许多基因丢失和基因组重排是多次独立发生的，而不是一次性事件；鳃曳虫祖先还经历过一次全基因组加倍，类似脊椎动物和螯肢动物起源时的加倍。“活化石”基因组可作为参照，帮助重建寒武纪动物大爆发时的祖先基因组。",
+   "en": "A team from the University of St Andrews and six countries sequenced high-quality genomes of two priapulid species. Compared with arthropods, nematodes and other moulting animals (Ecdysozoa), priapulids retain more ancestral gene content and chromosome organisation. The comparison shows many gene losses and rearrangements in arthropods and nematodes happened repeatedly and independently rather than once, and that the priapulid ancestor underwent a whole-genome duplication, like those at the origins of vertebrates and chelicerates. 'Living fossil' genomes serve as a reference for reconstructing ancestral genomes from the Cambrian explosion.",
+   "links": [
+    {
+     "label": "DOI: 10.1038/s41586-026-11425-3",
+     "url": "https://doi.org/10.1038/s41586-026-11425-3"
+    },
+    {
+     "label": "新闻稿 (BrightSurf)",
+     "url": "https://www.brightsurf.com/news/80E0PYY8/evolutionary-time-machines-scientists-discover-genomes-of-priapulids-stable-for-540-million-years.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "医学/免疫治疗",
+   "tag_en": "Medicine / Immunotherapy",
+   "title_zh": "《自然》：把CAR装到树突状细胞上（CAR-DC1），在95%的小鼠中清除肉瘤，并诱导针对多种新抗原的T细胞免疫",
+   "title_en": "Nature: putting a CAR on dendritic cells (CAR-DC1s) clears sarcomas in 95% of mice and triggers T-cell immunity against many neoantigens",
+   "zh": "CAR-T细胞疗法对血液肿瘤有效，但对实体瘤效果差。圣路易斯华盛顿大学的DeSelm团队改为给1型常规树突状细胞装上嵌合抗原受体：CAR-DC1识别肿瘤后会激活患者自身的T细胞，攻击肿瘤上的多种新抗原，而不只是一个靶点。在小鼠中，95%的肉瘤被完全清除，结肠癌和黑色素瘤模型也有效；100天后再次注射肿瘤细胞（包括不带原靶点的），仍被全部清除，且未见细胞因子风暴。目前尚无人体数据，团队正在申请临床试验许可。",
+   "en": "CAR-T therapy works for blood cancers but poorly for solid tumours. Carl DeSelm's team at Washington University in St. Louis instead gave the chimeric antigen receptor to type-1 conventional dendritic cells: once CAR-DC1s recognise a tumour, they activate the body's own T cells against many tumour neoantigens, not just one target. In mice, 95% of sarcomas were eliminated, with activity in colon cancer and melanoma models too; tumour cells re-injected after 100 days, including ones lacking the original target, were all cleared, and no cytokine storm was seen. There are no human data yet; the team is applying to start clinical trials.",
+   "links": [
+    {
+     "label": "DOI: 10.1038/s41586-026-11413-7",
+     "url": "https://doi.org/10.1038/s41586-026-11413-7"
+    },
+    {
+     "label": "WashU 新闻稿 (BrightSurf)",
+     "url": "https://www.brightsurf.com/news/86ZM6XM8/cancer-therapy-triggers-broad-immune-response-against-solid-tumors.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "细胞生物学",
+   "tag_en": "Cell biology",
+   "title_zh": "《细胞》：细胞膜不是被动的“包装纸”——较长的膜-皮层连接蛋白被肌动蛋白“困住”，从而触发细胞极化",
+   "title_en": "Cell: the membrane is not passive wrapping; long membrane-to-cortex linkers get 'caged' by actin, triggering cell polarity",
+   "zh": "细胞要迁移或分裂，必须先打破对称、形成前后极性。欧洲分子生物学实验室（EMBL）牵头的国际团队发现，连接细胞膜与肌动蛋白皮层的蛋白如果较长，会缠进肌动蛋白丝中，限制皮层流动，作者称之为“笼困”。细胞可以通过调节长、短连接蛋白的比例以及膜的黏度来控制皮层的可移动性：在体外重建系统中提高膜黏度会降低皮层流动，在活细胞中加长连接蛋白使细胞更容易极化。这改变了“膜只是被动跟随皮层”的传统看法。",
+   "en": "To migrate or divide, a cell must first break symmetry and form a front and back. An international team led by EMBL found that longer proteins linking the membrane to the actin cortex become entangled in actin filaments and restrict cortex flow, which the authors call 'caging'. Cells can tune cortex mobility through the ratio of long to short linkers and through membrane viscosity: raising membrane viscosity in reconstituted systems slowed the cortex, and longer linkers made living cells more likely to polarise. This overturns the view that the membrane merely follows the cortex.",
+   "links": [
+    {
+     "label": "DOI: 10.1016/j.cell.2026.11.030",
+     "url": "https://doi.org/10.1016/j.cell.2026.11.030"
+    },
+    {
+     "label": "EMBL 新闻稿 (BrightSurf)",
+     "url": "https://www.brightsurf.com/news/8J45JEWL/from-follower-to-leader-cellular-bioengineering-helps-researchers-crack-symmetry-breaking.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "气候/碳循环",
+   "tag_en": "Climate / Carbon cycle",
+   "title_zh": "《科学进展》：2024年大气CO₂创纪录增长的重要推手是南美热带火灾，排放约7.66亿吨碳，为2000年以来最高",
+   "title_en": "Science Advances: South American tropical fires, emitting about 766 Tg of carbon, the most since 2000, helped drive 2024's record CO₂ rise",
+   "zh": "2024年大气二氧化碳增幅创纪录，而化石燃料排放基本持平。Yun等人用卫星观测的一氧化碳和二氧化碳数据，结合大气通量反演模型，发现全球火灾排放是重要原因：仅南美热带地区（尤其亚马孙流域）火灾就排放约766±131太克（百万吨）碳，是2000年以来该地区最高；极端高温和干旱推动了火灾。这些额外排放抵消了该地区约二十年来毁林排放下降的成果。研究提醒：气候变暖可能通过火灾形成正反馈，削弱陆地碳汇。",
+   "en": "Atmospheric CO₂ rose by a record amount in 2024 while fossil-fuel emissions stayed roughly flat. Using satellite CO and CO₂ data with an atmospheric flux inversion, Yun and colleagues show global fires were a major cause: fires in tropical South America, especially the Amazon basin, alone released about 766 ± 131 teragrams of carbon, the region's highest since 2000, driven by extreme heat and drought. These extra emissions cancelled about two decades of declining deforestation emissions there. The study warns that warming can feed back through fire and weaken the land carbon sink.",
+   "links": [
+    {
+     "label": "DOI: 10.1126/sciadv.aei3621",
+     "url": "https://doi.org/10.1126/sciadv.aei3621"
+    },
+    {
+     "label": "AAAS 新闻稿 (BrightSurf)",
+     "url": "https://www.brightsurf.com/news/12DQNQO1/increased-global-fire-emissions-caused-atmospheric-co2-to-soar-in-2024.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "凝聚态物理",
+   "tag_en": "Condensed matter",
+   "title_zh": "《自然·物理》：用单个钴原子做“探针”，扫描隧道显微镜在笼目金属CsV₃Sb₅中找到环形电流序的迄今最强证据",
+   "title_en": "Nature Physics: single cobalt atoms used as probes give the strongest evidence yet for loop-current order in the kagome metal CsV₃Sb₅",
+   "zh": "笼目（kagome）晶格由三角形和六边形交织而成，理论预言其中的电子可能自发形成绕晶格流动的“环形电流”，从而打破时间反演对称性，但实验一直有争议。德国卡尔斯鲁厄理工学院团队在铯-钒-锑笼目金属表面放置单个磁性钴原子，用扫描隧道显微镜在30 K以下测到一个额外的电子共振；它的空间分布和温度依赖不同于常见的近藤共振，非磁性杂质也不产生它。理论模拟表明，钴原子在局部削弱了环形电流，产生了这个新态。",
+   "en": "A kagome lattice weaves triangles and hexagons, and theory predicts its electrons may spontaneously form 'loop currents' circulating around the lattice, breaking time-reversal symmetry, but experiments have been contested. A team at Karlsruhe Institute of Technology placed single magnetic cobalt atoms on a caesium–vanadium–antimony kagome metal and, with a scanning tunnelling microscope, found an extra electronic resonance below 30 K. Its spatial pattern and temperature dependence differ from the familiar Kondo resonance, and non-magnetic impurities do not produce it. Simulations show the cobalt atom locally weakens the loop currents, creating this new state.",
+   "links": [
+    {
+     "label": "DOI: 10.1038/s41567-026-03498-8",
+     "url": "https://doi.org/10.1038/s41567-026-03498-8"
+    },
+    {
+     "label": "KIT 新闻稿 (BrightSurf)",
+     "url": "https://www.brightsurf.com/news/1EOMNMOL/quantum-physics-new-evidence-for-loop-currents.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "物理/摩擦学",
+   "tag_en": "Physics / Tribology",
+   "title_zh": "PRL：干燥环境下，更粗糙的玻璃表面摩擦反而小约30%，原因是光滑表面接触面积大、滑动时积累更多静电",
+   "title_en": "PRL: in dry conditions, rougher glass slides with about 30% less friction, because smoother surfaces touch more and build up more static charge",
+   "zh": "阿姆斯特丹大学与ARCNL的研究者让具有纳米级粗糙度的玻璃球在玻璃板上滑动，环境非常干燥。结果出乎直觉：更粗糙的表面摩擦约小30%。原因在于光滑表面接触面积更大，滑动摩擦起电积累并保留更多电荷，静电吸引增大了摩擦力。用软X射线中和电荷后，光滑和粗糙表面的摩擦几乎相同；而恢复滑动后，光滑表面的摩擦又上升。这说明在干燥条件下，静电是摩擦中不可忽视的因素，对精密机械和半导体制造有意义。",
+   "en": "Researchers at the University of Amsterdam and ARCNL slid nanoscale-rough glass spheres over a glass plate in very dry air. Counter-intuitively, rougher surfaces had about 30% less friction. Smoother surfaces make more contact, so sliding (tribocharging) builds up and retains more charge, and the electrostatic attraction raises friction. After soft X-rays neutralised the charge, smooth and rough surfaces had nearly the same friction; once sliding resumed, friction on smooth surfaces rose again. In dry conditions static electricity is a major part of friction, which matters for precision machinery and chip manufacturing.",
+   "links": [
+    {
+     "label": "UvA 新闻稿",
+     "url": "https://iop.uva.nl/news/2026/static-electricity"
+    },
+    {
+     "label": "BrightSurf",
+     "url": "https://www.brightsurf.com/news/LKNY2D3L/how-static-electricity-makes-surfaces-less-slippery.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "数学/图论（未经同行评审）",
+   "tag_en": "Math / Graph theory (not peer reviewed)",
+   "title_zh": "arXiv预印本：宣布证明1985年的Mader细分猜想——最小出度至少27k⁴的有向图必含k阶传递竞赛图的细分",
+   "title_en": "arXiv preprint: a claimed proof of Mader's 1985 subdivision conjecture: every digraph with minimum out-degree at least 27k⁴ contains a subdivision of the transitive tournament on k vertices",
+   "zh": "1985年Mader猜想：对每个正整数k，存在阈值f(k)，使得每个顶点出度都至少为f(k)的有向图，一定包含k个顶点的传递竞赛图（所有边方向与一个全序一致的完全有向图）的一个细分（即把边换成互不相交的有向路径）。Chang、Cheng、Wang、Wei四人12月14日在arXiv上发布论文，声称证明了该猜想，并给出多项式上界f(k)≤27k⁴。无向图的类似结论早已知道，有向情形困难得多，此前连f(k)是否存在都不清楚。论文尚未经同行评审，需要专家核验。",
+   "en": "Mader conjectured in 1985 that for every positive integer k there is a threshold f(k) such that every directed graph with all out-degrees at least f(k) contains a subdivision (edges replaced by internally disjoint directed paths) of the transitive tournament on k vertices, the complete digraph whose edges all agree with one total order. On Dec. 14 Chang, Cheng, Wang and Wei posted a paper claiming a proof, with the polynomial bound f(k) ≤ 27k⁴. The undirected analogue has long been known, but the directed case is much harder; even the existence of f(k) was open. The paper is not yet peer reviewed and needs expert checking.",
+   "links": [
+    {
+     "label": "arXiv:2612.22664",
+     "url": "https://arxiv.org/abs/2612.22664"
+    }
+   ]
+  }
+ ],
+ "study": [
+  {
+   "id": "calc",
+   "zh": "微积分",
+   "en": "Calculus",
+   "refs": "MIT 18.01/18.02 · Stanford Math 19–21, 51 · Strang《Calculus》(MIT OCW 免费) · Stewart《Calculus》 · Apostol《Calculus》(进阶)",
+   "lesson_no": 10,
+   "total": 36,
+   "lesson": 9,
+   "title_zh": "隐函数求导与相关变化率",
+   "title_en": "Implicit differentiation and related rates",
+   "reading": "Stewart §3.5 (implicit differentiation), §3.9 (related rates) · Strang, Calculus §4.1–4.2 · MIT 18.01 Lecture 5 (implicit differentiation) and the related-rates recitation · Apostol Ch. 4 (进阶)",
+   "lecture": [
+    [
+     "h",
+     "1. 隐函数：方程只“暗中”确定 y",
+     "1. Implicit functions: an equation defines y only implicitly"
+    ],
+    [
+     "p",
+     "圆 $x^2+y^2=25$ 不是一个函数的图像，但在点 $(3,4)$ 附近，它的上半部分 $y=\\sqrt{25-x^2}$ 是。我们不必解出 $y$：把 $y$ 看成 $x$ 的（未知）函数 $y(x)$，对方程两边对 $x$ 求导，遇到含 $y$ 的项用链式法则（第7课），例如 $\\frac{d}{dx}y^2=2y\\,y'$。得 $2x+2y\\,y'=0$，所以 $y'=-\\frac{x}{y}$。在 $(3,4)$ 斜率为 $-\\frac34$，与半径方向 $\\frac43$ 垂直，正是切线应有的样子。",
+     "The circle $x^2+y^2=25$ is not the graph of one function, but near $(3,4)$ its upper half $y=\\sqrt{25-x^2}$ is. We need not solve for $y$: treat $y$ as an (unknown) function $y(x)$, differentiate both sides with respect to $x$, and use the chain rule (Lesson 7) on every term containing $y$, e.g. $\\frac{d}{dx}y^2=2y\\,y'$. This gives $2x+2y\\,y'=0$, so $y'=-\\frac{x}{y}$. At $(3,4)$ the slope is $-\\frac34$, perpendicular to the radius slope $\\frac43$, exactly as a tangent should be."
+    ],
+    [
+     "h",
+     "2. 一般步骤与例题",
+     "2. The procedure and a worked example"
+    ],
+    [
+     "ul",
+     [
+      "对方程两边同时对 $x$ 求导；每个含 $y$ 的项都乘上 $y'$（链式法则），$xy$ 这类项用乘积法则。",
+      "把所有含 $y'$ 的项移到一边，提取 $y'$，解出它。",
+      "代入具体点之前先确认该点确实在曲线上。"
+     ],
+     [
+      "Differentiate both sides with respect to $x$; every term with $y$ picks up a factor $y'$ (chain rule), and terms like $xy$ need the product rule.",
+      "Collect all $y'$ terms on one side, factor out $y'$, and solve.",
+      "Before plugging in a point, check that it actually lies on the curve."
+     ]
+    ],
+    [
+     "p",
+     "例：笛卡儿叶形线 $x^3+y^3=6xy$。求导：$3x^2+3y^2y'=6y+6xy'$。整理：$y'(3y^2-6x)=6y-3x^2$，即 $y'=\\frac{2y-x^2}{y^2-2x}$。点 $(3,3)$ 在曲线上（$27+27=54=6\\cdot9$），斜率 $y'=\\frac{6-9}{9-6}=-1$。",
+     "Example: the folium of Descartes $x^3+y^3=6xy$. Differentiate: $3x^2+3y^2y'=6y+6xy'$. Rearranged: $y'(3y^2-6x)=6y-3x^2$, so $y'=\\frac{2y-x^2}{y^2-2x}$. The point $(3,3)$ is on the curve ($27+27=54=6\\cdot9$), and the slope there is $y'=\\frac{6-9}{9-6}=-1$."
+    ],
+    [
+     "p",
+     "隐函数求导还能证明有理指数的幂法则：设 $y=x^{p/q}$（$x>0$），则 $y^q=x^p$，求导得 $q\\,y^{q-1}y'=p\\,x^{p-1}$，所以 $y'=\\frac{p}{q}\\cdot\\frac{x^{p-1}}{y^{q-1}}=\\frac{p}{q}x^{p/q-1}$。",
+     "Implicit differentiation also proves the power rule for rational exponents: let $y=x^{p/q}$ ($x>0$); then $y^q=x^p$, and differentiating gives $q\\,y^{q-1}y'=p\\,x^{p-1}$, so $y'=\\frac{p}{q}\\cdot\\frac{x^{p-1}}{y^{q-1}}=\\frac{p}{q}x^{p/q-1}$."
+    ],
+    [
+     "h",
+     "3. 相关变化率",
+     "3. Related rates"
+    ],
+    [
+     "p",
+     "若几个量都随时间 $t$ 变化且由一个方程联系，对方程两边关于 $t$ 求导，就得到它们变化率之间的关系。步骤：(1) 画图、给变化的量命名；(2) 写出量之间的方程（此时不要代入会变化的数值）；(3) 对 $t$ 求导；(4) 最后才代入该时刻的数值。",
+     "When several quantities change with time $t$ and are tied by one equation, differentiating that equation with respect to $t$ relates their rates. Steps: (1) draw a picture and name the changing quantities; (2) write the equation linking them (do not plug in changing values yet); (3) differentiate with respect to $t$; (4) only then substitute the values at the instant in question."
+    ],
+    [
+     "p",
+     "例：长 10 m 的梯子靠在竖直墙上，底端以 1 m/s 离开墙。底端距墙 6 m 时，顶端下滑多快？设底端距墙 $x$，顶端高 $y$，则 $x^2+y^2=100$。对 $t$ 求导：$2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0$。此刻 $x=6$，$y=8$，$\\frac{dx}{dt}=1$，得 $\\frac{dy}{dt}=-\\frac{6\\cdot1}{8}=-0.75$ m/s，即顶端以 0.75 m/s 下滑。",
+     "Example: a 10 m ladder leans on a vertical wall and its foot slides away at 1 m/s. How fast does the top slide down when the foot is 6 m from the wall? Let the foot be $x$ from the wall and the top at height $y$: $x^2+y^2=100$. Differentiate in $t$: $2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0$. Now $x=6$, $y=8$, $\\frac{dx}{dt}=1$, so $\\frac{dy}{dt}=-\\frac{6\\cdot1}{8}=-0.75$ m/s: the top slides down at 0.75 m/s."
+    ],
+    [
+     "m",
+     "\\frac{d}{dx}\\big[y^n\\big]=n\\,y^{n-1}\\,y',\\qquad \\frac{d}{dt}\\big[F(x(t),y(t))\\big]=0\\ \\Rightarrow\\ \\text{rates are linked}"
+    ],
+    [
+     "key",
+     "核心：隐函数求导 = 把 $y$ 当作 $x$ 的函数，处处用链式法则；相关变化率 = 先写关系式、再对 $t$ 求导、最后代数。",
+     "Key: implicit differentiation means treating $y$ as a function of $x$ and using the chain rule everywhere; related rates means write the relation, differentiate in $t$, and substitute numbers last."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第9课回顾：$(e^x)'=e^x$，$(\\ln x)'=\\frac1x$，$(a^x)'=a^x\\ln a$；反函数导数 $(f^{-1})'(x)=\\frac{1}{f'(f^{-1}(x))}$。今天对 $\\tan y=x$ 求导得到 $(\\arctan x)'$，其实就是一次隐函数求导。",
+     "Lesson 9 recap: $(e^x)'=e^x$, $(\\ln x)'=\\frac1x$, $(a^x)'=a^x\\ln a$; the inverse-function rule $(f^{-1})'(x)=\\frac{1}{f'(f^{-1}(x))}$. Differentiating $\\tan y=x$ to get $(\\arctan x)'$ was already an implicit differentiation."
+    ],
+    [
+     "p",
+     "第8课回顾：弧度制下 $(\\sin x)'=\\cos x$，$(\\cos x)'=-\\sin x$，$(\\tan x)'=\\sec^2x$。",
+     "Lesson 8 recap: in radians $(\\sin x)'=\\cos x$, $(\\cos x)'=-\\sin x$, $(\\tan x)'=\\sec^2x$."
+    ],
+    [
+     "m",
+     "(f^{-1})'(x)=\\frac{1}{f'(f^{-1}(x))},\\qquad (\\ln x)'=\\frac1x,\\qquad (\\sin x)'=\\cos x"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "曲线 $x^2+xy+y^2=7$。求 $\\frac{dy}{dx}$，并求点 $(1,2)$ 处的切线斜率（先验证该点在曲线上）。",
+     "q_en": "For the curve $x^2+xy+y^2=7$, find $\\frac{dy}{dx}$ and the tangent slope at $(1,2)$ (first check the point is on the curve).",
+     "a_zh": "验证：$1+2+4=7$。求导：$2x+(y+xy')+2y\\,y'=0$，所以 $y'=-\\frac{2x+y}{x+2y}$。在 $(1,2)$：$y'=-\\frac{4}{5}$。",
+     "a_en": "Check: $1+2+4=7$. Differentiate: $2x+(y+xy')+2y\\,y'=0$, so $y'=-\\frac{2x+y}{x+2y}$. At $(1,2)$: $y'=-\\frac{4}{5}$."
+    },
+    {
+     "q_zh": "曲线 $\\sqrt{x}+\\sqrt{y}=3$（$x,y>0$）。求点 $(4,1)$ 处的 $\\frac{dy}{dx}$。",
+     "q_en": "For the curve $\\sqrt{x}+\\sqrt{y}=3$ ($x,y>0$), find $\\frac{dy}{dx}$ at $(4,1)$.",
+     "a_zh": "$2+1=3$，点在曲线上。求导：$\\frac{1}{2\\sqrt x}+\\frac{y'}{2\\sqrt y}=0$，故 $y'=-\\frac{\\sqrt y}{\\sqrt x}$。在 $(4,1)$：$y'=-\\frac12$。",
+     "a_en": "$2+1=3$, so the point is on the curve. Differentiate: $\\frac{1}{2\\sqrt x}+\\frac{y'}{2\\sqrt y}=0$, so $y'=-\\frac{\\sqrt y}{\\sqrt x}$. At $(4,1)$: $y'=-\\frac12$."
+    },
+    {
+     "q_zh": "一个球形气球以 $100\\ \\text{cm}^3/\\text{s}$ 的速率充气（球体积 $V=\\frac43\\pi r^3$）。半径为 5 cm 时，半径增长多快？",
+     "q_en": "A spherical balloon is inflated at $100\\ \\text{cm}^3/\\text{s}$ (sphere volume $V=\\frac43\\pi r^3$). How fast is the radius growing when the radius is 5 cm?",
+     "a_zh": "$\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}$，所以 $\\frac{dr}{dt}=\\frac{100}{4\\pi\\cdot25}=\\frac{1}{\\pi}\\approx0.318$ cm/s。",
+     "a_en": "$\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}$, so $\\frac{dr}{dt}=\\frac{100}{4\\pi\\cdot25}=\\frac{1}{\\pi}\\approx0.318$ cm/s."
+    },
+    {
+     "q_zh": "（较难）一个圆锥形水箱尖端朝下，高 10 m，顶部半径 4 m。水以 $2\\ \\text{m}^3/\\text{min}$ 注入。水深 5 m 时水面上升多快？（圆锥体积 $V=\\frac13\\pi r^2h$；水面半径与水深成比例。）",
+     "q_en": "(Harder) A conical tank with its tip pointing down is 10 m tall with a top radius of 4 m. Water flows in at $2\\ \\text{m}^3/\\text{min}$. How fast is the water level rising when the water is 5 m deep? (Cone volume $V=\\frac13\\pi r^2h$; the water surface radius is proportional to the depth.)",
+     "a_zh": "由相似三角形 $\\frac rh=\\frac{4}{10}$，$r=0.4h$，所以 $V=\\frac13\\pi(0.16h^2)h=\\frac{0.16\\pi}{3}h^3$。求导：$\\frac{dV}{dt}=0.16\\pi h^2\\frac{dh}{dt}$。代入 $h=5$：$2=0.16\\pi\\cdot25\\cdot\\frac{dh}{dt}=4\\pi\\frac{dh}{dt}$，$\\frac{dh}{dt}=\\frac{1}{2\\pi}\\approx0.159$ m/min。关键：先消去 $r$ 再求导。",
+     "a_en": "Similar triangles give $\\frac rh=\\frac{4}{10}$, so $r=0.4h$ and $V=\\frac13\\pi(0.16h^2)h=\\frac{0.16\\pi}{3}h^3$. Differentiate: $\\frac{dV}{dt}=0.16\\pi h^2\\frac{dh}{dt}$. At $h=5$: $2=0.16\\pi\\cdot25\\cdot\\frac{dh}{dt}=4\\pi\\frac{dh}{dt}$, so $\\frac{dh}{dt}=\\frac{1}{2\\pi}\\approx0.159$ m/min. The key step is eliminating $r$ before differentiating."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "用链式法则求 $y=(3x^2+1)^5$ 的导数，并求 $x=1$ 处的值。",
+     "q_en": "Use the chain rule to differentiate $y=(3x^2+1)^5$ and evaluate it at $x=1$.",
+     "a_zh": "$y'=5(3x^2+1)^4\\cdot6x=30x(3x^2+1)^4$。$x=1$ 时 $30\\cdot4^4=30\\cdot256=7680$。",
+     "a_en": "$y'=5(3x^2+1)^4\\cdot6x=30x(3x^2+1)^4$. At $x=1$: $30\\cdot4^4=30\\cdot256=7680$.",
+     "from_zh": "第7课：链式法则",
+     "from_en": "Lesson 7: The chain rule"
+    },
+    {
+     "q_zh": "用夹逼定理求 $\\lim_{x\\to0}x^2\\sin\\frac1x$。（已知对所有实数 $t$，$-1\\le\\sin t\\le1$。）",
+     "q_en": "Use the squeeze theorem to find $\\lim_{x\\to0}x^2\\sin\\frac1x$. (You may use $-1\\le\\sin t\\le1$ for all real $t$.)",
+     "a_zh": "对 $x\\neq0$，$-x^2\\le x^2\\sin\\frac1x\\le x^2$。两边极限都是 $0$，由夹逼定理，极限为 $0$。（不能用乘积法则，因为 $\\lim\\sin\\frac1x$ 不存在。）",
+     "a_en": "For $x\\neq0$, $-x^2\\le x^2\\sin\\frac1x\\le x^2$. Both bounds tend to $0$, so by the squeeze theorem the limit is $0$. (The product law fails here because $\\lim\\sin\\frac1x$ does not exist.)",
+     "from_zh": "第3课：极限的ε-δ定义与夹逼定理",
+     "from_en": "Lesson 3: ε-δ definition and squeeze theorem"
+    }
+   ]
+  },
+  {
+   "id": "linalg",
+   "zh": "线性代数",
+   "en": "Linear Algebra",
+   "refs": "MIT 18.06 (Gilbert Strang) · Stanford Math 51 · Strang《Introduction to Linear Algebra》 · Axler《Linear Algebra Done Right》(进阶)",
+   "lesson_no": 10,
+   "total": 30,
+   "lesson": 9,
+   "title_zh": "零空间与Ax=0",
+   "title_en": "The nullspace and Ax=0",
+   "reading": "Strang, Introduction to Linear Algebra §3.2 (The Nullspace of A: Solving Ax = 0 and Rx = 0) · MIT 18.06 Lecture 7 (Solving Ax = 0: pivot variables, special solutions) · Stanford Math 51 notes on null space · Axler Ch. 3B (null space, 进阶)",
+   "lecture": [
+    [
+     "h",
+     "1. 零空间的定义",
+     "1. Definition of the nullspace"
+    ],
+    [
+     "p",
+     "$m\\times n$ 矩阵 $A$ 的零空间 $N(A)$ 是方程 $A\\mathbf{x}=\\mathbf{0}$ 的全部解，它是 $\\mathbf{R}^n$（而非 $\\mathbf{R}^m$）的子空间：若 $A\\mathbf{v}=\\mathbf{0}$、$A\\mathbf{w}=\\mathbf{0}$，则 $A(c\\mathbf{v}+d\\mathbf{w})=cA\\mathbf{v}+dA\\mathbf{w}=\\mathbf{0}$。零向量总在 $N(A)$ 中。对可逆方阵 $N(A)=\\{\\mathbf{0}\\}$。",
+     "The nullspace $N(A)$ of an $m\\times n$ matrix $A$ is the set of all solutions of $A\\mathbf{x}=\\mathbf{0}$. It is a subspace of $\\mathbf{R}^n$ (not $\\mathbf{R}^m$): if $A\\mathbf{v}=\\mathbf{0}$ and $A\\mathbf{w}=\\mathbf{0}$ then $A(c\\mathbf{v}+d\\mathbf{w})=cA\\mathbf{v}+dA\\mathbf{w}=\\mathbf{0}$. The zero vector is always in $N(A)$. For an invertible square matrix $N(A)=\\{\\mathbf{0}\\}$."
+    ],
+    [
+     "h",
+     "2. 消元不改变零空间",
+     "2. Elimination does not change the nullspace"
+    ],
+    [
+     "p",
+     "行变换（某行减去另一行的倍数、交换两行、某行乘非零数）可逆，所以 $A\\mathbf{x}=\\mathbf{0}$ 与化简后的 $U\\mathbf{x}=\\mathbf{0}$ 或 $R\\mathbf{x}=\\mathbf{0}$ 解相同。$R$ 是简化行阶梯形（rref）：每个主元为 1，主元上下都是 0。有主元的列叫主元列，其余叫自由列；对应的变量分别叫主元变量与自由变量。",
+     "Row operations (subtracting a multiple of one row from another, swapping rows, scaling a row by a nonzero number) are reversible, so $A\\mathbf{x}=\\mathbf{0}$ has the same solutions as $U\\mathbf{x}=\\mathbf{0}$ or $R\\mathbf{x}=\\mathbf{0}$. $R$ is the reduced row echelon form (rref): each pivot is 1 with zeros above and below it. Columns with pivots are pivot columns, the rest free columns; their variables are pivot variables and free variables."
+    ],
+    [
+     "h",
+     "3. 特解（例题）",
+     "3. Special solutions (worked example)"
+    ],
+    [
+     "p",
+     "$A=\\begin{bmatrix}1&2&2&2\\\\2&4&6&8\\\\3&6&8&10\\end{bmatrix}$。第2行减2倍第1行、第3行减3倍第1行，得 $(0,0,2,4)$ 与 $(0,0,2,4)$；第3行再减第2行变为零行。$U=\\begin{bmatrix}1&2&2&2\\\\0&0&2&4\\\\0&0&0&0\\end{bmatrix}$，主元在第1、3列，秩 $r=2$。第2行除以2，再用它消去第1行第3列：$R=\\begin{bmatrix}1&2&0&-2\\\\0&0&1&2\\\\0&0&0&0\\end{bmatrix}$。",
+     "$A=\\begin{bmatrix}1&2&2&2\\\\2&4&6&8\\\\3&6&8&10\\end{bmatrix}$. Subtract 2×row 1 from row 2 and 3×row 1 from row 3 to get $(0,0,2,4)$ twice; then row 3 minus row 2 is a zero row. $U=\\begin{bmatrix}1&2&2&2\\\\0&0&2&4\\\\0&0&0&0\\end{bmatrix}$, pivots in columns 1 and 3, rank $r=2$. Divide row 2 by 2 and use it to clear column 3 of row 1: $R=\\begin{bmatrix}1&2&0&-2\\\\0&0&1&2\\\\0&0&0&0\\end{bmatrix}$."
+    ],
+    [
+     "p",
+     "自由变量是 $x_2,x_4$。令一个自由变量为 1、其余为 0，由 $R$ 读出主元变量：$R\\mathbf{x}=\\mathbf{0}$ 即 $x_1=-2x_2+2x_4$，$x_3=-2x_4$。$x_2=1,x_4=0$ 得 $\\mathbf{s}_1=(-2,1,0,0)$；$x_2=0,x_4=1$ 得 $\\mathbf{s}_2=(2,0,-2,1)$。零空间就是它们的全部组合 $\\mathbf{x}=c\\,\\mathbf{s}_1+d\\,\\mathbf{s}_2$。验证 $A\\mathbf{s}_2$：$2-4+2=0$，$4-12+8=0$，$6-16+10=0$。",
+     "The free variables are $x_2,x_4$. Set one free variable to 1 and the others to 0, then read the pivot variables from $R$: $R\\mathbf{x}=\\mathbf{0}$ says $x_1=-2x_2+2x_4$ and $x_3=-2x_4$. $x_2=1,x_4=0$ gives $\\mathbf{s}_1=(-2,1,0,0)$; $x_2=0,x_4=1$ gives $\\mathbf{s}_2=(2,0,-2,1)$. The nullspace is all combinations $\\mathbf{x}=c\\,\\mathbf{s}_1+d\\,\\mathbf{s}_2$. Check $A\\mathbf{s}_2$: $2-4+2=0$, $4-12+8=0$, $6-16+10=0$."
+    ],
+    [
+     "h",
+     "4. 计数：秩与自由变量",
+     "4. Counting: rank and free variables"
+    ],
+    [
+     "p",
+     "若 $A$ 有 $r$ 个主元（秩为 $r$），就有 $n-r$ 个自由变量，也就有 $n-r$ 个特解，它们张成 $N(A)$，所以 $\\dim N(A)=n-r$。推论：若 $n>m$（未知数多于方程），主元至多 $m$ 个，必有自由变量，$A\\mathbf{x}=\\mathbf{0}$ 一定有非零解。",
+     "If $A$ has $r$ pivots (rank $r$), there are $n-r$ free variables and $n-r$ special solutions, which span $N(A)$, so $\\dim N(A)=n-r$. Corollary: if $n>m$ (more unknowns than equations), there are at most $m$ pivots, so some variable is free and $A\\mathbf{x}=\\mathbf{0}$ has a nonzero solution."
+    ],
+    [
+     "m",
+     "N(A)=\\{\\mathbf{x}\\in\\mathbf{R}^n: A\\mathbf{x}=\\mathbf{0}\\},\\qquad \\dim N(A)=n-r"
+    ],
+    [
+     "key",
+     "核心：$N(A)$ 是 $\\mathbf{R}^n$ 的子空间；化成 $R$ 后，每个自由变量给出一个特解，特解张成零空间；自由变量个数 = $n-r$。",
+     "Key: $N(A)$ is a subspace of $\\mathbf{R}^n$; after reducing to $R$, each free variable gives one special solution, and the special solutions span the nullspace; the number of free variables is $n-r$."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第9课回顾：子空间对线性组合封闭、必含 $\\mathbf{0}$；列空间 $C(A)$ 由 $A$ 的列张成，是 $\\mathbf{R}^m$ 的子空间，$A\\mathbf{x}=\\mathbf{b}$ 可解 $\\iff\\mathbf{b}\\in C(A)$。今天的 $N(A)$ 是另一个基本子空间，住在 $\\mathbf{R}^n$ 里。",
+     "Lesson 9 recap: a subspace is closed under linear combinations and contains $\\mathbf{0}$; the column space $C(A)$, spanned by the columns, is a subspace of $\\mathbf{R}^m$, and $A\\mathbf{x}=\\mathbf{b}$ is solvable $\\iff\\mathbf{b}\\in C(A)$. Today's $N(A)$ is a second fundamental subspace, living in $\\mathbf{R}^n$."
+    ],
+    [
+     "p",
+     "第8课回顾：$(AB)^T=B^TA^T$；置换矩阵满足 $P^{-1}=P^T$；需要换行时写成 $PA=LU$。",
+     "Lesson 8 recap: $(AB)^T=B^TA^T$; permutation matrices satisfy $P^{-1}=P^T$; with row exchanges we write $PA=LU$."
+    ],
+    [
+     "m",
+     "A\\mathbf{x}=\\mathbf{b}\\ \\text{solvable}\\iff \\mathbf{b}\\in C(A)\\subseteq\\mathbf{R}^m,\\qquad N(A)\\subseteq\\mathbf{R}^n"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "求 $A=\\begin{bmatrix}1&2\\\\3&6\\end{bmatrix}$ 的零空间并描述其几何形状。",
+     "q_en": "Find the nullspace of $A=\\begin{bmatrix}1&2\\\\3&6\\end{bmatrix}$ and describe it geometrically.",
+     "a_zh": "第2行减3倍第1行得零行，$U=\\begin{bmatrix}1&2\\\\0&0\\end{bmatrix}$，$x_2$ 自由。$x_2=1$ 得 $x_1=-2$。$N(A)$ 是 $\\mathbf{R}^2$ 中过原点、方向为 $(-2,1)$ 的直线。",
+     "a_en": "Row 2 minus 3×row 1 is zero, $U=\\begin{bmatrix}1&2\\\\0&0\\end{bmatrix}$, and $x_2$ is free. $x_2=1$ gives $x_1=-2$. $N(A)$ is the line through the origin in $\\mathbf{R}^2$ along $(-2,1)$."
+    },
+    {
+     "q_zh": "求 $A=\\begin{bmatrix}1&1&1\\\\1&2&3\\end{bmatrix}$ 的简化行阶梯形 $R$ 和零空间的特解。",
+     "q_en": "Find the reduced row echelon form $R$ of $A=\\begin{bmatrix}1&1&1\\\\1&2&3\\end{bmatrix}$ and the special solution(s) of its nullspace.",
+     "a_zh": "第2行减第1行得 $(0,1,2)$；第1行减新的第2行得 $(1,0,-1)$。$R=\\begin{bmatrix}1&0&-1\\\\0&1&2\\end{bmatrix}$，$x_3$ 自由。$x_3=1$：$x_1=1$，$x_2=-2$，特解 $(1,-2,1)$。验证：$1-2+1=0$，$1-4+3=0$。",
+     "a_en": "Row 2 minus row 1 gives $(0,1,2)$; row 1 minus the new row 2 gives $(1,0,-1)$. $R=\\begin{bmatrix}1&0&-1\\\\0&1&2\\end{bmatrix}$, and $x_3$ is free. $x_3=1$: $x_1=1$, $x_2=-2$, so the special solution is $(1,-2,1)$. Check: $1-2+1=0$, $1-4+3=0$."
+    },
+    {
+     "q_zh": "不做计算，说明为什么任意 $3\\times5$ 矩阵的零空间都包含非零向量，并给出 $\\dim N(A)$ 的最小可能值。",
+     "q_en": "Without computing, explain why every $3\\times5$ matrix has a nonzero vector in its nullspace, and give the smallest possible value of $\\dim N(A)$.",
+     "a_zh": "主元数（秩）$r\\le3$（每行至多一个主元），而 $n=5$，所以至少有 $5-3=2$ 个自由变量，每个都给出非零特解。$\\dim N(A)=5-r\\ge2$，最小值 2（当 $r=3$ 时取到）。",
+     "a_en": "The number of pivots (rank) is $r\\le3$ (at most one per row) while $n=5$, so there are at least $5-3=2$ free variables, each giving a nonzero special solution. $\\dim N(A)=5-r\\ge2$, with minimum 2 (reached when $r=3$)."
+    },
+    {
+     "q_zh": "（较难）$A=\\begin{bmatrix}1&2&0&1\\\\0&0&1&3\\\\2&4&1&5\\end{bmatrix}$。(a) 求 $R$、秩和全部特解；(b) 判断 $\\mathbf{v}=(-3,1,-3,1)$ 是否在 $N(A)$ 中，若在，写成特解的组合。",
+     "q_en": "(Harder) $A=\\begin{bmatrix}1&2&0&1\\\\0&0&1&3\\\\2&4&1&5\\end{bmatrix}$. (a) Find $R$, the rank and all special solutions. (b) Is $\\mathbf{v}=(-3,1,-3,1)$ in $N(A)$? If so, write it as a combination of the special solutions.",
+     "a_zh": "(a) 第3行减2倍第1行得 $(0,0,1,3)$，再减第2行得零行。$R=\\begin{bmatrix}1&2&0&1\\\\0&0&1&3\\\\0&0&0&0\\end{bmatrix}$，秩 2，主元列 1、3，自由变量 $x_2,x_4$。特解：$\\mathbf{s}_1=(-2,1,0,0)$，$\\mathbf{s}_2=(-1,0,-3,1)$。(b) $\\mathbf{s}_1+\\mathbf{s}_2=(-3,1,-3,1)=\\mathbf{v}$，所以在零空间中。直接验证第3行：$2(-3)+4(1)+1(-3)+5(1)=0$。",
+     "a_en": "(a) Row 3 minus 2×row 1 gives $(0,0,1,3)$; minus row 2 gives zero. $R=\\begin{bmatrix}1&2&0&1\\\\0&0&1&3\\\\0&0&0&0\\end{bmatrix}$, rank 2, pivot columns 1 and 3, free variables $x_2,x_4$. Special solutions: $\\mathbf{s}_1=(-2,1,0,0)$, $\\mathbf{s}_2=(-1,0,-3,1)$. (b) $\\mathbf{s}_1+\\mathbf{s}_2=(-3,1,-3,1)=\\mathbf{v}$, so yes. Direct check of row 3: $2(-3)+4(1)+1(-3)+5(1)=0$."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "求 $A=\\begin{bmatrix}2&1\\\\6&8\\end{bmatrix}$ 的 $LU$ 分解（$L$ 下三角、对角线为 1）。",
+     "q_en": "Find the $LU$ factorization of $A=\\begin{bmatrix}2&1\\\\6&8\\end{bmatrix}$ ($L$ lower triangular with 1s on the diagonal).",
+     "a_zh": "乘数 $\\ell_{21}=6/2=3$，第2行减3倍第1行得 $(0,5)$。$U=\\begin{bmatrix}2&1\\\\0&5\\end{bmatrix}$，$L=\\begin{bmatrix}1&0\\\\3&1\\end{bmatrix}$。验证：$LU=\\begin{bmatrix}2&1\\\\6&3+5\\end{bmatrix}=A$。",
+     "a_en": "Multiplier $\\ell_{21}=6/2=3$; row 2 minus 3×row 1 gives $(0,5)$. $U=\\begin{bmatrix}2&1\\\\0&5\\end{bmatrix}$, $L=\\begin{bmatrix}1&0\\\\3&1\\end{bmatrix}$. Check: $LU=\\begin{bmatrix}2&1\\\\6&3+5\\end{bmatrix}=A$.",
+     "from_zh": "第7课：LU分解",
+     "from_en": "Lesson 7: LU factorization"
+    },
+    {
+     "q_zh": "把方程组 $x+2y=5$，$3x+4y=11$ 写成 $A\\mathbf{x}=\\mathbf{b}$，求解，并用“列图像”把 $\\mathbf{b}$ 写成 $A$ 各列的组合。",
+     "q_en": "Write the system $x+2y=5$, $3x+4y=11$ as $A\\mathbf{x}=\\mathbf{b}$, solve it, and use the column picture to write $\\mathbf{b}$ as a combination of the columns of $A$.",
+     "a_zh": "$A=\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}$，$\\mathbf{b}=(5,11)$。第2个方程减3倍第1个：$-2y=-4$，$y=2$，$x=1$。列图像：$1\\cdot(1,3)+2\\cdot(2,4)=(5,11)$。",
+     "a_en": "$A=\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}$, $\\mathbf{b}=(5,11)$. Equation 2 minus 3×equation 1: $-2y=-4$, so $y=2$, $x=1$. Column picture: $1\\cdot(1,3)+2\\cdot(2,4)=(5,11)$.",
+     "from_zh": "第3课：矩阵与线性方程组",
+     "from_en": "Lesson 3: Matrices and linear equations"
+    }
+   ]
+  },
+  {
+   "id": "prob",
+   "zh": "概率与统计",
+   "en": "Probability & Statistics",
+   "refs": "MIT 18.05 · Harvard Stat 110 · Stanford Stat 116/117 · Blitzstein & Hwang《Introduction to Probability》 · DeGroot & Schervish《Probability and Statistics》",
+   "lesson_no": 10,
+   "total": 30,
+   "lesson": 9,
+   "title_zh": "方差",
+   "title_en": "Variance",
+   "reading": "Blitzstein & Hwang, Introduction to Probability §4.6 (Variance), §10.1 (Chebyshev's inequality) · Harvard Stat 110 Lecture 12–13 · MIT 18.05 Class 5 (variance of discrete random variables) · DeGroot & Schervish §4.3",
+   "lecture": [
+    [
+     "h",
+     "1. 定义：离均值有多远",
+     "1. Definition: how far from the mean"
+    ],
+    [
+     "p",
+     "期望 $\\mu=E[X]$ 描述中心，方差描述离散程度：$\\mathrm{Var}(X)=E[(X-\\mu)^2]$，即与均值偏差平方的平均值。标准差 $\\sigma=\\sqrt{\\mathrm{Var}(X)}$ 与 $X$ 同单位。展开平方并用期望的线性性（第9课）得到常用公式：",
+     "The expectation $\\mu=E[X]$ measures the center; the variance measures spread: $\\mathrm{Var}(X)=E[(X-\\mu)^2]$, the average squared deviation from the mean. The standard deviation $\\sigma=\\sqrt{\\mathrm{Var}(X)}$ has the same units as $X$. Expanding the square and using linearity of expectation (Lesson 9) gives the working formula:"
+    ],
+    [
+     "m",
+     "\\mathrm{Var}(X)=E[X^2]-2\\mu E[X]+\\mu^2=E[X^2]-(E[X])^2"
+    ],
+    [
+     "p",
+     "例：公平骰子 $X\\in\\{1,\\dots,6\\}$，各概率 $\\frac16$。$E[X]=3.5$，$E[X^2]=\\frac{1+4+9+16+25+36}{6}=\\frac{91}{6}$，$\\mathrm{Var}(X)=\\frac{91}{6}-\\frac{49}{4}=\\frac{35}{12}\\approx2.92$，$\\sigma\\approx1.71$。",
+     "Example: a fair die $X\\in\\{1,\\dots,6\\}$, each with probability $\\frac16$. $E[X]=3.5$, $E[X^2]=\\frac{1+4+9+16+25+36}{6}=\\frac{91}{6}$, $\\mathrm{Var}(X)=\\frac{91}{6}-\\frac{49}{4}=\\frac{35}{12}\\approx2.92$, $\\sigma\\approx1.71$."
+    ],
+    [
+     "h",
+     "2. 性质：方差不是线性的",
+     "2. Properties: variance is not linear"
+    ],
+    [
+     "ul",
+     [
+      "$\\mathrm{Var}(aX+b)=a^2\\mathrm{Var}(X)$：平移不改变离散程度，伸缩按平方放大。",
+      "若 $X,Y$ 独立，则 $\\mathrm{Var}(X+Y)=\\mathrm{Var}(X)+\\mathrm{Var}(Y)$，也有 $\\mathrm{Var}(X-Y)=\\mathrm{Var}(X)+\\mathrm{Var}(Y)$。",
+      "不独立时一般不成立：取 $Y=X$，$\\mathrm{Var}(2X)=4\\mathrm{Var}(X)\\neq2\\mathrm{Var}(X)$；取 $Y=-X$，$\\mathrm{Var}(X+Y)=0$。",
+      "$\\mathrm{Var}(X)\\ge0$，等号当且仅当 $X$ 以概率 1 取常数。"
+     ],
+     [
+      "$\\mathrm{Var}(aX+b)=a^2\\mathrm{Var}(X)$: shifting leaves spread unchanged, scaling multiplies it by the square.",
+      "If $X,Y$ are independent, $\\mathrm{Var}(X+Y)=\\mathrm{Var}(X)+\\mathrm{Var}(Y)$, and also $\\mathrm{Var}(X-Y)=\\mathrm{Var}(X)+\\mathrm{Var}(Y)$.",
+      "Without independence this usually fails: with $Y=X$, $\\mathrm{Var}(2X)=4\\mathrm{Var}(X)\\neq2\\mathrm{Var}(X)$; with $Y=-X$, $\\mathrm{Var}(X+Y)=0$.",
+      "$\\mathrm{Var}(X)\\ge0$, with equality exactly when $X$ is constant with probability 1."
+     ]
+    ],
+    [
+     "h",
+     "3. 伯努利与二项分布的方差",
+     "3. Variance of Bernoulli and binomial"
+    ],
+    [
+     "p",
+     "伯努利 $X\\sim\\mathrm{Bern}(p)$：$X^2=X$，所以 $E[X^2]=p$，$\\mathrm{Var}(X)=p-p^2=p(1-p)$，在 $p=\\frac12$ 时最大。二项 $X\\sim\\mathrm{Bin}(n,p)$ 是 $n$ 个独立伯努利之和，由独立可加性 $\\mathrm{Var}(X)=np(1-p)$。",
+     "Bernoulli $X\\sim\\mathrm{Bern}(p)$: $X^2=X$, so $E[X^2]=p$ and $\\mathrm{Var}(X)=p-p^2=p(1-p)$, largest at $p=\\frac12$. A binomial $X\\sim\\mathrm{Bin}(n,p)$ is a sum of $n$ independent Bernoullis, so by additivity for independent variables $\\mathrm{Var}(X)=np(1-p)$."
+    ],
+    [
+     "h",
+     "4. 切比雪夫不等式",
+     "4. Chebyshev's inequality"
+    ],
+    [
+     "p",
+     "对任意有有限方差的 $X$ 和 $k>0$：$P(|X-\\mu|\\ge k\\sigma)\\le\\frac{1}{k^2}$。它不需要知道分布形状，所以常常很宽松，但它说明了方差为什么衡量“偏离均值的可能性”：偏离 2 个标准差以上的概率不超过 25%。",
+     "For any $X$ with finite variance and any $k>0$: $P(|X-\\mu|\\ge k\\sigma)\\le\\frac{1}{k^2}$. It needs no knowledge of the distribution's shape, so it is often loose, but it shows why variance measures the chance of straying from the mean: the probability of being 2 or more standard deviations away is at most 25%."
+    ],
+    [
+     "key",
+     "核心：$\\mathrm{Var}(X)=E[X^2]-(E[X])^2$；$\\mathrm{Var}(aX+b)=a^2\\mathrm{Var}(X)$；独立时方差相加；$\\mathrm{Bin}(n,p)$ 方差 $np(1-p)$。",
+     "Key: $\\mathrm{Var}(X)=E[X^2]-(E[X])^2$; $\\mathrm{Var}(aX+b)=a^2\\mathrm{Var}(X)$; variances add for independent variables; $\\mathrm{Bin}(n,p)$ has variance $np(1-p)$."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第9课回顾：$E[X]=\\sum_x x\\,P(X=x)$；线性性 $E[aX+bY]=aE[X]+bE[Y]$ 不需要独立；指示变量 $E[I_A]=P(A)$；LOTUS：$E[g(X)]=\\sum_x g(x)P(X=x)$。今天的 $E[X^2]$ 就是用 LOTUS 算的。",
+     "Lesson 9 recap: $E[X]=\\sum_x x\\,P(X=x)$; linearity $E[aX+bY]=aE[X]+bE[Y]$ needs no independence; indicators have $E[I_A]=P(A)$; LOTUS: $E[g(X)]=\\sum_x g(x)P(X=x)$. Today's $E[X^2]$ is computed with LOTUS."
+    ],
+    [
+     "p",
+     "第8课回顾：$\\mathrm{Bin}(n,p)$ 的 PMF $\\binom nk p^k(1-p)^{n-k}$，期望 $np$；超几何分布描述不放回抽样。",
+     "Lesson 8 recap: the $\\mathrm{Bin}(n,p)$ PMF is $\\binom nk p^k(1-p)^{n-k}$ with mean $np$; the hypergeometric describes sampling without replacement."
+    ],
+    [
+     "m",
+     "E[X]=\\sum_x xP(X=x),\\qquad E[g(X)]=\\sum_x g(x)P(X=x),\\qquad X\\sim\\mathrm{Bin}(n,p)\\Rightarrow E[X]=np"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "随机变量 $X$ 取 0、1、2 的概率分别为 0.2、0.5、0.3。求 $E[X]$、$\\mathrm{Var}(X)$ 与标准差。",
+     "q_en": "A random variable $X$ takes values 0, 1, 2 with probabilities 0.2, 0.5, 0.3. Find $E[X]$, $\\mathrm{Var}(X)$ and the standard deviation.",
+     "a_zh": "$E[X]=0.5+0.6=1.1$；$E[X^2]=0.5+4(0.3)=1.7$；$\\mathrm{Var}(X)=1.7-1.21=0.49$；$\\sigma=0.7$。",
+     "a_en": "$E[X]=0.5+0.6=1.1$; $E[X^2]=0.5+4(0.3)=1.7$; $\\mathrm{Var}(X)=1.7-1.21=0.49$; $\\sigma=0.7$."
+    },
+    {
+     "q_zh": "设 $\\mathrm{Var}(X)=0.49$，$Y=3X-2$。求 $\\mathrm{Var}(Y)$ 和 $Y$ 的标准差。",
+     "q_en": "Suppose $\\mathrm{Var}(X)=0.49$ and $Y=3X-2$. Find $\\mathrm{Var}(Y)$ and the standard deviation of $Y$.",
+     "a_zh": "$\\mathrm{Var}(Y)=3^2\\cdot0.49=4.41$，$\\sigma_Y=2.1$（常数 $-2$ 不影响方差）。",
+     "a_en": "$\\mathrm{Var}(Y)=3^2\\cdot0.49=4.41$, so $\\sigma_Y=2.1$ (the constant $-2$ does not affect variance)."
+    },
+    {
+     "q_zh": "独立地抛一枚公平硬币 100 次，$X$ 为正面次数。求 $E[X]$、$\\mathrm{Var}(X)$、$\\sigma$，并用切比雪夫不等式给出 $P(|X-50|\\ge10)$ 的上界。",
+     "q_en": "Flip a fair coin 100 times independently and let $X$ be the number of heads. Find $E[X]$, $\\mathrm{Var}(X)$, $\\sigma$, and use Chebyshev's inequality to bound $P(|X-50|\\ge10)$.",
+     "a_zh": "$X\\sim\\mathrm{Bin}(100,\\frac12)$：$E[X]=50$，$\\mathrm{Var}(X)=100\\cdot\\frac12\\cdot\\frac12=25$，$\\sigma=5$。$10=2\\sigma$，所以 $P(|X-50|\\ge10)\\le\\frac{1}{4}=0.25$。（真实值约 0.057，切比雪夫很宽松。）",
+     "a_en": "$X\\sim\\mathrm{Bin}(100,\\frac12)$: $E[X]=50$, $\\mathrm{Var}(X)=100\\cdot\\frac12\\cdot\\frac12=25$, $\\sigma=5$. Since $10=2\\sigma$, $P(|X-50|\\ge10)\\le\\frac{1}{4}=0.25$. (The true value is about 0.057; Chebyshev is loose.)"
+    },
+    {
+     "q_zh": "（较难）独立地掷两枚公平骰子，点数为 $X_1,X_2$（单个骰子方差为 $\\frac{35}{12}$）。(a) 求和 $S=X_1+X_2$ 的方差；(b) 求差 $D=X_1-X_2$ 的方差；(c) 举例说明若不独立，$\\mathrm{Var}(X+Y)=\\mathrm{Var}(X)+\\mathrm{Var}(Y)$ 可能不成立。",
+     "q_en": "(Harder) Roll two fair dice independently, with values $X_1,X_2$ (one die has variance $\\frac{35}{12}$). (a) Find the variance of the sum $S=X_1+X_2$. (b) Find the variance of the difference $D=X_1-X_2$. (c) Give an example showing $\\mathrm{Var}(X+Y)=\\mathrm{Var}(X)+\\mathrm{Var}(Y)$ can fail without independence.",
+     "a_zh": "(a) 独立，$\\mathrm{Var}(S)=2\\cdot\\frac{35}{12}=\\frac{35}{6}\\approx5.83$。(b) $\\mathrm{Var}(D)=\\mathrm{Var}(X_1)+(-1)^2\\mathrm{Var}(X_2)=\\frac{35}{6}$，与和相同。(c) 取 $Y=-X_1$（不独立）：$X_1+Y=0$，方差为 0，而 $\\mathrm{Var}(X_1)+\\mathrm{Var}(Y)=\\frac{35}{6}$。",
+     "a_en": "(a) By independence, $\\mathrm{Var}(S)=2\\cdot\\frac{35}{12}=\\frac{35}{6}\\approx5.83$. (b) $\\mathrm{Var}(D)=\\mathrm{Var}(X_1)+(-1)^2\\mathrm{Var}(X_2)=\\frac{35}{6}$, the same as the sum. (c) Take $Y=-X_1$ (not independent): $X_1+Y=0$ has variance 0, but $\\mathrm{Var}(X_1)+\\mathrm{Var}(Y)=\\frac{35}{6}$."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "独立地抛两次公平硬币，$X$ 为正面次数。写出 $X$ 的概率质量函数（PMF），验证总和为 1，并求 $P(X\\ge1)$。",
+     "q_en": "Flip a fair coin twice independently and let $X$ be the number of heads. Write the PMF of $X$, check that it sums to 1, and find $P(X\\ge1)$.",
+     "a_zh": "$P(X=0)=\\frac14$，$P(X=1)=\\frac12$，$P(X=2)=\\frac14$，总和为 1。$P(X\\ge1)=1-\\frac14=\\frac34$。",
+     "a_en": "$P(X=0)=\\frac14$, $P(X=1)=\\frac12$, $P(X=2)=\\frac14$, which sum to 1. $P(X\\ge1)=1-\\frac14=\\frac34$.",
+     "from_zh": "第7课：离散随机变量与分布",
+     "from_en": "Lesson 7: Discrete random variables"
+    },
+    {
+     "q_zh": "已知 $P(A)=0.5$，$P(B)=0.4$，$P(A\\cap B)=0.2$。求 $P(A\\cup B)$ 和 $A$、$B$ 都不发生的概率。",
+     "q_en": "Given $P(A)=0.5$, $P(B)=0.4$ and $P(A\\cap B)=0.2$, find $P(A\\cup B)$ and the probability that neither $A$ nor $B$ occurs.",
+     "a_zh": "容斥原理：$P(A\\cup B)=0.5+0.4-0.2=0.7$。都不发生：$1-0.7=0.3$。",
+     "a_en": "Inclusion–exclusion: $P(A\\cup B)=0.5+0.4-0.2=0.7$. Neither: $1-0.7=0.3$.",
+     "from_zh": "第3课：概率公理与容斥原理",
+     "from_en": "Lesson 3: Axioms of probability, inclusion–exclusion"
+    }
+   ]
+  },
+  {
+   "id": "genetics",
+   "zh": "遗传学",
+   "en": "Genetics",
+   "refs": "MIT 7.03 Genetics · Stanford Bio 82 · Griffiths《Introduction to Genetic Analysis》 · Hartwell《Genetics: From Genes to Genomes》",
+   "lesson_no": 10,
+   "total": 24,
+   "lesson": 9,
+   "title_zh": "遗传作图与三点测交",
+   "title_en": "Genetic mapping and three-point crosses",
+   "reading": "Griffiths et al., Introduction to Genetic Analysis Ch. 4 §4.2–4.3 (three-point testcross, interference, mapping functions) · Hartwell, Genetics: From Genes to Genomes Ch. 5 (three-point crosses) · MIT 7.03 lectures on mapping · Stanford Bio 82 problem sets",
+   "lecture": [
+    [
+     "h",
+     "1. 图距：1% 重组 = 1 cM",
+     "1. Map distance: 1% recombination = 1 cM"
+    ],
+    [
+     "p",
+     "Sturtevant（1913）想到：两个基因在染色体上相距越远，减数分裂时它们之间发生交换的机会越大。定义 1 个图距单位（1 cM，厘摩）= 1% 重组率。短距离内图距近似可加：$d(A,C)\\approx d(A,B)+d(B,C)$。距离较大时，两点间若发生偶数次交换（如双交换），后代看起来仍是亲本型，所以两点测交会低估真实距离，重组率也不会超过 50%。",
+     "Sturtevant (1913) reasoned that the farther apart two genes lie, the more likely a crossover falls between them in meiosis. One map unit (1 cM, centimorgan) = 1% recombination. Over short distances map distances are roughly additive: $d(A,C)\\approx d(A,B)+d(B,C)$. Over longer distances an even number of crossovers (e.g. a double crossover) leaves the offspring looking parental, so a two-point cross underestimates true distance, and recombination frequency never exceeds 50%."
+    ],
+    [
+     "h",
+     "2. 三点测交的设计",
+     "2. Design of a three-point testcross"
+    ],
+    [
+     "p",
+     "让三基因杂合子（如 $ABC/abc$）与三隐性纯合测交者 $abc/abc$ 杂交。测交者只贡献隐性等位基因，所以后代表型直接反映杂合亲本产生的配子。一共 8 种表型，成对出现（互补的两类数量相近）：最多的一对是亲本型；最少的一对是双交换型；其余两对是两个区间各自的单交换型。",
+     "Cross a triple heterozygote (e.g. $ABC/abc$) to a triple-recessive tester $abc/abc$. The tester contributes only recessive alleles, so offspring phenotypes read out the gametes of the heterozygous parent directly. There are 8 phenotypic classes in reciprocal pairs of similar size: the largest pair is parental, the smallest pair is the double crossovers, and the other two pairs are single crossovers in each interval."
+    ],
+    [
+     "h",
+     "3. 例题：定基因顺序和距离",
+     "3. Worked example: gene order and distances"
+    ],
+    [
+     "p",
+     "$ABC/abc\\times abc/abc$ 得 1000 个后代（基因按字母顺序写，真实顺序未知）：$ABC$ 360，$abc$ 350，$Abc$ 46，$aBC$ 44，$AbC$ 96，$aBc$ 94，$ABc$ 5，$abC$ 5。",
+     "$ABC/abc\\times abc/abc$ gives 1000 offspring (genes written alphabetically; true order unknown): $ABC$ 360, $abc$ 350, $Abc$ 46, $aBC$ 44, $AbC$ 96, $aBc$ 94, $ABc$ 5, $abC$ 5."
+    ],
+    [
+     "ul",
+     [
+      "亲本型：$ABC$ 与 $abc$（最多，共 710）。双交换型：$ABc$ 与 $abC$（最少，共 10）。",
+      "定中间基因：双交换型与亲本型相比，只有中间那个基因“换了伙伴”。$ABc$ 与亲本 $ABC$ 只差 $C$，所以 $C$ 在中间，顺序为 $A$–$C$–$B$。",
+      "$A$–$C$ 区间的单交换：$A$ 与 $C$ 分开、$C$ 与 $B$ 仍在一起，即 $Abc$、$aBC$（共 90）。$C$–$B$ 区间的单交换：$AbC$、$aBc$（共 190）。",
+      "每个区间的重组率都要加上双交换（双交换在两个区间各交换一次）：$d(A,C)=\\frac{90+10}{1000}=10\\%$ = 10 cM；$d(C,B)=\\frac{190+10}{1000}=20\\%$ = 20 cM；$d(A,B)=30$ cM。",
+      "若只看 $A$ 与 $B$ 两点，重组型为 $Abc,aBC,AbC,aBc$ 共 280，即 28%，比 30 cM 低，因为双交换被漏算了。"
+     ],
+     [
+      "Parental: $ABC$ and $abc$ (largest, 710 total). Double crossovers: $ABc$ and $abC$ (smallest, 10 total).",
+      "Find the middle gene: compared with a parental type, a double crossover has swapped only the middle gene. $ABc$ differs from parental $ABC$ only at $C$, so $C$ is in the middle: the order is $A$–$C$–$B$.",
+      "Single crossovers in $A$–$C$ separate $A$ from $C$ but keep $C$ with $B$: $Abc$, $aBC$ (90). Single crossovers in $C$–$B$: $AbC$, $aBc$ (190).",
+      "Each interval's recombination frequency must include the double crossovers (they cross over once in each interval): $d(A,C)=\\frac{90+10}{1000}=10\\%$ = 10 cM; $d(C,B)=\\frac{190+10}{1000}=20\\%$ = 20 cM; $d(A,B)=30$ cM.",
+      "Looking at $A$ and $B$ alone, the recombinants $Abc,aBC,AbC,aBc$ total 280, i.e. 28%, below 30 cM, because the double crossovers are missed."
+     ]
+    ],
+    [
+     "h",
+     "4. 干涉",
+     "4. Interference"
+    ],
+    [
+     "p",
+     "若两个区间的交换相互独立，预期双交换频率 = 两个重组率之积。符合系数 $\\mathrm{CoC}=\\frac{\\text{观察双交换数}}{\\text{预期双交换数}}$，干涉 $I=1-\\mathrm{CoC}$。本例预期 $0.10\\times0.20\\times1000=20$，观察 10，$\\mathrm{CoC}=0.5$，$I=0.5$：一次交换会抑制附近再次交换。",
+     "If crossovers in the two intervals were independent, the expected double-crossover frequency would be the product of the two recombination frequencies. The coefficient of coincidence is $\\mathrm{CoC}=\\frac{\\text{observed DCOs}}{\\text{expected DCOs}}$ and interference is $I=1-\\mathrm{CoC}$. Here $0.10\\times0.20\\times1000=20$ are expected and 10 observed, so $\\mathrm{CoC}=0.5$ and $I=0.5$: one crossover suppresses another nearby."
+    ],
+    [
+     "m",
+     "\\mathrm{RF}_{\\text{interval}}=\\frac{\\text{SCO}_{\\text{interval}}+\\text{DCO}}{N},\\qquad \\mathrm{CoC}=\\frac{\\text{DCO}_{\\text{obs}}}{\\mathrm{RF}_1\\cdot\\mathrm{RF}_2\\cdot N},\\qquad I=1-\\mathrm{CoC}"
+    ],
+    [
+     "key",
+     "核心：最多的一对是亲本型，最少的一对是双交换型；双交换与亲本型相比只换了中间基因；每个区间的距离 = （该区间单交换 + 双交换）/ 总数；$I=1-\\mathrm{CoC}$。",
+     "Key: the largest pair is parental, the smallest pair is the double crossovers; a double crossover differs from a parental type only at the middle gene; each interval's distance = (its single crossovers + double crossovers) / total; $I=1-\\mathrm{CoC}$."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第9课回顾：连锁基因倾向于一起传递；测交中重组率 $\\mathrm{RF}=\\frac{\\text{重组型}}{\\text{总数}}$；相引相（$AB/ab$）与相斥相（$Ab/aB$）决定哪两类是亲本型；独立分配时 RF = 50%，所以 RF 最大为 50%。",
+     "Lesson 9 recap: linked genes tend to be inherited together; in a testcross $\\mathrm{RF}=\\frac{\\text{recombinants}}{\\text{total}}$; coupling ($AB/ab$) versus repulsion ($Ab/aB$) decides which classes are parental; independent assortment gives RF = 50%, the maximum."
+    ],
+    [
+     "p",
+     "第8课回顾：互补测试：两个隐性突变体杂交，若后代为野生型，突变位于不同基因（互补）；若仍为突变型，则位于同一基因。",
+     "Lesson 8 recap: the complementation test: cross two recessive mutants; wild-type offspring mean the mutations are in different genes (they complement), mutant offspring mean the same gene."
+    ],
+    [
+     "m",
+     "\\mathrm{RF}=\\frac{\\text{recombinant offspring}}{\\text{total offspring}}\\le 50\\%"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "三个连锁基因的两点重组率为：$A$–$B$ 12%，$B$–$C$ 7%，$A$–$C$ 19%。给出基因顺序和图谱。（假设距离可加。）",
+     "q_en": "Two-point recombination frequencies for three linked genes are $A$–$B$ 12%, $B$–$C$ 7%, $A$–$C$ 19%. Give the gene order and map. (Assume distances are additive.)",
+     "a_zh": "$12+7=19$，所以 $B$ 在中间：$A$ —12 cM— $B$ —7 cM— $C$。",
+     "a_en": "$12+7=19$, so $B$ is in the middle: $A$ —12 cM— $B$ —7 cM— $C$."
+    },
+    {
+     "q_zh": "三点测交：杂合子与 $def/def$ 测交，500 个后代（基因按字母写，顺序未知）：$DeF$ 180，$dEf$ 176，$def$ 40，$DEF$ 38，$Def$ 28，$dEF$ 28，$DEf$ 6，$deF$ 4。求基因顺序、两区间的图距、符合系数与干涉。（假设各类后代存活率相同。）",
+     "q_en": "Three-point testcross: a heterozygote crossed to $def/def$ gives 500 offspring (genes written alphabetically, order unknown): $DeF$ 180, $dEf$ 176, $def$ 40, $DEF$ 38, $Def$ 28, $dEF$ 28, $DEf$ 6, $deF$ 4. Find the gene order, both map distances, the coefficient of coincidence and the interference. (Assume all classes are equally viable.)",
+     "a_zh": "亲本型 $DeF$、$dEf$（356）；双交换型 $DEf$、$deF$（10）。$deF$ 与亲本 $DeF$ 只差 $D$，所以 $D$ 在中间：$E$–$D$–$F$。$E$–$D$ 区间单交换：$E$ 与 $D$ 分开、$D$ 与 $F$ 不分开的类，即 $def$、$DEF$（78）；$D$–$F$ 区间：$Def$、$dEF$（56）。$d(E,D)=\\frac{78+10}{500}=17.6$ cM；$d(D,F)=\\frac{56+10}{500}=13.2$ cM。预期双交换 $0.176\\times0.132\\times500\\approx11.6$，$\\mathrm{CoC}=\\frac{10}{11.6}\\approx0.86$，$I\\approx0.14$。",
+     "a_en": "Parental: $DeF$, $dEf$ (356); double crossovers: $DEf$, $deF$ (10). $deF$ differs from parental $DeF$ only at $D$, so $D$ is in the middle: $E$–$D$–$F$. Single crossovers in $E$–$D$ separate $E$ from $D$ but keep $D$ with $F$: $def$, $DEF$ (78); in $D$–$F$: $Def$, $dEF$ (56). $d(E,D)=\\frac{78+10}{500}=17.6$ cM; $d(D,F)=\\frac{56+10}{500}=13.2$ cM. Expected DCOs $0.176\\times0.132\\times500\\approx11.6$, so $\\mathrm{CoC}=\\frac{10}{11.6}\\approx0.86$ and $I\\approx0.14$."
+    },
+    {
+     "q_zh": "解释为什么对相距较远的两个基因，两点测交测得的重组率会低于两者之间各小区间距离之和。",
+     "q_en": "Explain why, for two genes far apart, the recombination frequency from a two-point cross is lower than the sum of the distances of the small intervals between them.",
+     "a_zh": "两基因之间若发生两次（或任意偶数次）交换，两端基因又回到原来的组合，后代表型与亲本型相同，不被计为重组型。小区间测量能把这些双交换分别计入每个区间，所以和更大；距离越远，多次交换越常见，低估越严重。",
+     "a_en": "If two (or any even number of) crossovers occur between the genes, the outer genes return to their original combination, so the offspring look parental and are not counted as recombinant. Mapping small intervals counts those double crossovers in each interval, so the sum is larger; the farther apart the genes, the more common multiple crossovers and the worse the underestimate."
+    },
+    {
+     "q_zh": "（较难）已知顺序 $A$–$B$–$C$，$d(A,B)=10$ cM，$d(B,C)=20$ cM，符合系数 $\\mathrm{CoC}=0.6$。$ABC/abc$ 与 $abc/abc$ 测交，预测 1000 个后代中 8 类的数目。（假设互补两类数目相等、各类存活率相同。）",
+     "q_en": "(Harder) The order is $A$–$B$–$C$ with $d(A,B)=10$ cM, $d(B,C)=20$ cM and coefficient of coincidence $\\mathrm{CoC}=0.6$. Predict the numbers of the 8 classes among 1000 offspring of $ABC/abc\\times abc/abc$. (Assume reciprocal classes are equal and all classes equally viable.)",
+     "a_zh": "双交换：$0.6\\times0.10\\times0.20\\times1000=12$，$AbC$、$aBc$ 各 6。$A$–$B$ 区间的重组共 100（含双交换），单交换 $100-12=88$：$Abc$、$aBC$ 各 44。$B$–$C$ 区间单交换 $200-12=188$：$ABc$、$abC$ 各 94。亲本型 $1000-12-88-188=712$：$ABC$、$abc$ 各 356。",
+     "a_en": "Double crossovers: $0.6\\times0.10\\times0.20\\times1000=12$, so $AbC$ and $aBc$ 6 each. Recombinants in $A$–$B$ total 100 including DCOs, so single crossovers are $100-12=88$: $Abc$, $aBC$ 44 each. Single crossovers in $B$–$C$: $200-12=188$: $ABc$, $abC$ 94 each. Parentals $1000-12-88-188=712$: $ABC$, $abc$ 356 each."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "拉布拉多犬毛色：$B$（黑）对 $b$（棕）完全显性；另一基因 $E$ 对 $e$ 完全显性，$ee$ 个体无论 $B$ 基因型如何都是黄色（隐性上位）。两基因独立分配。$BbEe\\times BbEe$ 后代表型比例是多少？",
+     "q_en": "Labrador coat color: $B$ (black) is completely dominant to $b$ (brown); at a second gene $E$ is completely dominant to $e$, and $ee$ dogs are yellow whatever their $B$ genotype (recessive epistasis). The genes assort independently. What phenotypic ratio comes from $BbEe\\times BbEe$?",
+     "a_zh": "$B\\_E\\_$ 黑 $\\frac{9}{16}$；$bbE\\_$ 棕 $\\frac{3}{16}$；$\\_\\_ee$ 黄 $\\frac{3}{16}+\\frac{1}{16}=\\frac{4}{16}$。比例 9 黑 : 3 棕 : 4 黄。",
+     "a_en": "$B\\_E\\_$ black $\\frac{9}{16}$; $bbE\\_$ brown $\\frac{3}{16}$; $\\_\\_ee$ yellow $\\frac{3}{16}+\\frac{1}{16}=\\frac{4}{16}$. Ratio 9 black : 3 brown : 4 yellow.",
+     "from_zh": "第7课：基因互作与上位性",
+     "from_en": "Lesson 7: Gene interaction and epistasis"
+    },
+    {
+     "q_zh": "豌豆单基因杂交 F2 中有 290 株圆粒、110 株皱粒（共 400）。检验是否符合 3:1。（$\\chi^2=\\sum\\frac{(O-E)^2}{E}$；自由度 1、显著性水平 0.05 的临界值为 3.84。）",
+     "q_en": "An F2 pea monohybrid cross gives 290 round and 110 wrinkled (400 total). Test fit to 3:1. ($\\chi^2=\\sum\\frac{(O-E)^2}{E}$; the critical value at 1 degree of freedom and significance level 0.05 is 3.84.)",
+     "a_zh": "期望 300 : 100。$\\chi^2=\\frac{(290-300)^2}{300}+\\frac{(110-100)^2}{100}=0.333+1=1.33<3.84$，不拒绝 3:1 假说。",
+     "a_en": "Expected 300 : 100. $\\chi^2=\\frac{(290-300)^2}{300}+\\frac{(110-100)^2}{100}=0.333+1=1.33<3.84$, so we do not reject the 3:1 hypothesis.",
+     "from_zh": "第3课：卡方检验在遗传学中的应用",
+     "from_en": "Lesson 3: Chi-square tests in genetics"
+    }
+   ]
+  },
+  {
+   "id": "molbio",
+   "zh": "分子生物学",
+   "en": "Molecular Biology",
+   "refs": "MIT 7.28 / 7.05 · Stanford Bio 83 · Alberts《Molecular Biology of the Cell》 · Watson《Molecular Biology of the Gene》 · Lodish《Molecular Cell Biology》",
+   "lesson_no": 10,
+   "total": 24,
+   "lesson": 9,
+   "title_zh": "翻译与核糖体",
+   "title_en": "Translation and the ribosome",
+   "reading": "Alberts et al., Molecular Biology of the Cell Ch. 6 (The ribosome; initiation, elongation, termination) · Watson et al., Molecular Biology of the Gene Ch. 15 (Translation) · Lodish, Molecular Cell Biology §5.4 · MIT 7.28 / Stanford Bio 83 lectures on translation",
+   "lecture": [
+    [
+     "h",
+     "1. 核糖体：一台核酶机器",
+     "1. The ribosome: a ribozyme machine"
+    ],
+    [
+     "p",
+     "细菌核糖体为 70S，由 30S 小亚基（16S rRNA + 约 21 种蛋白）和 50S 大亚基（23S、5S rRNA + 约 33 种蛋白）组成；真核细胞质核糖体为 80S = 40S（18S rRNA）+ 60S（28S、5.8S、5S rRNA）。（S 是沉降系数，不能直接相加。）小亚基负责解码 mRNA，大亚基催化肽键形成。三个 tRNA 结合位点：A 位（新来的氨酰-tRNA）、P 位（携带肽链的 tRNA）、E 位（离开的空 tRNA）。催化肽键的肽基转移酶中心完全由 23S rRNA 构成，所以核糖体本质上是核酶。",
+     "The bacterial ribosome is 70S: a 30S small subunit (16S rRNA + ~21 proteins) and a 50S large subunit (23S and 5S rRNA + ~33 proteins). The eukaryotic cytoplasmic ribosome is 80S = 40S (18S rRNA) + 60S (28S, 5.8S, 5S rRNA). (S is a sedimentation coefficient and does not add.) The small subunit decodes mRNA; the large subunit catalyses peptide bonds. Three tRNA sites: A (incoming aminoacyl-tRNA), P (peptidyl-tRNA holding the chain), E (exiting empty tRNA). The peptidyl transferase centre is made entirely of 23S rRNA, so the ribosome is at heart a ribozyme."
+    ],
+    [
+     "h",
+     "2. 起始",
+     "2. Initiation"
+    ],
+    [
+     "p",
+     "细菌：mRNA 起始密码子 AUG 上游约 8 个核苷酸处有 Shine–Dalgarno 序列（如 AGGAGG），与 16S rRNA 3′ 端的互补序列配对，把 AUG 摆到 P 位。起始 tRNA 携带甲酰甲硫氨酸（fMet-tRNA$^{\\text{fMet}}$），由 IF2·GTP 送入 P 位，IF1、IF3 协助；随后 50S 结合。真核：40S 与 eIF 结合到 5′ 帽上，沿 mRNA 向 3′ 扫描，通常在第一个处于 Kozak 序列（如 GCCACCAUGG）中的 AUG 处起始，起始氨基酸为 Met。",
+     "Bacteria: about 8 nucleotides upstream of the AUG start codon lies the Shine–Dalgarno sequence (e.g. AGGAGG), which pairs with a complementary sequence at the 3′ end of 16S rRNA and positions AUG in the P site. The initiator tRNA carries formylmethionine (fMet-tRNA$^{\\text{fMet}}$) and is brought to the P site by IF2·GTP, helped by IF1 and IF3; then 50S joins. Eukaryotes: the 40S subunit with eIFs binds the 5′ cap and scans 3′-ward, usually starting at the first AUG in a good Kozak context (e.g. GCCACCAUGG); the first amino acid is Met."
+    ],
+    [
+     "h",
+     "3. 延伸循环",
+     "3. The elongation cycle"
+    ],
+    [
+     "ul",
+     [
+      "进位：EF-Tu·GTP（真核 eEF1A）把氨酰-tRNA 送到 A 位；只有密码子–反密码子正确配对时 GTP 才被水解、EF-Tu 离开（校对）。",
+      "成肽：P 位 tRNA 上的整条肽链转移到 A 位 tRNA 的氨基酸的氨基上，形成新的肽键；肽链因此从 N 端向 C 端延长。",
+      "移位：EF-G·GTP（真核 eEF2）推动核糖体沿 mRNA 向 3′ 方向移动一个密码子（3 个核苷酸）：A 位 tRNA 到 P 位，P 位空 tRNA 到 E 位后离开。",
+      "mRNA 从 5′ 读到 3′；细菌每秒约 15–20 个氨基酸，真核约 5–6 个。"
+     ],
+     [
+      "Delivery: EF-Tu·GTP (eukaryotic eEF1A) brings an aminoacyl-tRNA to the A site; GTP is hydrolysed and EF-Tu leaves only if codon and anticodon match (proofreading).",
+      "Peptide bond formation: the whole chain on the P-site tRNA is transferred onto the amino group of the A-site amino acid, so the chain grows from N terminus to C terminus.",
+      "Translocation: EF-G·GTP (eukaryotic eEF2) moves the ribosome one codon (3 nucleotides) toward the mRNA 3′ end: the A-site tRNA moves to P, and the empty P-site tRNA moves to E and leaves.",
+      "mRNA is read 5′ to 3′; bacteria add about 15–20 amino acids per second, eukaryotes about 5–6."
+     ]
+    ],
+    [
+     "h",
+     "4. 终止与能量账",
+     "4. Termination and the energy budget"
+    ],
+    [
+     "p",
+     "终止密码子 UAA、UAG、UGA 没有对应的 tRNA，而是被释放因子识别（细菌 RF1 识别 UAA/UAG，RF2 识别 UAA/UGA；真核 eRF1 识别全部三种）。释放因子促使肽基转移酶中心水解肽链与 tRNA 之间的酯键，释放蛋白质，随后核糖体解离再利用。能量：每个氨基酸的“充电”消耗 ATP→AMP+PP$_\\text{i}$，相当于 2 个高能磷酸键；每延伸一步再消耗 2 个 GTP（EF-Tu 一个、EF-G 一个）。所以每加一个氨基酸约需 4 个高能磷酸键，翻译是细胞最耗能的过程之一。",
+     "The stop codons UAA, UAG and UGA have no tRNAs; release factors recognise them (bacterial RF1 reads UAA/UAG, RF2 reads UAA/UGA; eukaryotic eRF1 reads all three). The release factor triggers the peptidyl transferase centre to hydrolyse the ester bond between chain and tRNA, freeing the protein, and the ribosome is then split and recycled. Energy: charging each amino acid uses ATP→AMP+PP$_\\text{i}$, equivalent to 2 high-energy phosphate bonds, and each elongation step uses 2 more GTPs (one for EF-Tu, one for EF-G). So each amino acid costs about 4 high-energy bonds, making translation one of the cell's most energy-hungry processes."
+    ],
+    [
+     "h",
+     "5. 抗生素：核糖体的差异就是药靶",
+     "5. Antibiotics: ribosome differences are drug targets"
+    ],
+    [
+     "p",
+     "细菌与真核核糖体结构不同，许多抗生素只抑制细菌核糖体：链霉素结合 30S、引起误读；四环素阻挡氨酰-tRNA 进入 A 位；氯霉素抑制 50S 的肽基转移酶；红霉素堵住新生肽链的出口通道。嘌呤霉素模仿氨酰-tRNA 的末端，进入 A 位后被接到肽链上，导致肽链提前释放，对细菌和真核细胞都有效。",
+     "Because bacterial and eukaryotic ribosomes differ, many antibiotics inhibit only bacterial ribosomes: streptomycin binds 30S and causes misreading; tetracycline blocks aminoacyl-tRNA entry to the A site; chloramphenicol inhibits the 50S peptidyl transferase; erythromycin plugs the exit tunnel for the new chain. Puromycin mimics the end of an aminoacyl-tRNA, enters the A site and is joined to the chain, causing premature release; it acts on both bacteria and eukaryotes."
+    ],
+    [
+     "key",
+     "核心：核糖体 A/P/E 三位点；细菌靠 Shine–Dalgarno 定位 AUG，真核靠帽子扫描；延伸 = 进位（EF-Tu）→ 成肽（rRNA 催化）→ 移位（EF-G）；终止靠释放因子；每个氨基酸约耗 4 个高能磷酸键。",
+     "Key: the ribosome has A/P/E sites; bacteria find AUG via Shine–Dalgarno, eukaryotes by cap-dependent scanning; elongation = delivery (EF-Tu) → peptide bond (rRNA-catalysed) → translocation (EF-G); release factors terminate; each amino acid costs about 4 high-energy bonds."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第9课回顾：遗传密码是三联体、无重叠、简并的，共 64 个密码子（61 个编码氨基酸，3 个终止）；tRNA 是“适配器”，反密码子与密码子反向平行配对；氨酰-tRNA 合成酶把正确的氨基酸接到 tRNA 上，是真正的“翻译者”；摆动配对允许反密码子第 1 位（对应密码子第 3 位）非标准配对。",
+     "Lesson 9 recap: the code is triplet, non-overlapping and degenerate, with 64 codons (61 sense, 3 stop); tRNA is the adaptor whose anticodon pairs antiparallel with the codon; aminoacyl-tRNA synthetases attach the right amino acid and are the real translators; wobble allows non-standard pairing at anticodon position 1 (codon position 3)."
+    ],
+    [
+     "p",
+     "第8课回顾：真核前体 mRNA 加 5′ 帽、3′ 多聚 A 尾，剪接体切除内含子、连接外显子；今天看到，5′ 帽正是真核核糖体起始扫描的起点。",
+     "Lesson 8 recap: eukaryotic pre-mRNA gets a 5′ cap and a 3′ poly(A) tail, and the spliceosome removes introns and joins exons; today we saw the 5′ cap is where eukaryotic ribosomes start scanning."
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "细菌 mRNA 片段：5′-AAGGAGGUAACAUAUGUUUGGCAAAUAGCC-3′。所需密码子：AUG = Met（起始），UUU = Phe，GGC = Gly，AAA = Lys，UAG = 终止。(a) 指出 Shine–Dalgarno 序列；(b) 写出翻译出的肽段（N→C）。",
+     "q_en": "A bacterial mRNA fragment: 5′-AAGGAGGUAACAUAUGUUUGGCAAAUAGCC-3′. Codons you need: AUG = Met (start), UUU = Phe, GGC = Gly, AAA = Lys, UAG = stop. (a) Identify the Shine–Dalgarno sequence. (b) Write the peptide made (N→C).",
+     "a_zh": "(a) AGGAGG（第 2–7 位），与 AUG（第 14–16 位）之间隔 6 个核苷酸。(b) 从唯一的 AUG 开始按三联体读：AUG UUU GGC AAA UAG → fMet-Phe-Gly-Lys（N 端为甲酰甲硫氨酸，常在之后被切除甲酰基或 Met），UAG 终止。",
+     "a_en": "(a) AGGAGG (positions 2–7), separated from AUG (positions 14–16) by 6 nucleotides. (b) Reading triplets from the only AUG: AUG UUU GGC AAA UAG → fMet-Phe-Gly-Lys (formyl-Met at the N terminus, often later deformylated or removed), stop at UAG."
+    },
+    {
+     "q_zh": "合成一个 150 个氨基酸的蛋白质需要多少个高能磷酸键？假设：每个氨基酸“充电”消耗 2 个；每形成一个肽键消耗 2 个 GTP（EF-Tu 与 EF-G 各一）；忽略起始、终止和校对的消耗。",
+     "q_en": "How many high-energy phosphate bonds does it take to make a 150-amino-acid protein? Assume: charging each amino acid costs 2; each peptide bond formed costs 2 GTP (one EF-Tu, one EF-G); ignore initiation, termination and proofreading costs.",
+     "a_zh": "充电：$150\\times2=300$。肽键数 $150-1=149$，每个 2 个：298。合计 598，约每个氨基酸 4 个。",
+     "a_en": "Charging: $150\\times2=300$. There are $150-1=149$ peptide bonds at 2 each: 298. Total 598, about 4 per amino acid."
+    },
+    {
+     "q_zh": "大肠杆菌核糖体以每秒 15 个氨基酸的速度延伸。(a) 合成 600 个氨基酸的蛋白需要多久？(b) 若编码区长 1800 个核苷酸，核糖体在 mRNA 上最密每 80 个核苷酸一个，同一条 mRNA 上最多能同时有几个核糖体（多聚核糖体）？",
+     "q_en": "An E. coli ribosome elongates at 15 amino acids per second. (a) How long does a 600-amino-acid protein take? (b) If the coding region is 1800 nucleotides and ribosomes can pack at most one per 80 nucleotides, how many ribosomes at most can translate one mRNA at once (a polysome)?",
+     "a_zh": "(a) $600/15=40$ s。(b) $1800/80=22.5$，最多 22 个核糖体。多聚核糖体让一条 mRNA 在 40 秒内产出多条肽链。",
+     "a_en": "(a) $600/15=40$ s. (b) $1800/80=22.5$, so at most 22 ribosomes. A polysome lets one mRNA produce many chains in those 40 seconds."
+    },
+    {
+     "q_zh": "（较难）把某细菌 mRNA 的 Shine–Dalgarno 序列 AGGAGG 突变为 UCCUCC。(a) 预测该 mRNA 的翻译会怎样？(b) 研究者再引入第二套核糖体，其 16S rRNA 的反 SD 序列被相应改成可与 UCCUCC 配对（“正交核糖体”），细胞原有核糖体不变。这套正交核糖体能翻译该突变 mRNA 吗？能翻译细胞其他正常 mRNA 吗？为什么这种系统有用？",
+     "q_en": "(Harder) A bacterial mRNA's Shine–Dalgarno sequence AGGAGG is mutated to UCCUCC. (a) Predict what happens to its translation. (b) Researchers add a second ribosome population whose 16S rRNA anti-SD sequence is changed to pair with UCCUCC (an 'orthogonal ribosome'); the cell's normal ribosomes are unchanged. Can the orthogonal ribosomes translate the mutant mRNA? Can they translate the cell's other normal mRNAs? Why is this useful?",
+     "a_zh": "(a) 突变 SD 不能与 16S rRNA 3′ 端配对，30S 无法把 AUG 定位到 P 位，该 mRNA 的起始大幅下降，几乎不翻译。(b) 正交核糖体能与 UCCUCC 配对，可以翻译该突变 mRNA；但它们的反 SD 不再与普通 AGGAGG 配对，所以基本不翻译其他 mRNA，而那些 mRNA 仍由原有核糖体翻译，细胞存活。这样就得到一套只服务于特定 mRNA 的“专用”翻译系统，可以单独改造（如引入非天然氨基酸）而不影响全细胞蛋白质合成。这个思想实验也证明了 SD–rRNA 碱基配对对起始的作用。",
+     "a_en": "(a) The mutant SD cannot pair with the 16S rRNA 3′ end, so the 30S subunit cannot place AUG in the P site; initiation on this mRNA drops sharply and it is barely translated. (b) Orthogonal ribosomes pair with UCCUCC, so they translate the mutant mRNA; but their anti-SD no longer pairs with normal AGGAGG, so they translate other mRNAs poorly, while those mRNAs are still translated by the normal ribosomes and the cell survives. The result is a dedicated translation system for chosen mRNAs that can be engineered (e.g. to add non-natural amino acids) without disturbing the rest of protein synthesis. It also demonstrates that SD–rRNA base pairing drives initiation."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "真核 RNA 聚合酶 II 起始转录时，哪个通用转录因子的哪个亚基结合 TATA 盒？启动子逃逸时，Pol II 最大亚基 C 端结构域（CTD）的哪个位点被哪个因子磷酸化？",
+     "q_en": "When eukaryotic RNA polymerase II initiates, which subunit of which general transcription factor binds the TATA box? At promoter escape, which residue in the C-terminal domain (CTD) of Pol II's largest subunit is phosphorylated, and by which factor?",
+     "a_zh": "TFIID 中的 TATA 结合蛋白（TBP）结合 TATA 盒并使 DNA 弯折。启动子逃逸时，TFIIH 的激酶亚基（CDK7）磷酸化 CTD 七肽重复（YSPTSPS）中的 Ser5；延伸期间 Ser2 磷酸化增加。",
+     "a_en": "The TATA-binding protein (TBP) of TFIID binds and bends the TATA box. At promoter escape, the kinase subunit of TFIIH (CDK7) phosphorylates Ser5 of the CTD heptad repeats (YSPTSPS); Ser2 phosphorylation rises during elongation.",
+     "from_zh": "第7课：转录（真核）与RNA聚合酶II",
+     "from_en": "Lesson 7: Eukaryotic transcription and Pol II"
+    },
+    {
+     "q_zh": "核小体核心由组蛋白八聚体（H2A、H2B、H3、H4 各两个）缠绕 147 bp DNA 构成，相邻核心之间的连接 DNA 约 53 bp（核小体重复长度 200 bp）。一段 2,000 bp 的染色质 DNA 大约含多少个核小体？缠在核心上的 DNA 约占多少比例？",
+     "q_en": "A nucleosome core is a histone octamer (two each of H2A, H2B, H3, H4) wrapped by 147 bp of DNA, with about 53 bp of linker DNA between cores (a 200 bp repeat length). About how many nucleosomes are on 2,000 bp of chromatin DNA, and what fraction of the DNA is wrapped on cores?",
+     "a_zh": "$2000/200=10$ 个核小体。缠绕比例 $147/200\\approx73.5\\%$。",
+     "a_en": "$2000/200=10$ nucleosomes. Wrapped fraction $147/200\\approx73.5\\%$.",
+     "from_zh": "第3课：染色质与基因组组织",
+     "from_en": "Lesson 3: Chromatin and genome organization"
+    }
+   ]
+  },
+  {
+   "id": "biochem",
+   "zh": "生物化学",
+   "en": "Biochemistry",
+   "refs": "MIT 7.05 / 5.07 · Stanford Biochem 200 · Lehninger《Principles of Biochemistry》 · Berg/Stryer《Biochemistry》",
+   "lesson_no": 10,
+   "total": 25,
+   "lesson": 9,
+   "title_zh": "酶的抑制与调控",
+   "title_en": "Enzyme inhibition and regulation",
+   "reading": "Lehninger, Principles of Biochemistry §6.3 (reversible and irreversible inhibition), §6.5 (regulatory enzymes) · Berg, Tymoczko & Stryer, Biochemistry §8.5 (enzymes can be inhibited), Ch. 10 (regulatory strategies) · MIT 7.05 / 5.07 lectures on enzyme inhibition",
+   "lecture": [
+    [
+     "h",
+     "1. 可逆抑制与抑制常数",
+     "1. Reversible inhibition and the inhibition constant"
+    ],
+    [
+     "p",
+     "可逆抑制剂 I 通过非共价键与酶结合，可以解离。抑制常数是解离常数：$K_I=\\frac{[E][I]}{[EI]}$，越小表示结合越紧。为表达方便定义 $\\alpha=1+\\frac{[I]}{K_I}$（I 结合游离酶 E）与 $\\alpha'=1+\\frac{[I]}{K_I'}$（I 结合 ES 复合物）。以下都假设米氏稳态条件成立，且 $[S]$、$[I]$ 远大于 $[E]$。",
+     "A reversible inhibitor I binds the enzyme non-covalently and can dissociate. The inhibition constant is a dissociation constant: $K_I=\\frac{[E][I]}{[EI]}$, smaller meaning tighter. For convenience define $\\alpha=1+\\frac{[I]}{K_I}$ (I binding free enzyme E) and $\\alpha'=1+\\frac{[I]}{K_I'}$ (I binding the ES complex). Throughout we assume Michaelis–Menten steady state with $[S]$ and $[I]$ much larger than $[E]$."
+    ],
+    [
+     "h",
+     "2. 三种可逆抑制",
+     "2. Three kinds of reversible inhibition"
+    ],
+    [
+     "m",
+     "\\text{competitive: } v_0=\\frac{V_{\\max}[S]}{\\alpha K_m+[S]},\\quad \\text{uncompetitive: } v_0=\\frac{V_{\\max}[S]}{K_m+\\alpha'[S]},\\quad \\text{mixed: } v_0=\\frac{V_{\\max}[S]}{\\alpha K_m+\\alpha'[S]}"
+    ],
+    [
+     "ul",
+     [
+      "竞争性：I 与底物争夺活性中心，只结合 E。表观 $K_m$ 变为 $\\alpha K_m$，$V_{\\max}$ 不变（底物足够多时能把 I 挤走）。双倒数图中各直线交于 $y$ 轴。例：甲氨蝶呤抑制二氢叶酸还原酶；乙醇竞争性抑制乙醇脱氢酶对甲醇的氧化，可用于甲醇中毒急救。",
+      "反竞争性：I 只结合 ES。$V_{\\max}$ 与 $K_m$ 都除以 $\\alpha'$，双倒数图为平行线。",
+      "混合型：I 结合 E 和 ES。若 $\\alpha=\\alpha'$ 叫纯非竞争性：$V_{\\max}$ 降为 $V_{\\max}/\\alpha$，$K_m$ 不变，直线交于 $x$ 轴。"
+     ],
+     [
+      "Competitive: I competes with substrate for the active site and binds only E. Apparent $K_m$ becomes $\\alpha K_m$ and $V_{\\max}$ is unchanged (enough substrate outcompetes I). Double-reciprocal lines meet on the $y$-axis. Examples: methotrexate inhibits dihydrofolate reductase; ethanol competitively inhibits alcohol dehydrogenase's oxidation of methanol, used to treat methanol poisoning.",
+      "Uncompetitive: I binds only ES. Both $V_{\\max}$ and $K_m$ are divided by $\\alpha'$; double-reciprocal plots give parallel lines.",
+      "Mixed: I binds both E and ES. If $\\alpha=\\alpha'$ it is called pure noncompetitive: $V_{\\max}$ drops to $V_{\\max}/\\alpha$, $K_m$ is unchanged, and lines meet on the $x$-axis."
+     ]
+    ],
+    [
+     "h",
+     "3. 例题",
+     "3. Worked example"
+    ],
+    [
+     "p",
+     "某酶 $K_m=2$ mM，$V_{\\max}=100\\ \\mu$M/s。加入竞争性抑制剂，$K_I=5\\ \\mu$M，$[I]=10\\ \\mu$M，于是 $\\alpha=1+\\frac{10}{5}=3$。在 $[S]=2$ mM 时：无抑制剂 $v_0=\\frac{100\\cdot2}{2+2}=50\\ \\mu$M/s；有抑制剂 $v_0=\\frac{100\\cdot2}{3\\cdot2+2}=25\\ \\mu$M/s。若把 $[S]$ 提到 200 mM：$v_0=\\frac{100\\cdot200}{6+200}\\approx97\\ \\mu$M/s，抑制几乎被克服，这就是竞争性抑制的标志。",
+     "An enzyme has $K_m=2$ mM and $V_{\\max}=100\\ \\mu$M/s. Add a competitive inhibitor with $K_I=5\\ \\mu$M at $[I]=10\\ \\mu$M, so $\\alpha=1+\\frac{10}{5}=3$. At $[S]=2$ mM: without inhibitor $v_0=\\frac{100\\cdot2}{2+2}=50\\ \\mu$M/s; with it $v_0=\\frac{100\\cdot2}{3\\cdot2+2}=25\\ \\mu$M/s. Raising $[S]$ to 200 mM gives $v_0=\\frac{100\\cdot200}{6+200}\\approx97\\ \\mu$M/s: the inhibition is almost overcome, the hallmark of competitive inhibition."
+    ],
+    [
+     "h",
+     "4. 不可逆抑制",
+     "4. Irreversible inhibition"
+    ],
+    [
+     "p",
+     "不可逆抑制剂与酶共价结合或结合极紧，酶永久失活。阿司匹林把环氧合酶活性中心的一个丝氨酸乙酰化；二异丙基氟磷酸（DIFP）修饰丝氨酸蛋白酶的催化丝氨酸；青霉素与细菌转肽酶形成稳定的共价中间体，阻断细胞壁合成。“自杀性底物”先被酶当作底物加工，再变成反应性基团把酶封死。",
+     "Irreversible inhibitors bind covalently or extremely tightly and inactivate the enzyme permanently. Aspirin acetylates an active-site serine of cyclooxygenase; diisopropyl fluorophosphate (DIFP) modifies the catalytic serine of serine proteases; penicillin forms a stable covalent intermediate with bacterial transpeptidase, blocking cell-wall synthesis. 'Suicide substrates' are first processed as substrates and then become reactive groups that lock up the enzyme."
+    ],
+    [
+     "h",
+     "5. 细胞如何调控酶",
+     "5. How cells regulate enzymes"
+    ],
+    [
+     "ul",
+     [
+      "别构调控：效应物结合在活性中心以外的位点，改变构象。例：天冬氨酸转氨甲酰酶（ATCase）动力学呈 S 形，被途径终产物 CTP 反馈抑制、被 ATP 激活。",
+      "可逆共价修饰：激酶磷酸化、磷酸酶去磷酸化（如糖原磷酸化酶）。",
+      "酶原激活：胰蛋白酶原被肠肽酶切割成胰蛋白酶，防止胰腺自我消化。",
+      "改变酶的量：调节基因表达与蛋白降解。"
+     ],
+     [
+      "Allosteric control: effectors bind outside the active site and change conformation. Example: aspartate transcarbamoylase (ATCase) has sigmoidal kinetics, is feedback-inhibited by the pathway end product CTP and activated by ATP.",
+      "Reversible covalent modification: phosphorylation by kinases, removal by phosphatases (e.g. glycogen phosphorylase).",
+      "Zymogen activation: trypsinogen is cut by enteropeptidase into trypsin, preventing the pancreas from digesting itself.",
+      "Changing enzyme amount: regulating gene expression and protein degradation."
+     ]
+    ],
+    [
+     "key",
+     "核心：竞争性只改 $K_m$（×$\\alpha$），反竞争性 $K_m$ 与 $V_{\\max}$ 同除 $\\alpha'$，纯非竞争性只改 $V_{\\max}$（÷$\\alpha$）；$\\alpha=1+[I]/K_I$；细胞靠别构、共价修饰、酶原激活和酶量来调控。",
+     "Key: competitive changes only $K_m$ (×$\\alpha$); uncompetitive divides both $K_m$ and $V_{\\max}$ by $\\alpha'$; pure noncompetitive changes only $V_{\\max}$ (÷$\\alpha$); $\\alpha=1+[I]/K_I$; cells regulate by allostery, covalent modification, zymogen activation and enzyme amount."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第9课回顾：米氏方程 $v_0=\\frac{V_{\\max}[S]}{K_m+[S]}$；$[S]=K_m$ 时 $v_0=\\frac{V_{\\max}}{2}$；$k_{\\text{cat}}=\\frac{V_{\\max}}{[E]_T}$，$\\frac{k_{\\text{cat}}}{K_m}$ 衡量催化效率；双倒数式 $\\frac{1}{v_0}=\\frac{K_m}{V_{\\max}}\\frac{1}{[S]}+\\frac{1}{V_{\\max}}$，斜率 $\\frac{K_m}{V_{\\max}}$，$y$ 截距 $\\frac{1}{V_{\\max}}$，$x$ 截距 $-\\frac{1}{K_m}$。",
+     "Lesson 9 recap: Michaelis–Menten $v_0=\\frac{V_{\\max}[S]}{K_m+[S]}$; at $[S]=K_m$, $v_0=\\frac{V_{\\max}}{2}$; $k_{\\text{cat}}=\\frac{V_{\\max}}{[E]_T}$, and $\\frac{k_{\\text{cat}}}{K_m}$ measures efficiency; double reciprocal $\\frac{1}{v_0}=\\frac{K_m}{V_{\\max}}\\frac{1}{[S]}+\\frac{1}{V_{\\max}}$, slope $\\frac{K_m}{V_{\\max}}$, $y$-intercept $\\frac{1}{V_{\\max}}$, $x$-intercept $-\\frac{1}{K_m}$."
+    ],
+    [
+     "p",
+     "第8课回顾：酶通过稳定过渡态降低活化能 $\\Delta G^{\\ddagger}$，不改变平衡常数；速率与 $e^{-\\Delta G^{\\ddagger}/RT}$ 成正比。",
+     "Lesson 8 recap: enzymes lower the activation energy $\\Delta G^{\\ddagger}$ by stabilising the transition state without changing the equilibrium constant; rate is proportional to $e^{-\\Delta G^{\\ddagger}/RT}$."
+    ],
+    [
+     "m",
+     "\\frac{1}{v_0}=\\frac{K_m}{V_{\\max}}\\cdot\\frac{1}{[S]}+\\frac{1}{V_{\\max}}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "某酶 $K_m=4\\ \\mu$M，$V_{\\max}=200$ nmol/min。竞争性抑制剂 $K_I=2\\ \\mu$M，浓度 $[I]=6\\ \\mu$M。求 $[S]=4\\ \\mu$M 时有、无抑制剂的初速度。（假设米氏稳态，$[S]$、$[I]$ 远大于酶浓度。）",
+     "q_en": "An enzyme has $K_m=4\\ \\mu$M and $V_{\\max}=200$ nmol/min. A competitive inhibitor has $K_I=2\\ \\mu$M at $[I]=6\\ \\mu$M. Find the initial rate at $[S]=4\\ \\mu$M with and without inhibitor. (Assume Michaelis–Menten steady state and $[S]$, $[I]$ much larger than the enzyme concentration.)",
+     "a_zh": "无抑制剂：$v_0=\\frac{200\\cdot4}{4+4}=100$ nmol/min。$\\alpha=1+\\frac62=4$，有抑制剂：$v_0=\\frac{200\\cdot4}{4\\cdot4+4}=40$ nmol/min。",
+     "a_en": "Without inhibitor: $v_0=\\frac{200\\cdot4}{4+4}=100$ nmol/min. $\\alpha=1+\\frac62=4$, so with inhibitor: $v_0=\\frac{200\\cdot4}{4\\cdot4+4}=40$ nmol/min."
+    },
+    {
+     "q_zh": "无抑制剂时 $K_m=1.0$ mM、$V_{\\max}=50\\ \\mu$M/s；加入 $10\\ \\mu$M 某可逆抑制剂后，表观 $K_m=1.0$ mM、表观 $V_{\\max}=25\\ \\mu$M/s。判断抑制类型并求 $K_I$。（假设米氏稳态成立。）",
+     "q_en": "Without inhibitor $K_m=1.0$ mM and $V_{\\max}=50\\ \\mu$M/s; with $10\\ \\mu$M of a reversible inhibitor the apparent $K_m=1.0$ mM and apparent $V_{\\max}=25\\ \\mu$M/s. Identify the inhibition type and find $K_I$. (Assume Michaelis–Menten steady state.)",
+     "a_zh": "$K_m$ 不变、$V_{\\max}$ 减半：纯非竞争性（$\\alpha=\\alpha'$）。$\\alpha=\\frac{50}{25}=2=1+\\frac{10}{K_I}$，所以 $K_I=10\\ \\mu$M。",
+     "a_en": "$K_m$ unchanged and $V_{\\max}$ halved: pure noncompetitive ($\\alpha=\\alpha'$). $\\alpha=\\frac{50}{25}=2=1+\\frac{10}{K_I}$, so $K_I=10\\ \\mu$M."
+    },
+    {
+     "q_zh": "加入 $1\\ \\mu$M 抑制剂后，双倒数图得到与原直线平行的直线，表观 $V_{\\max}$ 与表观 $K_m$ 都变为原来的 $\\frac{1}{1.5}$。判断类型并求 $K_I'$（抑制剂与 ES 的解离常数）。",
+     "q_en": "With $1\\ \\mu$M inhibitor, the double-reciprocal plot gives a line parallel to the original, and the apparent $V_{\\max}$ and apparent $K_m$ are both $\\frac{1}{1.5}$ of their original values. Identify the type and find $K_I'$ (the inhibitor's dissociation constant from ES).",
+     "a_zh": "平行线、$V_{\\max}$ 与 $K_m$ 同比例下降：反竞争性。$\\alpha'=1.5=1+\\frac{1}{K_I'}$，$K_I'=2\\ \\mu$M。",
+     "a_en": "Parallel lines with $V_{\\max}$ and $K_m$ falling by the same factor: uncompetitive. $\\alpha'=1.5=1+\\frac{1}{K_I'}$, so $K_I'=2\\ \\mu$M."
+    },
+    {
+     "q_zh": "（较难）甲醇中毒的危害来自乙醇脱氢酶（ADH）把甲醇氧化成甲醛。设 ADH 对甲醇的 $K_m=10$ mM，乙醇作为竞争性抑制剂的 $K_I=1$ mM。患者血中甲醇 5 mM、给予乙醇使其维持 20 mM。甲醇氧化速率降为无乙醇时的百分之几？（假设米氏动力学、浓度在所考虑时段内不变、乙醇只以竞争性方式起作用。）",
+     "q_en": "(Harder) Methanol poisoning harms because alcohol dehydrogenase (ADH) oxidises methanol to formaldehyde. Assume ADH's $K_m$ for methanol is 10 mM and ethanol is a competitive inhibitor with $K_I=1$ mM. A patient has 5 mM blood methanol and is given ethanol to hold it at 20 mM. To what percentage of the no-ethanol rate does methanol oxidation fall? (Assume Michaelis–Menten kinetics, concentrations constant over the period, and ethanol acting only competitively.)",
+     "a_zh": "$\\alpha=1+\\frac{20}{1}=21$。比值 $\\frac{v_I}{v_0}=\\frac{K_m+[S]}{\\alpha K_m+[S]}=\\frac{10+5}{210+5}=\\frac{15}{215}\\approx0.070$，即约 7%。甲醇氧化变慢，多数甲醇得以原样经肾排出，减少有毒甲醛和甲酸的生成。",
+     "a_en": "$\\alpha=1+\\frac{20}{1}=21$. Ratio $\\frac{v_I}{v_0}=\\frac{K_m+[S]}{\\alpha K_m+[S]}=\\frac{10+5}{210+5}=\\frac{15}{215}\\approx0.070$, about 7%. Slower oxidation lets most methanol leave unchanged through the kidneys, reducing toxic formaldehyde and formic acid."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "血红蛋白氧饱和度用希尔方程 $Y=\\frac{p^n}{P_{50}^n+p^n}$ 描述，取 $n=2.8$，$P_{50}=26$ mmHg（$p$ 为氧分压）。求肺部（$p=100$ mmHg）与活动组织（$p=20$ mmHg）的饱和度，以及从肺到组织卸载的氧占最大携氧量的比例。",
+     "q_en": "Hemoglobin O2 saturation follows the Hill equation $Y=\\frac{p^n}{P_{50}^n+p^n}$ with $n=2.8$ and $P_{50}=26$ mmHg ($p$ = O2 partial pressure). Find the saturation in the lungs ($p=100$ mmHg) and in active tissue ($p=20$ mmHg), and the fraction of maximum O2 capacity unloaded from lungs to tissue.",
+     "a_zh": "$(100/26)^{2.8}\\approx43.5$，$Y\\approx\\frac{43.5}{44.5}\\approx0.98$。$(20/26)^{2.8}\\approx0.48$，$Y\\approx\\frac{0.48}{1.48}\\approx0.32$。卸载 $0.98-0.32\\approx0.65$，即约 65%。协同性（$n>1$）让饱和度在这一分压范围内急剧变化。",
+     "a_en": "$(100/26)^{2.8}\\approx43.5$, $Y\\approx\\frac{43.5}{44.5}\\approx0.98$. $(20/26)^{2.8}\\approx0.48$, $Y\\approx\\frac{0.48}{1.48}\\approx0.32$. Unloaded: $0.98-0.32\\approx0.65$, about 65%. Cooperativity ($n>1$) makes saturation change steeply over this pressure range.",
+     "from_zh": "第7课：肌红蛋白、血红蛋白与协同性",
+     "from_en": "Lesson 7: Myoglobin, hemoglobin and cooperativity"
+    },
+    {
+     "q_zh": "甘氨酸的 $\\text{p}K_{a1}=2.34$（羧基），$\\text{p}K_{a2}=9.60$（氨基）。求等电点 pI，并写出 pH 1 与 pH 12 时的主要形式与净电荷。（25 °C，水溶液。）",
+     "q_en": "Glycine has $\\text{p}K_{a1}=2.34$ (carboxyl) and $\\text{p}K_{a2}=9.60$ (amino). Find its isoelectric point pI and give the main form and net charge at pH 1 and pH 12. (25 °C, aqueous solution.)",
+     "a_zh": "$\\text{pI}=\\frac{2.34+9.60}{2}=5.97$。pH 1（低于 $\\text{p}K_{a1}$）：$\\text{H}_3\\text{N}^+\\text{-CH}_2\\text{-COOH}$，净电荷约 +1。pH 12（高于 $\\text{p}K_{a2}$）：$\\text{H}_2\\text{N-CH}_2\\text{-COO}^-$，净电荷约 −1。",
+     "a_en": "$\\text{pI}=\\frac{2.34+9.60}{2}=5.97$. At pH 1 (below $\\text{p}K_{a1}$): $\\text{H}_3\\text{N}^+\\text{-CH}_2\\text{-COOH}$, net charge about +1. At pH 12 (above $\\text{p}K_{a2}$): $\\text{H}_2\\text{N-CH}_2\\text{-COO}^-$, net charge about −1.",
+     "from_zh": "第3课：氨基酸",
+     "from_en": "Lesson 3: Amino acids"
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "zh": "普通物理学",
+   "en": "General Physics",
+   "refs": "MIT 8.01/8.02 · Princeton PHY 103/104 · Stanford Physics 41/43 · Halliday, Resnick & Walker《Fundamentals of Physics》 · Kleppner & Kolenkow《An Introduction to Mechanics》 · Purcell《Electricity and Magnetism》",
+   "lesson_no": 10,
+   "total": 34,
+   "lesson": 9,
+   "title_zh": "质心与变质量系统",
+   "title_en": "Center of mass and variable mass",
+   "reading": "Halliday, Resnick & Walker, Fundamentals of Physics Ch. 9 §9.1–9.2 (center of mass, Newton's second law for a system), §9.9 (rockets) · MIT 8.01 (center of mass; rocket problem) · Kleppner & Kolenkow, An Introduction to Mechanics Ch. 4 (momentum, variable mass) · Princeton PHY 103",
+   "lecture": [
+    [
+     "h",
+     "1. 质心的定义",
+     "1. Definition of the center of mass"
+    ],
+    [
+     "p",
+     "质点系的质心位置是按质量加权的平均位置。连续物体用积分。例：2 kg 质点在 $x=0$，6 kg 质点在 $x=4$ m，$x_{\\text{cm}}=\\frac{2\\cdot0+6\\cdot4}{8}=3$ m，靠近重的一端。均匀细杆的质心在中点；对线密度 $\\lambda=kx$（$0\\le x\\le L$）的不均匀杆，$x_{\\text{cm}}=\\frac{\\int_0^L x\\cdot kx\\,dx}{\\int_0^L kx\\,dx}=\\frac{kL^3/3}{kL^2/2}=\\frac{2L}{3}$。",
+     "The center of mass of a system of particles is the mass-weighted average position; for continuous bodies use integrals. Example: 2 kg at $x=0$ and 6 kg at $x=4$ m give $x_{\\text{cm}}=\\frac{2\\cdot0+6\\cdot4}{8}=3$ m, nearer the heavy end. A uniform rod's center of mass is at its midpoint; for a rod with linear density $\\lambda=kx$ ($0\\le x\\le L$), $x_{\\text{cm}}=\\frac{\\int_0^L x\\cdot kx\\,dx}{\\int_0^L kx\\,dx}=\\frac{kL^3/3}{kL^2/2}=\\frac{2L}{3}$."
+    ],
+    [
+     "m",
+     "\\vec r_{\\text{cm}}=\\frac{1}{M}\\sum_i m_i\\vec r_i,\\qquad \\vec r_{\\text{cm}}=\\frac{1}{M}\\int\\vec r\\,dm,\\qquad M=\\sum_i m_i"
+    ],
+    [
+     "h",
+     "2. 质心的运动",
+     "2. Motion of the center of mass"
+    ],
+    [
+     "p",
+     "对质心位置求两次时间导数，得 $M\\vec a_{\\text{cm}}=\\sum_i m_i\\vec a_i=\\sum\\vec F$。内力按牛顿第三定律成对抵消，只剩外力：$M\\vec a_{\\text{cm}}=\\vec F_{\\text{ext}}$，且总动量 $\\vec P=M\\vec v_{\\text{cm}}$。所以，空中爆炸的炮弹（忽略空气阻力）碎片四散，但质心仍沿原抛物线运动；外力为零时质心保持静止或匀速。",
+     "Differentiating the center-of-mass position twice gives $M\\vec a_{\\text{cm}}=\\sum_i m_i\\vec a_i=\\sum\\vec F$. Internal forces cancel in Newton's-third-law pairs, leaving only external forces: $M\\vec a_{\\text{cm}}=\\vec F_{\\text{ext}}$, and total momentum $\\vec P=M\\vec v_{\\text{cm}}$. So when a shell explodes in mid-air (ignoring air resistance), the fragments scatter but the center of mass keeps following the original parabola; with zero external force it stays at rest or moves uniformly."
+    ],
+    [
+     "p",
+     "例：静止在水面上的 120 kg 小船上，60 kg 的人从船尾走到船头，相对船走了 4 m。忽略水的阻力。系统水平方向不受外力，质心不动。设船后退 $d$，人对地前进 $4-d$：$60(4-d)-120d=0$，得 $d=\\frac43$ m，人对地前进 $\\frac83$ m。",
+     "Example: a 60 kg person walks 4 m (relative to the boat) from stern to bow of a 120 kg boat initially at rest on water. Ignore water resistance. No horizontal external force acts, so the center of mass stays put. If the boat moves back $d$, the person moves forward $4-d$ relative to the ground: $60(4-d)-120d=0$, so $d=\\frac43$ m, and the person moves $\\frac83$ m relative to the ground."
+    ],
+    [
+     "h",
+     "3. 变质量系统：火箭方程",
+     "3. Variable mass: the rocket equation"
+    ],
+    [
+     "p",
+     "火箭质量 $M$、速度 $v$，在 $dt$ 内以相对火箭的速度 $u$ 向后喷出质量 $|dM|$（$dM<0$）。在无外力时，该瞬间系统总动量守恒：$Mv=(M+dM)(v+dv)+(-dM)(v-u)$。展开并略去二阶小量 $dM\\,dv$，得 $M\\,dv=-u\\,dM$。从初质量 $M_0$ 积分到末质量 $M_f$：",
+     "A rocket of mass $M$ and speed $v$ ejects mass $|dM|$ ($dM<0$) backward at speed $u$ relative to itself during $dt$. With no external force, the momentum of the system is conserved over that instant: $Mv=(M+dM)(v+dv)+(-dM)(v-u)$. Expanding and dropping the second-order term $dM\\,dv$ gives $M\\,dv=-u\\,dM$. Integrating from initial mass $M_0$ to final mass $M_f$:"
+    ],
+    [
+     "m",
+     "\\Delta v=u\\ln\\frac{M_0}{M_f},\\qquad \\text{thrust}=u\\left|\\frac{dM}{dt}\\right|"
+    ],
+    [
+     "p",
+     "例：$u=3000$ m/s，质量比 $\\frac{M_0}{M_f}=4$，则 $\\Delta v=3000\\ln4\\approx4160$ m/s。速度只随质量比对数增长，所以要很大的燃料比例；这也是多级火箭抛掉空壳的原因。若燃料以 100 kg/s 喷出，推力为 $3000\\times100=3\\times10^5$ N。",
+     "Example: $u=3000$ m/s and mass ratio $\\frac{M_0}{M_f}=4$ give $\\Delta v=3000\\ln4\\approx4160$ m/s. Speed grows only with the logarithm of the mass ratio, so a huge fuel fraction is needed, which is why multistage rockets drop empty stages. Burning 100 kg/s gives a thrust of $3000\\times100=3\\times10^5$ N."
+    ],
+    [
+     "key",
+     "核心：$\\vec r_{\\text{cm}}=\\frac1M\\sum m_i\\vec r_i$；$M\\vec a_{\\text{cm}}=\\vec F_{\\text{ext}}$，内力不影响质心运动；火箭 $\\Delta v=u\\ln\\frac{M_0}{M_f}$，推力 $=u|\\dot M|$。",
+     "Key: $\\vec r_{\\text{cm}}=\\frac1M\\sum m_i\\vec r_i$; $M\\vec a_{\\text{cm}}=\\vec F_{\\text{ext}}$, so internal forces do not move the center of mass; for rockets $\\Delta v=u\\ln\\frac{M_0}{M_f}$ and thrust $=u|\\dot M|$."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第9课回顾：动量 $\\vec p=m\\vec v$，冲量 $\\vec J=\\int\\vec F\\,dt=\\Delta\\vec p$；外力为零时总动量守恒；完全非弹性碰撞后共速 $v=\\frac{m_1v_1+m_2v_2}{m_1+m_2}$，动能有损失；弹性碰撞动能也守恒。",
+     "Lesson 9 recap: momentum $\\vec p=m\\vec v$, impulse $\\vec J=\\int\\vec F\\,dt=\\Delta\\vec p$; total momentum is conserved with no external force; a perfectly inelastic collision gives common speed $v=\\frac{m_1v_1+m_2v_2}{m_1+m_2}$ and loses kinetic energy; an elastic collision also conserves kinetic energy."
+    ],
+    [
+     "p",
+     "第8课回顾：保守力做功与路径无关，可定义势能 $U$（重力 $U=mgh$，弹簧 $U=\\frac12kx^2$）；只有保守力做功时 $K+U$ 守恒。",
+     "Lesson 8 recap: work by a conservative force is path-independent, defining potential energy $U$ (gravity $U=mgh$, spring $U=\\frac12kx^2$); when only conservative forces do work, $K+U$ is conserved."
+    ],
+    [
+     "m",
+     "\\vec J=\\Delta\\vec p,\\qquad v_{\\text{inelastic}}=\\frac{m_1v_1+m_2v_2}{m_1+m_2},\\qquad K+U=\\text{const}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "三个质点：1 kg 在 $(0,0)$，2 kg 在 $(2,0)$，3 kg 在 $(0,3)$（单位 m）。求质心坐标。",
+     "q_en": "Three particles: 1 kg at $(0,0)$, 2 kg at $(2,0)$, 3 kg at $(0,3)$ (in m). Find the center of mass.",
+     "a_zh": "$M=6$ kg。$x_{\\text{cm}}=\\frac{1\\cdot0+2\\cdot2+3\\cdot0}{6}=\\frac23$ m，$y_{\\text{cm}}=\\frac{0+0+3\\cdot3}{6}=1.5$ m。",
+     "a_en": "$M=6$ kg. $x_{\\text{cm}}=\\frac{1\\cdot0+2\\cdot2+3\\cdot0}{6}=\\frac23$ m, $y_{\\text{cm}}=\\frac{0+0+3\\cdot3}{6}=1.5$ m."
+    },
+    {
+     "q_zh": "在深空（不计重力和其他外力）中，火箭初质量 10,000 kg，其中燃料 7,000 kg，喷气相对火箭速度 2500 m/s。燃料全部烧完后速度增加多少？（$\\ln\\frac{10}{3}\\approx1.204$）",
+     "q_en": "In deep space (no gravity or other external forces), a rocket starts at 10,000 kg, of which 7,000 kg is fuel, with exhaust speed 2500 m/s relative to the rocket. How much does its speed increase when all the fuel is burned? ($\\ln\\frac{10}{3}\\approx1.204$)",
+     "a_zh": "$M_f=3000$ kg，$\\Delta v=2500\\ln\\frac{10000}{3000}=2500\\times1.204\\approx3010$ m/s。",
+     "a_en": "$M_f=3000$ kg, so $\\Delta v=2500\\ln\\frac{10000}{3000}=2500\\times1.204\\approx3010$ m/s."
+    },
+    {
+     "q_zh": "一枚 10 kg 炮弹从地面 $x=0$ 处发射，初速度水平分量 20 m/s、竖直分量 19.6 m/s（$g=9.8\\ \\text{m/s}^2$，忽略空气阻力，地面水平）。在最高点炸成质量相等的两块，其中一块爆炸后速度恰为零。另一块落在哪里？",
+     "q_en": "A 10 kg shell is fired from $x=0$ on level ground with velocity components 20 m/s horizontal and 19.6 m/s vertical ($g=9.8\\ \\text{m/s}^2$, no air resistance). At the top it explodes into two equal pieces, one of which is left at rest just after the explosion. Where does the other land?",
+     "a_zh": "到最高点用时 $\\frac{19.6}{9.8}=2$ s，此时 $x=40$ m，高度 $\\frac{19.6^2}{2\\cdot9.8}=19.6$ m。爆炸瞬间水平动量守恒：$10\\cdot20=5\\cdot0+5v$，$v=40$ m/s（水平）。两块都从静止竖直速度开始下落，用时 2 s。静止那块落在 40 m；另一块落在 $40+40\\times2=120$ m。验证：质心 $\\frac{5\\cdot40+5\\cdot120}{10}=80$ m，正是不爆炸时的射程。",
+     "a_en": "The top is reached after $\\frac{19.6}{9.8}=2$ s at $x=40$ m and height $\\frac{19.6^2}{2\\cdot9.8}=19.6$ m. Horizontal momentum is conserved in the explosion: $10\\cdot20=5\\cdot0+5v$, so $v=40$ m/s horizontally. Both pieces start with zero vertical velocity and fall for 2 s. The resting piece lands at 40 m; the other at $40+40\\times2=120$ m. Check: the center of mass is at $\\frac{5\\cdot40+5\\cdot120}{10}=80$ m, the range without the explosion."
+    },
+    {
+     "q_zh": "（较难）发射台上一枚火箭初质量 $5.0\\times10^5$ kg，喷气相对速度 3000 m/s，燃料消耗率 2000 kg/s，$g=9.8\\ \\text{m/s}^2$，竖直发射，忽略空气阻力。(a) 求推力和起飞瞬间的加速度；(b) 要能离开发射台，燃料消耗率至少多大？",
+     "q_en": "(Harder) A rocket on the pad has initial mass $5.0\\times10^5$ kg, exhaust speed 3000 m/s relative to the rocket, and burns 2000 kg/s; $g=9.8\\ \\text{m/s}^2$, vertical launch, no air resistance. (a) Find the thrust and the acceleration at liftoff. (b) What minimum burn rate is needed to leave the pad?",
+     "a_zh": "(a) 推力 $=3000\\times2000=6.0\\times10^6$ N；重力 $=5.0\\times10^5\\times9.8=4.9\\times10^6$ N；$a=\\frac{(6.0-4.9)\\times10^6}{5.0\\times10^5}=2.2\\ \\text{m/s}^2$。(b) 需要推力 ≥ 重力：$3000\\,|\\dot M|\\ge4.9\\times10^6$，$|\\dot M|\\ge1.63\\times10^3$ kg/s（约 1633 kg/s）。燃料烧掉后质量减小，加速度会逐渐增大。",
+     "a_en": "(a) Thrust $=3000\\times2000=6.0\\times10^6$ N; weight $=5.0\\times10^5\\times9.8=4.9\\times10^6$ N; $a=\\frac{(6.0-4.9)\\times10^6}{5.0\\times10^5}=2.2\\ \\text{m/s}^2$. (b) Thrust must at least equal weight: $3000\\,|\\dot M|\\ge4.9\\times10^6$, so $|\\dot M|\\ge1.63\\times10^3$ kg/s (about 1633 kg/s). As fuel burns the mass falls and the acceleration grows."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "质量 2 kg 的木块静止在光滑水平面上，受 10 N 水平恒力推动前进 5 m。用动能定理求末速度。",
+     "q_en": "A 2 kg block at rest on a frictionless horizontal surface is pushed 5 m by a constant 10 N horizontal force. Use the work–energy theorem to find its final speed.",
+     "a_zh": "$W=Fd=50$ J $=\\frac12mv^2$，$v=\\sqrt{\\frac{2\\cdot50}{2}}=\\sqrt{50}\\approx7.07$ m/s。",
+     "a_en": "$W=Fd=50$ J $=\\frac12mv^2$, so $v=\\sqrt{\\frac{2\\cdot50}{2}}=\\sqrt{50}\\approx7.07$ m/s.",
+     "from_zh": "第7课：功与动能",
+     "from_en": "Lesson 7: Work and kinetic energy"
+    },
+    {
+     "q_zh": "从 20 m 高的悬崖边以 15 m/s 水平抛出一个球（$g=9.8\\ \\text{m/s}^2$，忽略空气阻力，下方地面水平）。求飞行时间和水平距离。",
+     "q_en": "A ball is thrown horizontally at 15 m/s from the edge of a 20 m cliff ($g=9.8\\ \\text{m/s}^2$, no air resistance, level ground below). Find the flight time and horizontal distance.",
+     "a_zh": "竖直方向 $20=\\frac12\\cdot9.8\\,t^2$，$t=\\sqrt{\\frac{40}{9.8}}\\approx2.02$ s。水平距离 $15\\times2.02\\approx30.3$ m。",
+     "a_en": "Vertically $20=\\frac12\\cdot9.8\\,t^2$, so $t=\\sqrt{\\frac{40}{9.8}}\\approx2.02$ s. Horizontal distance $15\\times2.02\\approx30.3$ m.",
+     "from_zh": "第3课：抛体运动与相对运动",
+     "from_en": "Lesson 3: Projectile and relative motion"
+    }
+   ]
+  }
+ ]
+}
