@@ -19,6 +19,13 @@ tag = date.replace("-", "_")
 news = load(f"day_{tag}_news")
 study = load(f"day_{tag}_study")
 syl = load("syllabus")
+# Optional research digest (Bridge RNA and related), added 2026-12-17.
+research = None
+if os.path.exists(os.path.join(SRC, f"day_{tag}_research.py")):
+    research = load(f"day_{tag}_research").RESEARCH
+    assert research["items"], "research digest needs at least one item"
+    for it in research["items"]:
+        assert it.get("kind") in ("new", "context") and it.get("links"), "research item needs kind + links"
 
 subjects = []
 for sid in syl.ORDER:
@@ -32,6 +39,7 @@ assert len(news.POLITICS) == 10 and len(news.SCIENCE) == 10, "need 10 + 10 news 
 day = {"date": date, "built_utc": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ"),
        "note": news.NEWS_NOTE, "politics": news.POLITICS, "science": news.SCIENCE,
        "study": subjects}
+if research: day["research"] = research
 os.makedirs(os.path.join(ROOT, "data", "days"), exist_ok=True)
 with open(os.path.join(ROOT, "data", "days", date + ".json"), "w") as f:
     json.dump(day, f, ensure_ascii=False, indent=1)
