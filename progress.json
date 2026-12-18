@@ -1,39 +1,39 @@
 {
  "subjects": {
   "calc": {
-   "last_lesson_index": 9,
-   "last_title": "隐函数求导与相关变化率",
-   "last_date": "2026-12-17"
+   "last_lesson_index": 10,
+   "last_title": "线性近似与牛顿法",
+   "last_date": "2026-12-18"
   },
   "linalg": {
-   "last_lesson_index": 9,
-   "last_title": "零空间与Ax=0",
-   "last_date": "2026-12-17"
+   "last_lesson_index": 10,
+   "last_title": "Ax=b的完整解",
+   "last_date": "2026-12-18"
   },
   "prob": {
-   "last_lesson_index": 9,
-   "last_title": "方差",
-   "last_date": "2026-12-17"
+   "last_lesson_index": 10,
+   "last_title": "几何、负二项与泊松分布",
+   "last_date": "2026-12-18"
   },
   "genetics": {
-   "last_lesson_index": 9,
-   "last_title": "遗传作图与三点测交",
-   "last_date": "2026-12-17"
+   "last_lesson_index": 10,
+   "last_title": "细菌遗传学",
+   "last_date": "2026-12-18"
   },
   "molbio": {
-   "last_lesson_index": 9,
-   "last_title": "翻译与核糖体",
-   "last_date": "2026-12-17"
+   "last_lesson_index": 10,
+   "last_title": "蛋白质折叠与降解",
+   "last_date": "2026-12-18"
   },
   "biochem": {
-   "last_lesson_index": 9,
-   "last_title": "酶的抑制与调控",
-   "last_date": "2026-12-17"
+   "last_lesson_index": 10,
+   "last_title": "糖类",
+   "last_date": "2026-12-18"
   },
   "physics": {
-   "last_lesson_index": 9,
-   "last_title": "质心与变质量系统",
-   "last_date": "2026-12-17"
+   "last_lesson_index": 10,
+   "last_title": "刚体转动与转动惯量",
+   "last_date": "2026-12-18"
   }
  },
  "history": [
@@ -155,6 +155,18 @@
     "molbio": 9,
     "biochem": 9,
     "physics": 9
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "lessons": {
+    "calc": 10,
+    "linalg": 10,
+    "prob": 10,
+    "genetics": 10,
+    "molbio": 10,
+    "biochem": 10,
+    "physics": 10
    }
   }
  ]

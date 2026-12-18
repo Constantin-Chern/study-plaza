@@ -1,0 +1,1430 @@
+{
+ "date": "2026-12-18",
+ "built_utc": "2026-12-18T06:01Z",
+ "note": {
+  "zh": "本期于美东时间12月18日凌晨（北京时间12月18日下午）发布，覆盖美东12月17日（周四）的事件，并包括北京时间18日中午公布的日本央行决议。BBC、纽约时报、路透社和联合早报的网站拒绝本站的自动抓取；今天链接了两条联合早报原文（中美芯片），一条转引路透社报道的油轮袭击综述，其余为交叉报道同一事件的可信媒体。科学栏目以12月16–17日出版的《科学》《自然》《柳叶刀》与PRL论文为主。",
+  "en": "This edition went out early on Dec. 18 US Eastern time (afternoon of Dec. 18 in Beijing) and covers Thursday, Dec. 17 ET, plus the Bank of Japan decision announced around midday Dec. 18 Beijing time. BBC, NYT, Reuters and Lianhe Zaobao block this site's automated builder; today we link two Lianhe Zaobao originals (US–China chips) and a tanker-attack roundup that credits Reuters, plus credible outlets cross-reporting the same events. Science leans on Science, Nature, The Lancet and PRL papers published Dec. 16–17."
+ },
+ "politics": [
+  {
+   "tag_zh": "中东/能源",
+   "tag_en": "Middle East / Energy",
+   "title_zh": "伊朗一天内袭击至少8艘油轮，为2月冲突升级以来最多；美国原油期货涨近3%至每桶约81美元",
+   "title_en": "Iran hits at least eight tankers in a day, the most since the war escalated in February; US crude jumps nearly 3% to about $81",
+   "zh": "据转引路透社的报道，截至12月17日的24小时内，伊朗在中东袭击了至少8艘油轮，其中6艘满载原油：无人机在伊拉克巴士拉港附近击中两艘（一艘起火、船员撤离），阿曼湾富查伊拉附近两艘受损，霍尔木兹海峡一艘被不明飞行物击中；革命卫队海军宣布对海峡进入“新阶段管理”。亚丁湾一艘多米尼克籍油轮起火，19人获救、7人失踪，疑与胡塞武装有关。背景是美国对伊朗实施石油封锁。当天WTI原油上涨约2.9%至81.5美元左右。为何重要：霍尔木兹海峡承担全球约五分之一的石油海运，航运风险直接推高油价和通胀预期。",
+   "en": "In the 24 hours to Dec. 17, Iran struck at least eight tankers across the Middle East, six of them carrying crude, according to a roundup crediting Reuters: drones hit two near Iraq's Basra port (one caught fire and its crew was evacuated), two were damaged off Fujairah in the Gulf of Oman, and a projectile struck one in the Strait of Hormuz, where the Revolutionary Guards Navy announced a 'new phase of management.' A Dominica-flagged tanker burned in the Gulf of Aden, with 19 rescued and 7 missing, in an attack suspected to be linked to the Houthis. The backdrop is a US oil blockade of Iran. WTI rose about 2.9% to roughly $81.5. Why it matters: about a fifth of seaborne oil passes Hormuz, so shipping risk feeds straight into oil prices and inflation expectations.",
+   "links": [
+    {
+     "label": "Modern Diplomacy（转引路透社）",
+     "url": "https://moderndiplomacy.eu/2026/12/17/iran-strikes-eight-oil-tankers-in-a-single-day-raising-fears-for-global-shipping/"
+    },
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+    },
+    {
+     "label": "Babypips 市场回顾",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+    }
+   ]
+  },
+  {
+   "tag_zh": "美股",
+   "tag_en": "US markets",
+   "title_zh": "英伟达大涨约12%带动美股反弹：标普500涨约3%，纳指涨约4%，道指涨逾1000点",
+   "title_en": "Nvidia's ~12% surge powers a rebound: the S&P 500 gains about 3%, the Nasdaq about 4% and the Dow over 1,000 points",
+   "zh": "在前几天因加息预期和芯片丑闻大跌之后，美股12月17日强劲反弹：标普500涨约3.05%至7198点左右，纳指涨约4%，道指一度涨逾1000点。英伟达大涨近12%，市场认为商务部长卢特尼克的听证会没有带来新的打击，且有报道称Anthropic正洽谈约170亿美元的英伟达芯片采购。美国10年期国债收益率仍升约9个基点至4.995%，美元指数跌0.51%至106.04，黄金涨1.1%至约3702美元。为何重要：收益率逼近5%而股市仍大涨，说明行情高度依赖AI芯片股，波动性很大。",
+   "en": "After days of losses on rate-hike bets and the chip scandal, US stocks rebounded hard on Dec. 17: the S&P 500 rose about 3.05% to roughly 7,198, the Nasdaq about 4%, and the Dow gained more than 1,000 points at one point. Nvidia jumped nearly 12% as traders judged Commerce Secretary Lutnick's hearing to hold no new blow and on reports that Anthropic is discussing about $17bn of Nvidia chip purchases. The 10-year Treasury yield still rose about 9 bp to 4.995%, the dollar index fell 0.51% to 106.04 and gold rose 1.1% to about $3,702. Why it matters: stocks surging while yields near 5% shows how much the market leans on AI chip names, which keeps volatility high.",
+   "links": [
+    {
+     "label": "Yahoo Finance 实时",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    },
+    {
+     "label": "Babypips 市场回顾",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+    }
+   ]
+  },
+  {
+   "tag_zh": "中美/芯片",
+   "tag_en": "US–China / Chips",
+   "title_zh": "卢特尼克就英伟达芯片流入中国出席参院听证，称走私“必然存在”并把责任指向贝森特与格里尔；贝森特称对华AI芯片上限为H200",
+   "title_en": "Lutnick, grilled over Nvidia chips reaching China, calls smuggling 'certain' and points at Bessent and Greer; Bessent says H200 is the ceiling for AI chip sales to China",
+   "zh": "美国商务部长卢特尼克12月17日出席参议院银行委员会听证。议员们追问英伟达高端AI芯片如何绕过出口管制流入中国，焦点包括新加坡云服务公司Megaspeed，以及特朗普政府从英伟达对华芯片销售中抽取25%的安排；共和党参议员肯尼迪称出口管制“像泰坦尼克号一样漏水”。卢特尼克称芯片走私“必然存在”，并把部分责任推向财长贝森特和贸易代表格里尔。据联合早报，贝森特表示美国不会向中国出售比英伟达H200更先进的AI芯片，但上限会随新处理器推出而提高；特朗普则说他与中国领导人讨论了芯片与AI安全合作，以及伊朗、贸易和朝鲜问题。为何重要：美国对华芯片政策的松紧直接决定全球AI算力格局。",
+   "en": "Commerce Secretary Lutnick testified to the Senate Banking Committee on Dec. 17. Senators pressed him on how Nvidia's top AI chips reached China despite export controls, focusing on the Singapore cloud firm Megaspeed and on the administration's 25% cut of Nvidia's China chip sales; Republican Sen. John Kennedy said controls were 'leaking like the Titanic.' Lutnick called chip smuggling 'certain' and pointed part of the blame at Treasury Secretary Bessent and trade representative Greer. Lianhe Zaobao reports Bessent said the US will not sell China AI chips more advanced than Nvidia's H200, though the cap should rise as newer processors launch, while Trump said he discussed chip and AI-safety cooperation with China's leader, along with Iran, trade and North Korea. Why it matters: how tight US chip policy is toward China shapes the global balance of AI computing power.",
+   "links": [
+    {
+     "label": "联合早报（贝森特：H200上限）",
+     "url": "https://www.zaobao.com/news/world/story20261217-10169752"
+    },
+    {
+     "label": "联合早报（特朗普谈芯片合作）",
+     "url": "https://www.zaobao.com/news/world/story20261217-10166000"
+    },
+    {
+     "label": "Yahoo Finance（听证会）",
+     "url": "https://ca.finance.yahoo.com/news/commerce-secretary-lutnick-testifying-hostile-050326762.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "企业财报",
+   "tag_en": "Earnings",
+   "title_zh": "美光季度营收增长366%至636亿美元、毛利率87%，并指引下季680亿美元；但CEO称出口管制等因素影响需求前景，盘后股价下跌",
+   "title_en": "Micron's revenue soars 366% to $63.6bn with an 87% gross margin and a $68bn guide, but shares fall after hours as the CEO flags export controls weighing on demand",
+   "zh": "存储芯片巨头美光12月17日盘后公布2027财年第一季度（截至12月3日）业绩：营收636.1亿美元，同比增长366%，高于预期的621.6亿；调整后每股收益39.93美元；调整后毛利率87%（一年前为56.8%），自由现金流365亿美元。下季营收指引680亿美元（±15亿），也高于预期。但CEO梅赫罗特拉表示，出口管制许可、数据中心规则与融资以及疲弱的消费市场“影响了我们的需求前景”，股价在常规交易涨7.6%后盘后下跌约4%–8%。为何重要：AI数据中心对高带宽内存的需求是这轮芯片景气的核心，美光的措辞被视为周期见顶风险的信号。",
+   "en": "Memory-chip maker Micron reported fiscal Q1 2027 (quarter to Dec. 3) after the close on Dec. 17: revenue of $63.61bn, up 366% from a year earlier and above the $62.16bn expected; adjusted EPS of $39.93; an adjusted gross margin of 87% (56.8% a year ago); and $36.5bn of free cash flow. It guided next-quarter revenue to $68bn (±$1.5bn), also above forecasts. But CEO Sanjay Mehrotra said export-control licensing, data-center rules and financing, and weak consumer markets 'have impacted our demand outlook,' and the stock fell roughly 4–8% after hours following a 7.6% gain in regular trading. Why it matters: AI data-center demand for high-bandwidth memory drives this chip boom, and Micron's wording was read as a sign of cycle-peak risk.",
+   "links": [
+    {
+     "label": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+    },
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
+    },
+    {
+     "label": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-sinks-6-record-quarter-224900508.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "欧洲央行",
+   "tag_en": "Central banks",
+   "title_zh": "欧洲央行加息25个基点至2.75%，今年第三次加息；英国央行以5比4意外按兵不动维持4%",
+   "title_en": "The ECB raises its deposit rate 25 bp to 2.75%, its third hike this year; the Bank of England surprises by holding at 4% on a 5–4 vote",
+   "zh": "12月17日，欧洲央行如期把存款便利利率上调25个基点至2.75%（主要再融资利率2.90%），这是2026年第三次加息；工作人员预测2026和2027年整体通胀均为3.1%，11月欧元区通胀为3.7%。拉加德没有承诺下一步加息。同日英国央行以5比4的投票维持4%不变，4名委员主张加息至4.25%，与市场普遍预期的加息相反，英镑一度跌约0.6%至20个月低点。挪威央行也维持4.5%不变，但称可能需要加息。为何重要：全球主要央行在能源涨价下重回加息周期，借贷成本上升会拖累增长。",
+   "en": "On Dec. 17 the ECB raised its deposit facility rate 25 bp to 2.75% as expected (main refinancing rate 2.90%), its third hike of 2026; staff see headline inflation at 3.1% in both 2026 and 2027, and November euro-area inflation was 3.7%. Lagarde made no promise of another move. The Bank of England, by contrast, held Bank Rate at 4% on a 5–4 vote, with four members wanting 4.25%, defying the widely expected hike; sterling briefly fell about 0.6% to a 20-month low. Norway's central bank also held at 4.5% but said a hike may become necessary. Why it matters: major central banks are back in a tightening cycle as energy prices rise, and higher borrowing costs weigh on growth.",
+   "links": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+     "label": "investingLive",
+     "url": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/"
+    },
+    {
+     "label": "Babypips 市场回顾",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+    }
+   ]
+  },
+  {
+   "tag_zh": "日本央行",
+   "tag_en": "Japan",
+   "title_zh": "日本央行以7比2投票加息至1.5%，为31年来最高，并称将继续加息",
+   "title_en": "The Bank of Japan raises rates to 1.5% on a 7–2 vote, a 31-year high, and signals more hikes",
+   "zh": "日本央行12月18日把政策利率从1.25%上调至1.50%，12月21日生效，为约31年来最高，也是2026年第三次加息。政策委员会以7比2通过，浅田统一郎和佐藤绫野主张维持不变。央行称将根据经济、物价和金融状况继续加息，并认为基础通胀已大体处于2%目标附近；11月全国CPI同比2.5%，剔除生鲜食品后2.6%。下次会议在2027年1月22日。为何重要：日本是全球最大的债权国之一，利率上升可能让日本资金回流，影响美债和全球资产价格；美元兑日元仍在161附近。",
+   "en": "On Dec. 18 the Bank of Japan raised its policy rate from 1.25% to 1.50%, effective Dec. 21, the highest in about 31 years and its third hike of 2026. The board voted 7–2, with Toichiro Asada and Ayano Sato wanting no change. The BoJ said it will keep raising rates in line with the economy, prices and financial conditions and now sees underlying inflation as broadly at its 2% target; November national CPI rose 2.5% year on year, 2.6% excluding fresh food. The next meeting is Jan. 22, 2027. Why it matters: Japan is one of the world's largest creditors, so higher rates at home could pull money back from abroad and move US Treasuries and global asset prices; the dollar still trades near 161 yen.",
+   "links": [
+    {
+     "label": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+    },
+    {
+     "label": "investingLive 亚太综述",
+     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "美国政治",
+   "tag_en": "US politics",
+   "title_zh": "国会推翻特朗普对第二部爱泼斯坦文件法案的否决：众院415比5，参院跟进，为其第二任期首次被推翻",
+   "title_en": "Congress overrides Trump's veto of the second Epstein files bill: 415–5 in the House, then the Senate, the first override of his second term",
+   "zh": "12月17日，众议院以415比5推翻特朗普对《爱泼斯坦文件透明法》第二部法案的否决，参议院随后跟进。该法案允许受害者、国会议员和州总检察长起诉司法部，追讨在前一部法律要求公开后仍被扣留的爱泼斯坦档案。特朗普此前称其为“旧闻”并警告“爱泼斯坦陷阱”。这是特朗普第二任期内首次否决被推翻，也是2021年1月以来国会首次推翻否决；据CNBC，司法部副部长布兰奇称司法部计划提出法律挑战。为何重要：两党罕见联手反对总统，显示他在国会的影响力在下届国会换届前减弱。",
+   "en": "On Dec. 17 the House voted 415–5 to override Trump's veto of the second Epstein Files Transparency Act, and the Senate followed. The bill lets victims, members of Congress and state attorneys general sue the Justice Department over Epstein records still withheld after an earlier law required their release. Trump had called it 'old, yesterday's news' and warned of an 'Epstein Trap.' It is the first override of his second term and the first by Congress since January 2021; CNBC reports Deputy Attorney General Blanche said the department plans a legal challenge. Why it matters: a rare bipartisan rebuke shows the president's grip on Congress loosening before the new Congress takes over.",
+   "links": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+    },
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/"
+    },
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "美国国防",
+   "tag_en": "US defence",
+   "title_zh": "众议院一周内第三次否决1.14万亿美元国防授权法案，65年来每年通过的纪录面临中断",
+   "title_en": "The House rejects the $1.14tn defence bill for the third time in a week, putting a 65-year streak at risk",
+   "zh": "众议院本周第三次否决规模1.14万亿美元的《国防授权法案》（NDAA）。民主党领导层呼吁投反对票，理由是法案没有限制对伊朗战争的拨款；部分共和党人也有不满。NDAA自1961年以来每年都获通过，若今年失败将打破65年的纪录，影响军人加薪等条款。参议院共和党人表示可能推进自己的版本。为何重要：伊朗战争的拨款争议已经开始阻断美国最基本的国防立法，法案中还包括此前荷兰要求删除的限制ASML对华出口的条款。",
+   "en": "The House rejected the $1.14 trillion National Defense Authorization Act for the third time in a week. Democratic leaders urged a no vote because the bill does not limit funding for the war with Iran, and some Republicans also objected. The NDAA has passed every year since 1961, so failure would break a 65-year streak and stall provisions such as troop pay raises. Senate Republicans say they may move their own version. Why it matters: the fight over Iran war funding is now blocking the most routine US defence legislation, which also carries the chip-export provisions that the Netherlands lobbied against.",
+   "links": [
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/"
+    },
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136"
+    }
+   ]
+  },
+  {
+   "tag_zh": "联合国",
+   "tag_en": "United Nations",
+   "title_zh": "安理会第11轮秘书长非正式投票仍无结果，联合国或首次任命临时秘书长",
+   "title_en": "The Security Council's 11th straw poll fails to pick a secretary-general, raising the prospect of the UN's first interim chief",
+   "zh": "古特雷斯的任期将于12月31日结束，但安理会12月16日举行的第11轮非正式投票仍未选出继任者：每位候选人都遭到至少一个常任理事国反对，哥斯达黎加的格林斯潘得票领先。外交官正考虑任命临时负责人，可能是亚美尼亚籍联合国官员阿贝良。为何重要：大国对立已经让联合国连最高行政职位都难以达成一致，临时领导人将削弱联合国在中东、乌克兰等危机中的斡旋能力。",
+   "en": "António Guterres's term ends Dec. 31, but the Security Council's 11th informal straw poll on Dec. 16 again failed to produce a successor: every candidate faces opposition from at least one permanent member, with Costa Rica's Rebeca Grynspan leading. Diplomats are weighing an interim caretaker, likely Armenian UN official Movses Abelian. Why it matters: great-power rivalry now blocks agreement even on the UN's top job, and a caretaker would weaken the UN's mediating role in crises from the Middle East to Ukraine.",
+   "links": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+    },
+    {
+     "label": "El País English",
+     "url": "https://english.elpais.com/international/2026-12-16/time-is-running-out-in-the-race-for-the-un-deadlock-among-major-powers-increases-likelihood-of-an-interim-leadership.html"
+    },
+    {
+     "label": "KSAT (AP)",
+     "url": "https://www.ksat.com/news/world/2026/12/16/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "经济数据",
+   "tag_en": "Economic data",
+   "title_zh": "美国数据分化：初请失业金降至18.1万人，但11月新屋开工和许可均仅119万套，费城联储指数跌至2.3",
+   "title_en": "Mixed US data: jobless claims fall to 181,000, but November housing starts and permits sink to 1.19m and the Philly Fed index drops to 2.3",
+   "zh": "12月17日公布的美国数据冷热不一：截至12月12日当周首次申领失业救济人数降至18.1万（预期19万），显示就业市场仍紧；但11月新屋开工119万套（预期128万）、建筑许可119万（预期131万），费城联储制造业指数仅2.3（预期11），11月成屋待售指数下降0.6%；进口价格环比上涨0.8%（预期下降0.3%），与油价上涨一致。为何重要：在美联储考虑1月再次加息之际，劳动力紧张与通胀压力支持加息，而高利率对房地产的打击已经清晰可见。",
+   "en": "US data released Dec. 17 pointed in different directions: initial jobless claims for the week to Dec. 12 fell to 181,000 (190,000 expected), a sign of a still-tight labour market; but November housing starts were 1.19m (1.28m expected) and building permits 1.19m (1.31m expected), the Philadelphia Fed manufacturing index was just 2.3 (11 expected) and pending home sales fell 0.6%; import prices rose 0.8% month on month (a 0.3% fall expected), in line with rising oil. Why it matters: as the Fed weighs another hike in January, a tight labour market and import inflation argue for tightening, while the damage high rates are doing to housing is already plain.",
+   "links": [
+    {
+     "label": "Babypips 市场回顾",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+    },
+    {
+     "label": "Yahoo Finance 实时",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    }
+   ]
+  }
+ ],
+ "science": [
+  {
+   "tag_zh": "数学/人工智能",
+   "tag_en": "Mathematics / AI",
+   "title_zh": "《科学》把“人工智能改变数学”评为2026年度突破，包括尚待独立核验的黎曼猜想证明",
+   "title_en": "Science names AI's transformation of mathematics its 2026 Breakthrough of the Year, including a still-unverified proof of the Riemann hypothesis",
+   "zh": "《科学》杂志12月17日公布2026年度突破：人工智能对数学的改造。今年AI系统生成了数百篇数学论文，挑战了理论计算机科学中的一些长期假设，并在年底给出了对有167年历史的黎曼猜想（关于素数分布）的证明。杂志也强调，很多AI生成的证明极其复杂，尚未经过独立研究者的严格验证；数学家的角色正在从“自己证明”转向“提出问题、检查和理解证明”。为何重要：年度突破的评选反映科学界的共识，AI正在改变数学研究的方式，而如何验证机器证明成为新难题。",
+   "en": "On Dec. 17 Science named its 2026 Breakthrough of the Year: AI's transformation of mathematics. This year AI systems generated hundreds of mathematical manuscripts, challenged long-held assumptions in theoretical computer science, and late in the year produced a proof of the 167-year-old Riemann hypothesis on the distribution of primes. The journal stresses that many AI-generated proofs are extremely complex and have not yet been rigorously verified by independent researchers, and that mathematicians' role is shifting from proving things themselves toward posing questions and checking and understanding proofs. Why it matters: the pick reflects a broad view that AI is changing how mathematics is done, and that verifying machine proofs is now a central problem.",
+   "links": [
+    {
+     "label": "AAAS 新闻稿（BrightSurf 转载）",
+     "url": "https://www.brightsurf.com/news/LDE2ZQ08/breakthrough-of-the-year-ais-transformation-of-mathematics.html"
+    },
+    {
+     "label": "El.kz",
+     "url": "https://el.kz/en/science-names-ais-revolution-in-math-2026-breakthrough-of-the-year_400057159/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "医学/抗生素",
+   "tag_en": "Medicine / Antibiotics",
+   "title_zh": "《自然》：萨斯喀彻温省麦田土壤中发现新抗生素saskemycin，结合核糖体上从未被药物利用的位点，专杀结核分枝杆菌",
+   "title_en": "Nature: saskemycin, a new antibiotic from Saskatchewan wheat-field soil, binds an unused ribosome site and selectively kills TB mycobacteria",
+   "zh": "麦克马斯特大学Gerry Wright团队从加拿大里贾纳附近一块麦田的土壤样本中分离出新抗生素saskemycin。它在极低浓度下就能迅速杀死结核分枝杆菌，却几乎不伤害大多数肠道细菌。机制很新：药物卡在核糖体一个临床药物从未结合过的位点，核糖体仍能移动却抓不住tRNA，蛋白质合成停止；而其他细菌有一种酶能给该位点加上阻断性化学标记，分枝杆菌缺少这种酶，这解释了选择性，也可能让耐药更难出现。局限：小鼠实验中原分子有毒（归因于带正电的尾巴），改造版正在开发。为何重要：结核病每年仍导致100多万人死亡，耐药株急需新药。",
+   "en": "Gerry Wright's team at McMaster University isolated a new antibiotic, saskemycin, from a soil sample taken in a wheat field near Regina, Canada. It kills TB-causing mycobacteria quickly at vanishingly small concentrations yet spares most gut bacteria. The mechanism is new: the drug lodges in a ribosome site no clinical drug uses, so the ribosome still moves but cannot grip incoming tRNAs and protein synthesis stops; other bacteria have an enzyme that adds a blocking chemical tag at that site, but mycobacteria lack it, which explains the selectivity and may make resistance harder to evolve. Limitation: the original molecule was toxic in mice (blamed on its positively charged tail), and a redesigned version is in development. Why it matters: TB still kills more than a million people a year, and drug-resistant strains badly need new drugs.",
+   "links": [
+    {
+     "label": "DOI: 10.1038/s41586-026-11422-6",
+     "url": "https://doi.org/10.1038/s41586-026-11422-6"
+    },
+    {
+     "label": "Science News",
+     "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+    }
+   ]
+  },
+  {
+   "tag_zh": "临床试验",
+   "tag_en": "Clinical trial",
+   "title_zh": "《柳叶刀》REMAP-CAP：首个针对重症流感的随机试验发现，奥司他韦（达菲）未改善生存，90天死亡率反而偏高",
+   "title_en": "The Lancet (REMAP-CAP): the first randomised trial in critically ill flu patients finds oseltamivir (Tamiflu) did not improve survival, with higher 90-day mortality",
+   "zh": "REMAP-CAP适应性平台试验在18个国家139家医院纳入442名实验室确诊流感的重症患者，随机分配到奥司他韦5天、10天或不用抗病毒药。90天死亡率：不用药组17/124（约14%），5天组32/162（约20%），10天组30/155（约19%）；合并调整后，每治疗100人约多5人死亡，合理范围从几乎无差别到近10人。作者提醒：试验为开放标签、设计目的是检验获益而非解释伤害，用药组基线病情更重，且多数患者用药较晚，结论不适用于早期治疗和儿童。为何重要：这挑战了ICU里对重症流感常规使用达菲的做法。",
+   "en": "The REMAP-CAP adaptive platform trial enrolled 442 critically ill patients with lab-confirmed influenza at 139 hospitals in 18 countries, randomising them to 5 or 10 days of oseltamivir or no antiviral. 90-day mortality was 17/124 (about 14%) with no antiviral, 32/162 (about 20%) with 5 days and 30/155 (about 19%) with 10 days; pooled and adjusted, about 5 more deaths per 100 treated, with a plausible range from almost no difference to nearly 10. Caveats: the trial was open-label and built to test benefit, not explain harm; treated groups were sicker at baseline; and most patients were treated late, so the results do not apply to early treatment or to children. Why it matters: it challenges routine Tamiflu use for severe flu in intensive care.",
+   "links": [
+    {
+     "label": "The Lancet",
+     "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02249-X/fulltext"
+    },
+    {
+     "label": "News-Medical",
+     "url": "https://www.news-medical.net/news/20261217/First-randomized-trial-questions-Tamiflu-use-in-critical-care.aspx"
+    }
+   ]
+  },
+  {
+   "tag_zh": "代谢",
+   "tag_en": "Metabolism",
+   "title_zh": "《自然》：被忽视的NAD⁺分解产物OAADPr在禁食时积累，抑制肝脏中链脂肪酸氧化酶ACADM",
+   "title_en": "Nature: OAADPr, an overlooked NAD⁺ breakdown product, builds up during fasting and inhibits the liver fat-burning enzyme ACADM",
+   "zh": "哈佛医学院Marcia Haigis团队发现，去乙酰化酶（sirtuin）反应的副产物O-乙酰-ADP-核糖（OAADPr）并非废物：它与中链酰基辅酶A脱氢酶ACADM结合（Kd约23 µM，Ki约18 µM），阻断其与电子传递黄素蛋白的相互作用，从而抑制中链脂肪酸氧化。禁食16–24小时时，肝脏中降解OAADPr的酶MACROD1减少，OAADPr积累。敲除MACROD1使细胞线粒体OAADPr升高2–3倍、辛酸氧化下降约80%；肝脏特异敲除小鼠在中链脂肪酸生酮饮食下体重增加更多、糖耐量变差。人类GWAS显示MACROD1变异与血清甘油三酯相关，但在人体中的作用尚未验证。为何重要：揭示了NAD⁺代谢直接调控脂肪燃烧的新环节。",
+   "en": "Marcia Haigis's team at Harvard Medical School shows that O-acetyl-ADP-ribose (OAADPr), a byproduct of sirtuin reactions, is not waste: it binds medium-chain acyl-CoA dehydrogenase ACADM (Kd about 23 µM, Ki about 18 µM) and blocks its interaction with electron transfer flavoprotein, suppressing medium-chain fatty acid oxidation. During 16–24 h of fasting, liver levels of MACROD1, the enzyme that degrades OAADPr, fall and OAADPr accumulates. Deleting MACROD1 raised mitochondrial OAADPr two- to threefold and cut octanoate oxidation by about 80% in cells; liver-specific knockout mice on a medium-chain ketogenic diet gained more weight and had worse glucose tolerance. Human GWAS links a MACROD1 variant to serum triglycerides, but the pathway's role in people is untested. Why it matters: it reveals a direct link from NAD⁺ metabolism to fat burning.",
+   "links": [
+    {
+     "label": "DOI: 10.1038/s41586-026-11443-1",
+     "url": "https://doi.org/10.1038/s41586-026-11443-1"
+    },
+    {
+     "label": "Scientific Frontline",
+     "url": "https://www.sflorg.com/2026/12/bchm12162601.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "行星科学",
+   "tag_en": "Planetary science",
+   "title_zh": "《科学》：日本SLIM着陆器在月面发现一块可能来自月幔的“斑点狗”岩石，支持岩浆洋翻转模型",
+   "title_en": "Science: Japan's SLIM lander finds a 'Dalmatian' rock likely from the lunar mantle, supporting a magma-ocean overturn",
+   "zh": "日本宇宙航空研究开发机构（JAXA）的SLIM在2024年实现精准着陆。Ohtake等人分析其相机光谱数据，发现一块绰号“斑点狗”的岩石含有厘米级橄榄石碎屑，镁铁比很高，很可能来自月幔，被一次大型撞击带到地表；同期《科学进展》上Saiki等人研究着陆点附近10块岩石，把它们与岩浆洋分裂、月幔翻转和部分熔融的先后过程联系起来。为何重要：月幔物质极少直接被观测到，这为“月球内部曾经翻转”的模型提供了现场证据。",
+   "en": "JAXA's SLIM made a pinpoint landing in 2024. Analysing its camera spectra, Ohtake et al. identify a rock nicknamed 'Dalmatian' with centimetre-sized olivine clasts of high magnesium-to-iron ratio that most likely come from the lunar mantle, delivered to the surface by a large impact; a companion Science Advances paper by Saiki et al. studies 10 rocks at the landing site and ties them to sequential magma-ocean fragmentation, mantle overturn and partial melting. Why it matters: mantle material is almost never observed directly, so this offers on-the-ground evidence that the Moon's interior once overturned.",
+   "links": [
+    {
+     "label": "DOI: 10.1126/science.ads9600",
+     "url": "https://doi.org/10.1126/science.ads9600"
+    },
+    {
+     "label": "DOI: 10.1126/sciadv.aef2247（Science Advances）",
+     "url": "https://doi.org/10.1126/sciadv.aef2247"
+    },
+    {
+     "label": "EurekAlert!",
+     "url": "https://www.eurekalert.org/news-releases/1155720"
+    }
+   ]
+  },
+  {
+   "tag_zh": "人类演化",
+   "tag_en": "Human evolution",
+   "title_zh": "《科学》：阿曼10.7万–9.5万年前的石器记录了一次“停滞”的走出非洲浪潮，随气候变干而消失",
+   "title_en": "Science: stone tools in Oman dated 107,000–95,000 years ago record a 'stalled' wave out of Africa that vanished as the climate dried",
+   "zh": "Jeffrey Rose等人在阿曼南部三个遗址发现努比亚勒瓦娄哇技术的石器，光释光测年为10.7万–9.5万年前，当时该地区远比今天湿润、多草。这种技术约15万年前从尼罗河谷扩散开来；石器在阿曼突然出现又突然消失，表明这是一次随气候变干而失败的扩散。作者指出，智人在8万年前多次走出非洲，但这些早期扩散没有在现代非洲以外人群中留下可检测的基因痕迹。为何重要：说明人类走出非洲不是一次成功的长征，而是多次受气候左右的尝试。",
+   "en": "Jeffrey Rose and colleagues found Nubian Levallois stone tools at three sites in southern Oman, dated by optically stimulated luminescence to 107,000–95,000 years ago, when the region was far wetter and grassier than today. The technology spread from the Nile Valley about 150,000 years ago; the tools appear and vanish abruptly in Oman, pointing to a single dispersal that failed as the climate dried. The authors note that Homo sapiens left Africa repeatedly before 80,000 years ago, yet those early dispersals left no detectable ancestry in living non-Africans. Why it matters: leaving Africa was not one successful march but many climate-driven attempts.",
+   "links": [
+    {
+     "label": "DOI: 10.1126/science.aeg9511",
+     "url": "https://doi.org/10.1126/science.aeg9511"
+    },
+    {
+     "label": "EurekAlert!",
+     "url": "https://www.eurekalert.org/news-releases/1155722"
+    }
+   ]
+  },
+  {
+   "tag_zh": "进化遗传学",
+   "tag_en": "Evolutionary genetics",
+   "title_zh": "《科学》：群居蜘蛛的突变率比独居近亲低约1.8倍，与“漂变屏障”理论预测相反",
+   "title_en": "Science: social spiders mutate about 1.8 times more slowly than solitary relatives, contrary to the drift-barrier prediction",
+   "zh": "奥胡斯大学Schierup与Bilde团队对7种Stegodyphus蜘蛛（3种群居、4种独居）测序了202组亲子三联体（165组通过质控），直接计数新生突变。三条独立演化出群居的谱系突变率都比独居近亲低约1.8倍。“漂变屏障”假说认为有效种群小的物种突变率应更高，结果正好相反。作者认为原因是繁殖个体少、体型小约40%、产卵少而大，因而生殖细胞分裂次数少，而非DNA修复增强。为何重要：直接测得的突变率挑战了一个主流理论，也提醒我们生活史会影响基因组演化速度。",
+   "en": "Aarhus University teams led by Mikkel Heide Schierup and Trine Bilde sequenced 202 parent–offspring trios (165 passed filtering) from seven Stegodyphus species, three social and four solitary, counting new mutations directly. All three independently social lineages mutate about 1.8-fold more slowly than their solitary relatives. The drift-barrier hypothesis predicts higher mutation rates in species with small effective populations, the opposite of what was found. The authors attribute it to fewer reproducing individuals, about 40% smaller bodies and fewer, larger eggs, hence fewer germline cell divisions, rather than better DNA repair. Why it matters: directly measured rates challenge a leading theory and show life history shapes how fast genomes evolve.",
+   "links": [
+    {
+     "label": "DOI: 10.1126/science.aeb4028",
+     "url": "https://doi.org/10.1126/science.aeb4028"
+    },
+    {
+     "label": "EurekAlert!",
+     "url": "https://www.eurekalert.org/news-releases/1156410"
+    }
+   ]
+  },
+  {
+   "tag_zh": "材料化学",
+   "tag_en": "Materials chemistry",
+   "title_zh": "《科学》：理化学研究所用空气中的CO₂在室温下制成“超分子塑料”，可回收，且受冲击会变硬",
+   "title_en": "Science: RIKEN makes recyclable 'supramolecular plastics' from CO₂ in air at room temperature, including one that stiffens on impact",
+   "zh": "理化学研究所相田卓三团队让胺与CO₂在室温、无压力、无催化剂下反应生成氨基甲酸，再把质子交给胍，形成氨基甲酸根与胍盐之间的“盐桥”，使材料坚固、耐热到140 °C（以往的胺–CO₂产物在温和温度就分解）。用纯CO₂几秒成形，暴露在含0.045% CO₂的空气中数小时也能成形。其中一种材料平时柔软、受锤击瞬间变硬，比商用冲击硬化材料硬约6倍，演示中保护了一颗小番茄。回收时用氢氧化钙溶液拆开盐桥，胺和胍可再用，CO₂变成碳酸钙而不回到空气。为何重要：一条把CO₂固定进实用材料的低能耗路线。",
+   "en": "Takuzo Aida's team at RIKEN reacts amines with CO₂ at room temperature, without pressure or catalysts, to form carbamic acid, which passes a proton to a guanidine; the resulting carbamate–guanidinium 'salt bridges' make the material strong and stable up to 140 °C, whereas earlier amine–CO₂ products fell apart at mild temperatures. With pure CO₂ it forms in seconds, and in air containing 0.045% CO₂ in several hours. One version stays soft but stiffens under a hammer blow, about six times stiffer than a commercial impact-stiffening material, protecting a cherry tomato in a demo. For recycling, calcium hydroxide solution breaks the salt bridges, freeing the amine and guanidine for reuse and locking the CO₂ into calcium carbonate. Why it matters: a low-energy route to fix CO₂ into useful materials.",
+   "links": [
+    {
+     "label": "DOI: 10.1126/science.aeg3072",
+     "url": "https://doi.org/10.1126/science.aeg3072"
+    },
+    {
+     "label": "EurekAlert!",
+     "url": "https://www.eurekalert.org/news-releases/1155575"
+    }
+   ]
+  },
+  {
+   "tag_zh": "生物医学工程",
+   "tag_en": "Biomedical engineering",
+   "title_zh": "《科学》：复旦大学的可吞服“电池面条”在肠道中被磁铁引导对接植入物供电，用完自行降解",
+   "title_en": "Science: Fudan's swallowable 'battery noodles' are magnetically guided to dock with gut implants, power them and then biodegrade",
+   "zh": "复旦大学彭慧胜、孙雪梅团队做出细长柔软、面条状的可降解锌–金电池，利用肠道液体发电。吞下后由磁铁引导到植入物处对接供电，对接准确率最高96%；一根电池可为无线数据传输装置供电约24小时，电量耗尽后脱离并降解，再吞一根替换，即“吃了就充电”。实验在模拟环境以及大鼠和猪模型中完成。同期评论指出，反复对接的耐久性、可能的黏膜损伤和材料累积暴露仍待研究。为何重要：为胃肠道植入式医疗设备提供了无需手术更换电池的方案。",
+   "en": "Huisheng Peng and Xuemei Sun's team at Fudan University built slender, flexible, noodle-shaped biodegradable zinc–gold batteries that generate power from gut fluids. Once swallowed, a magnet guides each one to dock with an implant, with up to 96% targeting accuracy; one battery ran a wireless data transmitter for about 24 hours, then detaches and degrades, and a newly swallowed one takes its place, an 'eat-to-power' scheme. Tests used lab simulations plus rodent and pig models. An accompanying Perspective flags open questions on repeated docking durability, possible mucosal injury and cumulative material exposure. Why it matters: a way to power gut implants without surgery to replace batteries.",
+   "links": [
+    {
+     "label": "DOI: 10.1126/science.aec8672",
+     "url": "https://doi.org/10.1126/science.aec8672"
+    },
+    {
+     "label": "EurekAlert!",
+     "url": "https://www.eurekalert.org/news-releases/1155718"
+    }
+   ]
+  },
+  {
+   "tag_zh": "粒子物理",
+   "tag_en": "Particle physics",
+   "title_zh": "PRL：劳厄–朗之万研究所SuperSUN超冷中子源在超流氦中实现每立方厘米273个中子的创纪录密度",
+   "title_en": "PRL: the ILL's SuperSUN source reaches a record 273 ultracold neutrons per cubic centimetre in superfluid helium",
+   "zh": "超冷中子速度只有每秒几米，可以被材料壁、磁场和重力“装进瓶子”长时间观测。法国格勒诺布尔劳厄–朗之万研究所的SuperSUN用低于0.6 K的同位素纯超流氦-4：约8.9 Å的冷中子在氦中激发一个声子后变成超冷中子。它达到每立方厘米273个中子的未修正原位密度（历史最高），最多储存388万个中子，总产量是原型SUN-2的4.5倍，开放模式下每秒可引出约2.1万个。该文被PRL选为编辑推荐并获Physics专题报道。首个用途是PanEDM实验，搜索中子电偶极矩。为何重要：中子电偶极矩关系到宇宙中物质为何多于反物质，更高的中子密度意味着更灵敏的测量。",
+   "en": "Ultracold neutrons move at only a few metres per second, so walls, magnetic fields and gravity can 'bottle' them for long observation. SuperSUN at the Institut Laue-Langevin in Grenoble uses isotopically pure superfluid helium-4 below 0.6 K: a cold neutron of about 8.9 Å creates a single phonon in the helium and becomes ultracold. It reached an uncorrected in-situ density of 273 neutrons per cm³, the highest ever, stored up to 3.88 million neutrons, produced 4.5 times as many as the SUN-2 prototype and extracted about 21,000 per second in open mode. PRL marked it an Editors' Suggestion and Featured in Physics. Its first user is PanEDM, a search for the neutron electric dipole moment. Why it matters: the neutron EDM bears on why the universe holds more matter than antimatter, and denser neutron samples mean more sensitive measurements.",
+   "links": [
+    {
+     "label": "PRL DOI: 10.1103/r7s2-rsgb",
+     "url": "https://doi.org/10.1103/r7s2-rsgb"
+    },
+    {
+     "label": "EurekAlert!",
+     "url": "https://www.eurekalert.org/news-releases/1156147"
+    }
+   ]
+  }
+ ],
+ "study": [
+  {
+   "id": "calc",
+   "zh": "微积分",
+   "en": "Calculus",
+   "refs": "MIT 18.01/18.02 · Stanford Math 19–21, 51 · Strang《Calculus》(MIT OCW 免费) · Stewart《Calculus》 · Apostol《Calculus》(进阶)",
+   "lesson_no": 11,
+   "total": 36,
+   "lesson": 10,
+   "title_zh": "线性近似与牛顿法",
+   "title_en": "Linear approximation and Newton's method",
+   "reading": "Stewart, Calculus §3.10 (linear approximations and differentials), §4.8 (Newton's method) · Strang, Calculus §3.1–3.2 · MIT 18.01 Lectures 9–10 (linear and quadratic approximation; Newton's method) · Stanford Math 19/20",
+   "lecture": [
+    [
+     "h",
+     "1. 用切线代替曲线",
+     "1. Replacing a curve by its tangent"
+    ],
+    [
+     "p",
+     "在 $x=a$ 附近，可导函数的图像几乎就是它的切线。把切线写成函数，就得到<b>线性近似</b>（也叫线性化）：",
+     "Near $x=a$, the graph of a differentiable function is almost its tangent line. Writing the tangent line as a function gives the <b>linear approximation</b> (linearization):"
+    ],
+    [
+     "m",
+     "f(x)\\approx L(x)=f(a)+f'(a)(x-a)\\qquad (x\\ \\text{near}\\ a)"
+    ],
+    [
+     "p",
+     "例：估计 $\\sqrt{4.1}$。取 $f(x)=\\sqrt x$，$a=4$：$f(4)=2$，$f'(x)=\\frac{1}{2\\sqrt x}$，$f'(4)=\\frac14$。于是 $\\sqrt{4.1}\\approx2+\\frac14(0.1)=2.025$。真实值约 $2.02485$，误差只有 $0.00015$。",
+     "Example: estimate $\\sqrt{4.1}$. Take $f(x)=\\sqrt x$, $a=4$: $f(4)=2$, $f'(x)=\\frac{1}{2\\sqrt x}$, $f'(4)=\\frac14$. So $\\sqrt{4.1}\\approx2+\\frac14(0.1)=2.025$. The true value is about $2.02485$, an error of only $0.00015$."
+    ],
+    [
+     "h",
+     "2. 微分与误差传播",
+     "2. Differentials and error propagation"
+    ],
+    [
+     "p",
+     "记 $dx=\\Delta x$，定义 $dy=f'(x)\\,dx$。$dy$ 是沿切线的变化，近似真实变化 $\\Delta y$。实验中常用它估计测量误差如何传给计算结果。例：球半径测得 $r=10$ cm，误差最多 $\\pm0.1$ cm。$V=\\frac43\\pi r^3$，$dV=4\\pi r^2\\,dr=4\\pi(100)(0.1)\\approx125.7\\ \\text{cm}^3$。相对误差 $\\frac{dV}{V}=3\\frac{dr}{r}=3\\%$：半径的 1% 误差变成体积的 3% 误差。",
+     "Write $dx=\\Delta x$ and define $dy=f'(x)\\,dx$. $dy$ is the change along the tangent and approximates the true change $\\Delta y$. In experiments it estimates how measurement error passes into a computed result. Example: a sphere's radius is measured as $r=10$ cm with error at most $\\pm0.1$ cm. $V=\\frac43\\pi r^3$, so $dV=4\\pi r^2\\,dr=4\\pi(100)(0.1)\\approx125.7\\ \\text{cm}^3$. The relative error is $\\frac{dV}{V}=3\\frac{dr}{r}=3\\%$: a 1% error in radius becomes a 3% error in volume."
+    ],
+    [
+     "h",
+     "3. 误差有多大：二阶项与凹凸性",
+     "3. How big is the error: the second-order term and concavity"
+    ],
+    [
+     "p",
+     "更精确的近似是二次近似 $f(x)\\approx f(a)+f'(a)(x-a)+\\frac{f''(a)}{2}(x-a)^2$（MIT 18.01 第10讲）。所以线性近似的误差约为 $\\frac{f''(a)}{2}(x-a)^2$：离 $a$ 越近，误差按平方缩小。若 $f''>0$（上凸/凹向上），切线在曲线下方，线性近似偏小；若 $f''<0$，偏大。$\\sqrt x$ 凹向下，所以 $2.025$ 略大于真实值。",
+     "A sharper approximation is the quadratic one, $f(x)\\approx f(a)+f'(a)(x-a)+\\frac{f''(a)}{2}(x-a)^2$ (MIT 18.01 Lecture 10). So the error of the linear approximation is about $\\frac{f''(a)}{2}(x-a)^2$: it shrinks like the square of the distance from $a$. If $f''>0$ (concave up) the tangent lies below the curve and the estimate is too small; if $f''<0$ it is too large. $\\sqrt x$ is concave down, so $2.025$ slightly overshoots."
+    ],
+    [
+     "h",
+     "4. 牛顿法：反复用切线找根",
+     "4. Newton's method: using tangents repeatedly to find roots"
+    ],
+    [
+     "p",
+     "要解 $f(x)=0$，从猜测 $x_0$ 出发，令切线 $L(x)=f(x_n)+f'(x_n)(x-x_n)$ 等于 0，解出的 $x$ 作为下一个猜测：",
+     "To solve $f(x)=0$, start from a guess $x_0$, set the tangent line $L(x)=f(x_n)+f'(x_n)(x-x_n)$ equal to 0 and take its solution as the next guess:"
+    ],
+    [
+     "m",
+     "x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}"
+    ],
+    [
+     "p",
+     "例：求 $\\sqrt2$，即 $f(x)=x^2-2$ 的正根，$f'(x)=2x$，$x_0=1$。$x_1=1-\\frac{-1}{2}=1.5$；$x_2=1.5-\\frac{0.25}{3}\\approx1.416667$；$x_3\\approx1.414216$。真实值 $1.41421356\\ldots$。正确的位数大约每步翻倍，这叫<b>二次收敛</b>：若误差为 $e_n$，则 $e_{n+1}\\approx\\frac{f''(r)}{2f'(r)}e_n^2$。",
+     "Example: find $\\sqrt2$, the positive root of $f(x)=x^2-2$, with $f'(x)=2x$ and $x_0=1$. $x_1=1-\\frac{-1}{2}=1.5$; $x_2=1.5-\\frac{0.25}{3}\\approx1.416667$; $x_3\\approx1.414216$. The true value is $1.41421356\\ldots$. The number of correct digits roughly doubles each step, called <b>quadratic convergence</b>: if the error is $e_n$ then $e_{n+1}\\approx\\frac{f''(r)}{2f'(r)}e_n^2$."
+    ],
+    [
+     "ul",
+     [
+      "若某步 $f'(x_n)=0$，切线水平，方法失效。",
+      "初值太远可能跳到别的根，或在两点间来回振荡。",
+      "例：$f(x)=x^{1/3}$ 的根是 0，但牛顿公式给出 $x_{n+1}=-2x_n$，越跳越远。",
+      "实际使用时常先用介值定理（第4课）确定根所在区间，再用牛顿法加速。"
+     ],
+     [
+      "If $f'(x_n)=0$ at some step, the tangent is horizontal and the method breaks down.",
+      "A starting point too far away may jump to another root or oscillate between two points.",
+      "Example: $f(x)=x^{1/3}$ has root 0, but Newton's formula gives $x_{n+1}=-2x_n$, moving ever farther away.",
+      "In practice one first brackets the root with the intermediate value theorem (Lesson 4), then speeds up with Newton's method."
+     ]
+    ],
+    [
+     "key",
+     "核心：$f(x)\\approx f(a)+f'(a)(x-a)$，误差约 $\\frac{f''(a)}{2}(x-a)^2$；$dy=f'(x)dx$ 估计误差传播；牛顿法 $x_{n+1}=x_n-f(x_n)/f'(x_n)$ 在根附近二次收敛。",
+     "Key: $f(x)\\approx f(a)+f'(a)(x-a)$ with error about $\\frac{f''(a)}{2}(x-a)^2$; $dy=f'(x)dx$ estimates error propagation; Newton's method $x_{n+1}=x_n-f(x_n)/f'(x_n)$ converges quadratically near a root."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第10课回顾：隐函数求导时把 $y$ 看成 $x$ 的函数，对方程两边求导，遇到 $y$ 的表达式要乘 $\\frac{dy}{dx}$（链式法则）。相关变化率：写出量之间的关系，对时间 $t$ 求导，再代入已知的瞬时值。",
+     "Lesson 10 recap: in implicit differentiation, treat $y$ as a function of $x$, differentiate both sides, and multiply by $\\frac{dy}{dx}$ whenever differentiating an expression in $y$ (chain rule). Related rates: write the relation between quantities, differentiate with respect to time $t$, then substitute the instantaneous values."
+    ],
+    [
+     "p",
+     "第9课回顾：$\\frac{d}{dx}e^x=e^x$，$\\frac{d}{dx}\\ln x=\\frac1x$，反函数导数 $(f^{-1})'(y)=\\frac{1}{f'(x)}$，其中 $y=f(x)$。",
+     "Lesson 9 recap: $\\frac{d}{dx}e^x=e^x$, $\\frac{d}{dx}\\ln x=\\frac1x$, and the inverse-function rule $(f^{-1})'(y)=\\frac{1}{f'(x)}$ where $y=f(x)$."
+    ],
+    [
+     "m",
+     "x^2+y^2=25\\ \\Rightarrow\\ 2x+2y\\frac{dy}{dx}=0\\ \\Rightarrow\\ \\frac{dy}{dx}=-\\frac{x}{y};\\qquad \\frac{d}{dx}\\arctan x=\\frac{1}{1+x^2}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "用 $f(x)=x^{1/3}$ 在 $a=8$ 处的线性近似估计 $\\sqrt[3]{8.12}$，并判断估计偏大还是偏小。",
+     "q_en": "Use the linear approximation of $f(x)=x^{1/3}$ at $a=8$ to estimate $\\sqrt[3]{8.12}$, and say whether the estimate is too large or too small.",
+     "a_zh": "$f(8)=2$，$f'(x)=\\frac13x^{-2/3}$，$f'(8)=\\frac{1}{12}$。$\\sqrt[3]{8.12}\\approx2+\\frac{0.12}{12}=2.01$。$f''(x)=-\\frac29x^{-5/3}<0$，函数凹向下，切线在曲线上方，所以估计偏大（真实值约 $2.00997$）。",
+     "a_en": "$f(8)=2$, $f'(x)=\\frac13x^{-2/3}$, $f'(8)=\\frac{1}{12}$. $\\sqrt[3]{8.12}\\approx2+\\frac{0.12}{12}=2.01$. Since $f''(x)=-\\frac29x^{-5/3}<0$ the function is concave down and the tangent lies above the curve, so the estimate is slightly too large (true value about $2.00997$)."
+    },
+    {
+     "q_zh": "一个立方体的边长测得 $s=5$ cm，测量误差最多 $\\pm0.02$ cm。用微分估计体积的最大误差和相对误差。",
+     "q_en": "A cube's edge is measured as $s=5$ cm with a measurement error of at most $\\pm0.02$ cm. Use differentials to estimate the maximum error in the volume and the relative error.",
+     "a_zh": "$V=s^3$，$dV=3s^2\\,ds=3(25)(0.02)=1.5\\ \\text{cm}^3$。$V=125\\ \\text{cm}^3$，相对误差 $\\frac{1.5}{125}=1.2\\%$（即 $3\\times0.4\\%$）。",
+     "a_en": "$V=s^3$, so $dV=3s^2\\,ds=3(25)(0.02)=1.5\\ \\text{cm}^3$. With $V=125\\ \\text{cm}^3$ the relative error is $\\frac{1.5}{125}=1.2\\%$ (that is, $3\\times0.4\\%$)."
+    },
+    {
+     "q_zh": "用牛顿法求 $f(x)=x^3-2x-5$ 的实根，初值 $x_0=2$，算出 $x_1$ 和 $x_2$（保留 6 位小数）。",
+     "q_en": "Use Newton's method on $f(x)=x^3-2x-5$ with $x_0=2$ to compute $x_1$ and $x_2$ (to 6 decimal places).",
+     "a_zh": "$f'(x)=3x^2-2$。$f(2)=-1$，$f'(2)=10$，$x_1=2.1$。$f(2.1)=9.261-4.2-5=0.061$，$f'(2.1)=11.23$，$x_2=2.1-\\frac{0.061}{11.23}\\approx2.094568$。真实根约 $2.094551$，两步已准确到 4 位小数。",
+     "a_en": "$f'(x)=3x^2-2$. $f(2)=-1$ and $f'(2)=10$, so $x_1=2.1$. $f(2.1)=9.261-4.2-5=0.061$ and $f'(2.1)=11.23$, so $x_2=2.1-\\frac{0.061}{11.23}\\approx2.094568$. The true root is about $2.094551$, so two steps already give 4 correct decimals."
+    },
+    {
+     "q_zh": "（较难）(a) 证明对 $f(x)=x^2-c$（$c>0$），牛顿法化为 $x_{n+1}=\\frac12\\left(x_n+\\frac{c}{x_n}\\right)$。(b) 对 $g(x)=\\frac1x-c$（$c>0$），证明牛顿法化为 $x_{n+1}=x_n(2-cx_n)$，它只用乘法就能算倒数。取 $c=7$，$x_0=0.1$，算出 $x_1,x_2,x_3$ 并与 $\\frac17$ 比较。",
+     "q_en": "(Harder) (a) Show that for $f(x)=x^2-c$ ($c>0$) Newton's method becomes $x_{n+1}=\\frac12\\left(x_n+\\frac{c}{x_n}\\right)$. (b) For $g(x)=\\frac1x-c$ ($c>0$), show Newton's method becomes $x_{n+1}=x_n(2-cx_n)$, which computes a reciprocal using only multiplication. With $c=7$ and $x_0=0.1$, compute $x_1,x_2,x_3$ and compare with $\\frac17$.",
+     "a_zh": "(a) $x_{n+1}=x_n-\\frac{x_n^2-c}{2x_n}=\\frac{x_n^2+c}{2x_n}=\\frac12\\left(x_n+\\frac{c}{x_n}\\right)$。(b) $g'(x)=-\\frac1{x^2}$，$x_{n+1}=x_n-\\frac{1/x_n-c}{-1/x_n^2}=x_n+x_n-cx_n^2=x_n(2-cx_n)$。$x_1=0.1(2-0.7)=0.13$，$x_2=0.13(2-0.91)=0.1417$，$x_3=0.1417(2-0.9919)\\approx0.142848$；$\\frac17\\approx0.142857$。（初值需满足 $0<x_0<\\frac{2}{c}$ 才收敛。）",
+     "a_en": "(a) $x_{n+1}=x_n-\\frac{x_n^2-c}{2x_n}=\\frac{x_n^2+c}{2x_n}=\\frac12\\left(x_n+\\frac{c}{x_n}\\right)$. (b) $g'(x)=-\\frac1{x^2}$, so $x_{n+1}=x_n-\\frac{1/x_n-c}{-1/x_n^2}=x_n+x_n-cx_n^2=x_n(2-cx_n)$. $x_1=0.1(2-0.7)=0.13$, $x_2=0.13(2-0.91)=0.1417$, $x_3=0.1417(2-0.9919)\\approx0.142848$, versus $\\frac17\\approx0.142857$. (It converges only when $0<x_0<\\frac{2}{c}$.)"
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "求 $\\frac{d}{dx}\\left(x^2\\sin x\\right)$，并计算它在 $x=\\pi$ 处的值（$x$ 用弧度）。",
+     "q_en": "Find $\\frac{d}{dx}\\left(x^2\\sin x\\right)$ and evaluate it at $x=\\pi$ ($x$ in radians).",
+     "a_zh": "乘积法则：$2x\\sin x+x^2\\cos x$。在 $x=\\pi$：$0+\\pi^2(-1)=-\\pi^2\\approx-9.87$。",
+     "a_en": "Product rule: $2x\\sin x+x^2\\cos x$. At $x=\\pi$: $0+\\pi^2(-1)=-\\pi^2\\approx-9.87$.",
+     "from_zh": "第8课：三角函数的导数",
+     "from_en": "Lesson 8: Derivatives of trigonometric functions"
+    },
+    {
+     "q_zh": "证明方程 $x^3+x-1=0$ 在区间 $(0,1)$ 内有根，再用一次二分把区间缩小一半。",
+     "q_en": "Show that $x^3+x-1=0$ has a root in $(0,1)$, then halve the interval with one bisection step.",
+     "a_zh": "$f(x)=x^3+x-1$ 是多项式，处处连续。$f(0)=-1<0$，$f(1)=1>0$，由介值定理存在根。$f(0.5)=0.125+0.5-1=-0.375<0$，所以根在 $(0.5,1)$ 内（实际约 0.682）。",
+     "a_en": "$f(x)=x^3+x-1$ is a polynomial, hence continuous everywhere. $f(0)=-1<0$ and $f(1)=1>0$, so by the intermediate value theorem a root exists. $f(0.5)=0.125+0.5-1=-0.375<0$, so the root lies in $(0.5,1)$ (it is about 0.682).",
+     "from_zh": "第4课：连续性与介值定理",
+     "from_en": "Lesson 4: Continuity and the intermediate value theorem"
+    }
+   ]
+  },
+  {
+   "id": "linalg",
+   "zh": "线性代数",
+   "en": "Linear Algebra",
+   "refs": "MIT 18.06 (Gilbert Strang) · Stanford Math 51 · Strang《Introduction to Linear Algebra》 · Axler《Linear Algebra Done Right》(进阶)",
+   "lesson_no": 11,
+   "total": 30,
+   "lesson": 10,
+   "title_zh": "Ax=b的完整解",
+   "title_en": "The complete solution to Ax=b",
+   "reading": "Strang, Introduction to Linear Algebra §3.3 (The Complete Solution to Ax = b) · MIT 18.06 Lecture 8 (Solving Ax = b: row reduced form R) · Stanford Math 51 (affine solution sets) · Princeton MAT 202",
+   "lecture": [
+    [
+     "h",
+     "1. 什么时候有解",
+     "1. When is there a solution"
+    ],
+    [
+     "p",
+     "$Ax=b$ 有解，当且仅当 $b$ 在 $A$ 的列空间 $C(A)$ 中。实际判断方法：对增广矩阵 $[A\\ b]$ 做消元。若某一行左边全变成 0，右边也必须是 0，否则无解。",
+     "$Ax=b$ is solvable exactly when $b$ lies in the column space $C(A)$. In practice, eliminate on the augmented matrix $[A\\ b]$. If a row becomes all zeros on the left, its right-hand side must also be 0, or there is no solution."
+    ],
+    [
+     "p",
+     "例（Strang 的例子）：$A=\\begin{bmatrix}1&2&2&2\\\\2&4&6&8\\\\3&6&8&10\\end{bmatrix}$。第2行减2倍第1行、第3行减3倍第1行，再用第3行减第2行：",
+     "Example (Strang's): $A=\\begin{bmatrix}1&2&2&2\\\\2&4&6&8\\\\3&6&8&10\\end{bmatrix}$. Subtract 2 times row 1 from row 2 and 3 times row 1 from row 3, then subtract row 2 from row 3:"
+    ],
+    [
+     "m",
+     "\\left[\\begin{array}{cccc|c}1&2&2&2&b_1\\\\0&0&2&4&b_2-2b_1\\\\0&0&0&0&b_3-b_2-b_1\\end{array}\\right]"
+    ],
+    [
+     "p",
+     "可解条件是 $b_3-b_2-b_1=0$，即 $b_3=b_1+b_2$。这正说明第3列空间的方程：$A$ 的第3行等于前两行之和，所以 $b$ 的分量也必须满足同样关系。",
+     "The solvability condition is $b_3-b_2-b_1=0$, i.e. $b_3=b_1+b_2$. This is the equation of the column space: row 3 of $A$ equals the sum of rows 1 and 2, so the components of $b$ must obey the same relation."
+    ],
+    [
+     "h",
+     "2. 完整解 = 特解 + 零空间",
+     "2. Complete solution = particular + nullspace"
+    ],
+    [
+     "p",
+     "取 $b=(1,5,6)$（满足 $6=1+5$）。<b>特解</b>：把自由变量 $x_2=x_4=0$，回代：$2x_3=5-2=3$，$x_3=\\frac32$；$x_1+2x_3=1$，$x_1=-2$。所以 $x_p=(-2,0,\\frac32,0)$。第10课的零空间特解为 $s_1=(-2,1,0,0)$、$s_2=(2,0,-2,1)$。",
+     "Take $b=(1,5,6)$ (which satisfies $6=1+5$). <b>Particular solution</b>: set the free variables $x_2=x_4=0$ and back-substitute: $2x_3=5-2=3$, so $x_3=\\frac32$; $x_1+2x_3=1$, so $x_1=-2$. Thus $x_p=(-2,0,\\frac32,0)$. From Lesson 10 the special nullspace solutions are $s_1=(-2,1,0,0)$ and $s_2=(2,0,-2,1)$."
+    ],
+    [
+     "m",
+     "x_{\\text{complete}}=x_p+x_n=\\begin{bmatrix}-2\\\\0\\\\3/2\\\\0\\end{bmatrix}+c_1\\begin{bmatrix}-2\\\\1\\\\0\\\\0\\end{bmatrix}+c_2\\begin{bmatrix}2\\\\0\\\\-2\\\\1\\end{bmatrix}"
+    ],
+    [
+     "p",
+     "为什么成立：$A(x_p+x_n)=Ax_p+Ax_n=b+0=b$；反过来，任意两个解之差 $x-x_p$ 满足 $A(x-x_p)=0$，必在零空间里。几何上，解集是把零空间（过原点的平面）平移到 $x_p$ 的一个“平行平面”，不是子空间（不含 0）。",
+     "Why it works: $A(x_p+x_n)=Ax_p+Ax_n=b+0=b$; conversely, the difference of any two solutions satisfies $A(x-x_p)=0$, so it lies in the nullspace. Geometrically the solution set is the nullspace (a plane through the origin) shifted to $x_p$, a parallel plane that is not a subspace (it misses 0)."
+    ],
+    [
+     "h",
+     "3. 秩 r 决定四种情形",
+     "3. The rank r decides four cases"
+    ],
+    [
+     "ul",
+     [
+      "$r=m=n$（方阵可逆）：对每个 $b$ 恰有 1 个解。",
+      "$r=n<m$（列满秩，高瘦矩阵）：0 个或 1 个解，零空间只有 0。",
+      "$r=m<n$（行满秩，矮胖矩阵）：对每个 $b$ 都有解，且有无穷多个（$n-r$ 个自由变量）。",
+      "$r<m$ 且 $r<n$：0 个或无穷多个解。"
+     ],
+     [
+      "$r=m=n$ (square, invertible): exactly 1 solution for every $b$.",
+      "$r=n<m$ (full column rank, tall): 0 or 1 solution; the nullspace is just 0.",
+      "$r=m<n$ (full row rank, wide): a solution for every $b$, infinitely many ($n-r$ free variables).",
+      "$r<m$ and $r<n$: 0 or infinitely many solutions."
+     ]
+    ],
+    [
+     "key",
+     "核心：消元判断可解条件；$x=x_p+x_n$，$x_p$ 令自由变量为 0 得到，$x_n$ 是特解的线性组合；秩 $r$ 与 $m,n$ 的比较决定解的个数。",
+     "Key: elimination gives the solvability conditions; $x=x_p+x_n$, with $x_p$ from setting free variables to 0 and $x_n$ any combination of the special solutions; comparing the rank $r$ with $m$ and $n$ decides how many solutions there are."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第10课回顾：零空间 $N(A)=\\{x:Ax=0\\}$。消元到简化行阶梯形 $R$，主元列对应主元变量，其余为自由变量；每个自由变量取 1（其他自由变量取 0）得到一个特解，共 $n-r$ 个，它们张成 $N(A)$。",
+     "Lesson 10 recap: the nullspace $N(A)=\\{x:Ax=0\\}$. Reduce to row-reduced echelon form $R$; pivot columns give pivot variables and the rest are free; setting one free variable to 1 (others 0) gives a special solution, $n-r$ of them in all, and they span $N(A)$."
+    ],
+    [
+     "p",
+     "第9课回顾：子空间必须对加法和数乘封闭，所以一定包含零向量。列空间 $C(A)$ 是 $A$ 的列的所有线性组合，是 $\\mathbb R^m$ 的子空间。",
+     "Lesson 9 recap: a subspace must be closed under addition and scalar multiplication, so it always contains the zero vector. The column space $C(A)$, all combinations of the columns, is a subspace of $\\mathbb R^m$."
+    ],
+    [
+     "m",
+     "\\dim N(A)=n-r,\\qquad Ax=b\\ \\text{solvable}\\iff b\\in C(A)"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "求方程组 $x+y+z=6$，$x+2y+3z=14$ 的完整解，写成 $x_p+x_n$ 的形式。",
+     "q_en": "Find the complete solution of $x+y+z=6$, $x+2y+3z=14$ in the form $x_p+x_n$.",
+     "a_zh": "第2式减第1式：$y+2z=8$。$z$ 为自由变量。$z=0$ 时 $y=8$，$x=-2$，$x_p=(-2,8,0)$。齐次方程 $y=-2z$，$x=-y-z=z$，特解 $(1,-2,1)$。完整解 $x=(-2,8,0)+c(1,-2,1)$。验证：$1-2+1=0$，$1-4+3=0$。",
+     "a_en": "Subtract equation 1 from equation 2: $y+2z=8$. $z$ is free. With $z=0$: $y=8$, $x=-2$, so $x_p=(-2,8,0)$. For the homogeneous system $y=-2z$ and $x=-y-z=z$, giving the special solution $(1,-2,1)$. Complete solution $x=(-2,8,0)+c(1,-2,1)$. Check: $1-2+1=0$ and $1-4+3=0$."
+    },
+    {
+     "q_zh": "设 $A=\\begin{bmatrix}1&2\\\\2&4\\\\3&6\\end{bmatrix}$。(a) 写出 $Ax=b$ 可解时 $b=(b_1,b_2,b_3)$ 必须满足的条件。(b) 对 $b=(1,2,3)$ 写出完整解。",
+     "q_en": "Let $A=\\begin{bmatrix}1&2\\\\2&4\\\\3&6\\end{bmatrix}$. (a) State the conditions on $b=(b_1,b_2,b_3)$ for $Ax=b$ to be solvable. (b) Give the complete solution for $b=(1,2,3)$.",
+     "a_zh": "(a) 消元后第2、3行左边为 0，右边为 $b_2-2b_1$ 和 $b_3-3b_1$，所以需要 $b_2=2b_1$，$b_3=3b_1$。(b) 方程只剩 $x_1+2x_2=1$：$x_p=(1,0)$，零空间 $c(-2,1)$，完整解 $x=(1,0)+c(-2,1)$。这里 $r=1<m=3$，$r<n=2$，属于“0 个或无穷多个”情形。",
+     "a_en": "(a) After elimination rows 2 and 3 are zero on the left with right sides $b_2-2b_1$ and $b_3-3b_1$, so we need $b_2=2b_1$ and $b_3=3b_1$. (b) Only $x_1+2x_2=1$ remains: $x_p=(1,0)$, nullspace $c(-2,1)$, complete solution $x=(1,0)+c(-2,1)$. Here $r=1<m=3$ and $r<n=2$, the '0 or infinitely many' case."
+    },
+    {
+     "q_zh": "一个 $3\\times5$ 矩阵 $A$ 的秩为 3。(a) $Ax=b$ 是否对每个 $b\\in\\mathbb R^3$ 都有解？(b) 解有多少个？零空间维数是多少？",
+     "q_en": "A $3\\times5$ matrix $A$ has rank 3. (a) Is $Ax=b$ solvable for every $b\\in\\mathbb R^3$? (b) How many solutions are there, and what is the dimension of the nullspace?",
+     "a_zh": "(a) 是。$r=m=3$，每行都有主元，消元不会出现 $0=$ 非零，列空间是整个 $\\mathbb R^3$。(b) 自由变量 $n-r=2$ 个，零空间维数 2，所以每个 $b$ 都有无穷多个解。",
+     "a_en": "(a) Yes. $r=m=3$, every row has a pivot, so elimination never produces 0 = nonzero, and the column space is all of $\\mathbb R^3$. (b) There are $n-r=2$ free variables, the nullspace has dimension 2, so every $b$ has infinitely many solutions."
+    },
+    {
+     "q_zh": "（较难）讨论方程组 $x+y+z=1$，$x+2y+kz=2$，$2x+3y+4z=3$（$k$ 为实数）：$k$ 取何值时有唯一解？何时有无穷多解？是否存在使方程组无解的 $k$？有无穷多解时写出完整解。",
+     "q_en": "(Harder) Consider $x+y+z=1$, $x+2y+kz=2$, $2x+3y+4z=3$ with real $k$. For which $k$ is there a unique solution, and for which infinitely many? Is there any $k$ with no solution? Give the complete solution when there are infinitely many.",
+     "a_zh": "第2式减第1式：$y+(k-1)z=1$；第3式减2倍第1式：$y+2z=1$。两式相减：$(k-3)z=0$。$k\\neq3$ 时 $z=0$，$y=1$，$x=0$，唯一解。$k=3$ 时最后一行为 $0=0$，秩 2，$z$ 自由：$y=1-2z$，$x=1-y-z=z$，完整解 $x=(0,1,0)+c(1,-2,1)$。右边永远相容，所以不存在无解的 $k$。",
+     "a_en": "Equation 2 minus equation 1: $y+(k-1)z=1$; equation 3 minus twice equation 1: $y+2z=1$. Subtracting: $(k-3)z=0$. If $k\\neq3$ then $z=0$, $y=1$, $x=0$: a unique solution. If $k=3$ the last row is $0=0$, the rank is 2 and $z$ is free: $y=1-2z$, $x=1-y-z=z$, so $x=(0,1,0)+c(1,-2,1)$. The right side is always consistent, so no $k$ gives no solution."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "设 $A=\\begin{bmatrix}1&2\\\\0&1\\end{bmatrix}$，$B=\\begin{bmatrix}1&0\\\\3&1\\end{bmatrix}$。分别计算 $(AB)^T$ 和 $B^TA^T$，验证二者相等。",
+     "q_en": "Let $A=\\begin{bmatrix}1&2\\\\0&1\\end{bmatrix}$ and $B=\\begin{bmatrix}1&0\\\\3&1\\end{bmatrix}$. Compute $(AB)^T$ and $B^TA^T$ and check they are equal.",
+     "a_zh": "$AB=\\begin{bmatrix}7&2\\\\3&1\\end{bmatrix}$，$(AB)^T=\\begin{bmatrix}7&3\\\\2&1\\end{bmatrix}$。$B^TA^T=\\begin{bmatrix}1&3\\\\0&1\\end{bmatrix}\\begin{bmatrix}1&0\\\\2&1\\end{bmatrix}=\\begin{bmatrix}7&3\\\\2&1\\end{bmatrix}$，相等。",
+     "a_en": "$AB=\\begin{bmatrix}7&2\\\\3&1\\end{bmatrix}$, so $(AB)^T=\\begin{bmatrix}7&3\\\\2&1\\end{bmatrix}$. $B^TA^T=\\begin{bmatrix}1&3\\\\0&1\\end{bmatrix}\\begin{bmatrix}1&0\\\\2&1\\end{bmatrix}=\\begin{bmatrix}7&3\\\\2&1\\end{bmatrix}$, the same.",
+     "from_zh": "第8课：转置与置换矩阵",
+     "from_en": "Lesson 8: Transposes and permutations"
+    },
+    {
+     "q_zh": "用高斯消元解 $x+y+z=6$，$2x+3y+z=11$，$x+2y+3z=14$，并写出三个主元。",
+     "q_en": "Solve $x+y+z=6$, $2x+3y+z=11$, $x+2y+3z=14$ by Gaussian elimination and list the three pivots.",
+     "a_zh": "第2行减2倍第1行：$y-z=-1$；第3行减第1行：$y+2z=8$；再减去新第2行：$3z=9$。回代 $z=3$，$y=2$，$x=1$。主元 1, 1, 3。",
+     "a_en": "Row 2 minus 2 times row 1: $y-z=-1$; row 3 minus row 1: $y+2z=8$; subtract the new row 2: $3z=9$. Back-substitution: $z=3$, $y=2$, $x=1$. Pivots 1, 1, 3.",
+     "from_zh": "第4课：高斯消元",
+     "from_en": "Lesson 4: Gaussian elimination"
+    }
+   ]
+  },
+  {
+   "id": "prob",
+   "zh": "概率与统计",
+   "en": "Probability & Statistics",
+   "refs": "MIT 18.05 · Harvard Stat 110 · Stanford Stat 116/117 · Blitzstein & Hwang《Introduction to Probability》 · DeGroot & Schervish《Probability and Statistics》",
+   "lesson_no": 11,
+   "total": 30,
+   "lesson": 10,
+   "title_zh": "几何、负二项与泊松分布",
+   "title_en": "Geometric, negative binomial, Poisson",
+   "reading": "Blitzstein & Hwang, Introduction to Probability §4.3 (geometric and negative binomial), §4.7 (Poisson), §4.8 (Poisson approximation) · Harvard Stat 110 Lectures 9–11 · MIT 18.05 Class 4–5 · Ross, A First Course in Probability §4.7–4.8",
+   "lecture": [
+    [
+     "h",
+     "1. 几何分布：等到第一次成功",
+     "1. Geometric: waiting for the first success"
+    ],
+    [
+     "p",
+     "独立重复伯努利试验，每次成功概率 $p$，记 $q=1-p$。设 $X$ 为第一次成功<b>之前</b>的失败次数（Blitzstein 的约定），记作 $X\\sim\\mathrm{Geom}(p)$：",
+     "Repeat independent Bernoulli trials with success probability $p$ and let $q=1-p$. Let $X$ be the number of failures <b>before</b> the first success (Blitzstein's convention), written $X\\sim\\mathrm{Geom}(p)$:"
+    ],
+    [
+     "m",
+     "P(X=k)=q^kp\\ (k=0,1,2,\\dots),\\qquad E[X]=\\frac{q}{p},\\qquad \\mathrm{Var}(X)=\\frac{q}{p^2}"
+    ],
+    [
+     "p",
+     "若数的是“包括成功那次在内的总次数” $Y=X+1$，则 $E[Y]=\\frac1p$。例：掷公平骰子直到出现 6，平均要掷 6 次。几何分布是唯一<b>无记忆</b>的离散分布：$P(X\\ge m+n\\mid X\\ge m)=P(X\\ge n)$，因为 $P(X\\ge n)=q^n$。已经失败了 $m$ 次，并不会让成功“更快到来”。",
+     "If we count total trials including the success, $Y=X+1$, then $E[Y]=\\frac1p$. Example: roll a fair die until a 6 appears; on average it takes 6 rolls. The geometric is the only <b>memoryless</b> discrete distribution: $P(X\\ge m+n\\mid X\\ge m)=P(X\\ge n)$, because $P(X\\ge n)=q^n$. Having failed $m$ times does not make success 'due.'"
+    ],
+    [
+     "h",
+     "2. 负二项分布：等到第 r 次成功",
+     "2. Negative binomial: waiting for the r-th success"
+    ],
+    [
+     "p",
+     "$X$ 为第 $r$ 次成功之前的失败次数，$X\\sim\\mathrm{NBin}(r,p)$。最后一次试验必须是成功，前 $k+r-1$ 次中有 $r-1$ 次成功：",
+     "Let $X$ be the number of failures before the $r$-th success, $X\\sim\\mathrm{NBin}(r,p)$. The last trial must be a success, and the first $k+r-1$ trials contain $r-1$ successes:"
+    ],
+    [
+     "m",
+     "P(X=k)=\\binom{k+r-1}{r-1}p^rq^k,\\qquad E[X]=\\frac{rq}{p},\\qquad \\mathrm{Var}(X)=\\frac{rq}{p^2}"
+    ],
+    [
+     "p",
+     "均值和方差可以不用求和直接得到：$X$ 是 $r$ 个独立 $\\mathrm{Geom}(p)$ 之和，用期望的线性性（第9课）和独立变量方差可加（第10课）。",
+     "The mean and variance need no summation: $X$ is a sum of $r$ independent $\\mathrm{Geom}(p)$ variables, so use linearity of expectation (Lesson 9) and additivity of variance for independent variables (Lesson 10)."
+    ],
+    [
+     "h",
+     "3. 泊松分布：稀有事件的计数",
+     "3. Poisson: counting rare events"
+    ],
+    [
+     "m",
+     "X\\sim\\mathrm{Pois}(\\lambda):\\quad P(X=k)=\\frac{e^{-\\lambda}\\lambda^k}{k!}\\ (k=0,1,2,\\dots),\\qquad E[X]=\\mathrm{Var}(X)=\\lambda"
+    ],
+    [
+     "p",
+     "泊松分布描述“大量机会、每次机会概率很小”的事件次数：一页书的错字数、一分钟内的来电数、一个细胞的新突变数。<b>泊松近似</b>：$n$ 大、$p$ 小时，$\\mathrm{Bin}(n,p)\\approx\\mathrm{Pois}(np)$。例：500 页书，每页独立地以概率 0.004 有错字，错字页数近似 $\\mathrm{Pois}(2)$，没有错字页的概率约 $e^{-2}\\approx0.135$。若 $X\\sim\\mathrm{Pois}(\\lambda_1)$、$Y\\sim\\mathrm{Pois}(\\lambda_2)$ 独立，则 $X+Y\\sim\\mathrm{Pois}(\\lambda_1+\\lambda_2)$。",
+     "The Poisson counts events with many opportunities, each unlikely: typos on a page, calls in a minute, new mutations in a cell. <b>Poisson approximation</b>: for large $n$ and small $p$, $\\mathrm{Bin}(n,p)\\approx\\mathrm{Pois}(np)$. Example: a 500-page book where each page independently has a typo with probability 0.004; the number of pages with typos is about $\\mathrm{Pois}(2)$, and the chance of no such page is about $e^{-2}\\approx0.135$. If $X\\sim\\mathrm{Pois}(\\lambda_1)$ and $Y\\sim\\mathrm{Pois}(\\lambda_2)$ are independent then $X+Y\\sim\\mathrm{Pois}(\\lambda_1+\\lambda_2)$."
+    ],
+    [
+     "key",
+     "核心：$\\mathrm{Geom}(p)$ 均值 $q/p$、无记忆；$\\mathrm{NBin}(r,p)$ 是 $r$ 个几何之和，均值 $rq/p$；$\\mathrm{Pois}(\\lambda)$ 均值=方差=$\\lambda$，近似 $n$ 大 $p$ 小的二项分布。",
+     "Key: $\\mathrm{Geom}(p)$ has mean $q/p$ and is memoryless; $\\mathrm{NBin}(r,p)$ is a sum of $r$ geometrics with mean $rq/p$; $\\mathrm{Pois}(\\lambda)$ has mean = variance = $\\lambda$ and approximates the binomial with large $n$, small $p$."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第10课回顾：$\\mathrm{Var}(X)=E[X^2]-(E[X])^2$；$\\mathrm{Var}(aX+b)=a^2\\mathrm{Var}(X)$；独立时方差相加；$\\mathrm{Bin}(n,p)$ 方差 $np(1-p)$；切比雪夫不等式 $P(|X-\\mu|\\ge k\\sigma)\\le\\frac1{k^2}$。",
+     "Lesson 10 recap: $\\mathrm{Var}(X)=E[X^2]-(E[X])^2$; $\\mathrm{Var}(aX+b)=a^2\\mathrm{Var}(X)$; variances add for independent variables; $\\mathrm{Bin}(n,p)$ has variance $np(1-p)$; Chebyshev's inequality $P(|X-\\mu|\\ge k\\sigma)\\le\\frac1{k^2}$."
+    ],
+    [
+     "p",
+     "第9课回顾：期望的线性性 $E[X+Y]=E[X]+E[Y]$ 不需要独立，今天用它一步得到负二项分布的均值。",
+     "Lesson 9 recap: linearity of expectation $E[X+Y]=E[X]+E[Y]$ needs no independence; today it gives the negative binomial mean in one line."
+    ],
+    [
+     "m",
+     "\\mathrm{Var}(X)=E[X^2]-(E[X])^2,\\qquad X\\sim\\mathrm{Bin}(n,p)\\Rightarrow E[X]=np,\\ \\mathrm{Var}(X)=np(1-p)"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "独立地掷一枚公平骰子，直到第一次出现 6。求 (a) 第一次 6 恰好出现在第 4 次的概率；(b) 平均需要掷多少次。",
+     "q_en": "Roll a fair die independently until the first 6. Find (a) the probability that the first 6 comes on exactly the 4th roll; (b) the expected number of rolls.",
+     "a_zh": "(a) 前3次都不是6，第4次是6：$\\left(\\frac56\\right)^3\\frac16=\\frac{125}{1296}\\approx0.0965$。(b) 总次数 $Y=X+1$，$E[Y]=\\frac{1}{1/6}=6$。",
+     "a_en": "(a) The first three rolls are not 6 and the 4th is: $\\left(\\frac56\\right)^3\\frac16=\\frac{125}{1296}\\approx0.0965$. (b) Total rolls $Y=X+1$ has $E[Y]=\\frac{1}{1/6}=6$."
+    },
+    {
+     "q_zh": "某客服中心每分钟接到的电话数服从均值为 3 的泊松分布。求一分钟内 (a) 恰好 2 个电话的概率；(b) 至少 1 个电话的概率。（可用 $e^{-3}\\approx0.0498$。）",
+     "q_en": "The number of calls a help desk receives per minute follows a Poisson distribution with mean 3. Find the probability of (a) exactly 2 calls in a minute; (b) at least 1 call. (Use $e^{-3}\\approx0.0498$.)",
+     "a_zh": "(a) $P(X=2)=\\frac{e^{-3}3^2}{2!}=4.5e^{-3}\\approx0.224$。(b) $P(X\\ge1)=1-e^{-3}\\approx0.950$。",
+     "a_en": "(a) $P(X=2)=\\frac{e^{-3}3^2}{2!}=4.5e^{-3}\\approx0.224$. (b) $P(X\\ge1)=1-e^{-3}\\approx0.950$."
+    },
+    {
+     "q_zh": "一名球员罚球命中率为 0.8，各次罚球相互独立。设 $X$ 为第 3 次命中之前的不中次数。求 $P(X=1)$ 和 $E[X]$。",
+     "q_en": "A player makes each free throw with probability 0.8, independently. Let $X$ be the number of misses before the 3rd make. Find $P(X=1)$ and $E[X]$.",
+     "a_zh": "$X\\sim\\mathrm{NBin}(3,0.8)$。$P(X=1)=\\binom{3}{2}(0.8)^3(0.2)=3\\times0.512\\times0.2=0.3072$。$E[X]=\\frac{3\\times0.2}{0.8}=0.75$。",
+     "a_en": "$X\\sim\\mathrm{NBin}(3,0.8)$. $P(X=1)=\\binom{3}{2}(0.8)^3(0.2)=3\\times0.512\\times0.2=0.3072$. $E[X]=\\frac{3\\times0.2}{0.8}=0.75$."
+    },
+    {
+     "q_zh": "（较难）(a) 2000 个细胞中，每个细胞独立地以概率 0.001 发生某种罕见突变。分别用精确二项分布和泊松近似计算“没有细胞突变”的概率，并比较。（可用 $\\ln0.999\\approx-0.0010005$，$e^{-2}\\approx0.1353$，$e^{-2.001}\\approx0.1352$。）(b) 设 $X\\sim\\mathrm{Geom}(p)$，$0<p<1$，证明 $P(X\\ge n)=q^n$，并由此证明无记忆性。",
+     "q_en": "(Harder) (a) Each of 2000 cells independently acquires a rare mutation with probability 0.001. Compute the probability that no cell mutates with the exact binomial and with the Poisson approximation, and compare. (Use $\\ln0.999\\approx-0.0010005$, $e^{-2}\\approx0.1353$, $e^{-2.001}\\approx0.1352$.) (b) For $X\\sim\\mathrm{Geom}(p)$ with $0<p<1$, show $P(X\\ge n)=q^n$ and deduce memorylessness.",
+     "a_zh": "(a) 精确：$0.999^{2000}=e^{2000\\ln0.999}\\approx e^{-2.001}\\approx0.1352$。泊松：$\\lambda=np=2$，$e^{-2}\\approx0.1353$。两者只差约 0.0001。(b) $X\\ge n$ 等价于前 $n$ 次都失败，概率 $q^n$（也可对 $\\sum_{k\\ge n}q^kp$ 求几何级数和）。于是 $P(X\\ge m+n\\mid X\\ge m)=\\frac{q^{m+n}}{q^m}=q^n=P(X\\ge n)$。",
+     "a_en": "(a) Exact: $0.999^{2000}=e^{2000\\ln0.999}\\approx e^{-2.001}\\approx0.1352$. Poisson: $\\lambda=np=2$, $e^{-2}\\approx0.1353$. They differ by only about 0.0001. (b) $X\\ge n$ means the first $n$ trials all fail, probability $q^n$ (or sum the geometric series $\\sum_{k\\ge n}q^kp$). Then $P(X\\ge m+n\\mid X\\ge m)=\\frac{q^{m+n}}{q^m}=q^n=P(X\\ge n)$."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "罐中有 5 个红球、5 个蓝球，不放回地随机取 3 个（每种取法等可能）。求恰好取到 2 个红球的概率。",
+     "q_en": "An urn holds 5 red and 5 blue balls. Draw 3 at random without replacement (all subsets equally likely). Find the probability of exactly 2 red.",
+     "a_zh": "超几何：$\\frac{\\binom52\\binom51}{\\binom{10}3}=\\frac{10\\times5}{120}=\\frac{5}{12}\\approx0.417$。",
+     "a_en": "Hypergeometric: $\\frac{\\binom52\\binom51}{\\binom{10}3}=\\frac{10\\times5}{120}=\\frac{5}{12}\\approx0.417$.",
+     "from_zh": "第8课：伯努利、二项与超几何分布",
+     "from_en": "Lesson 8: Bernoulli, binomial, hypergeometric"
+    },
+    {
+     "q_zh": "从一副洗匀的 52 张标准扑克牌（含 4 张 A）中不放回地抽 2 张。求 (a) 已知第一张是 A 时第二张也是 A 的概率；(b) 两张都是 A 的概率。",
+     "q_en": "Draw 2 cards without replacement from a well-shuffled standard 52-card deck (containing 4 aces). Find (a) the probability the second is an ace given the first is; (b) the probability both are aces.",
+     "a_zh": "(a) 剩 51 张中 3 张 A：$\\frac{3}{51}=\\frac1{17}$。(b) $\\frac4{52}\\times\\frac3{51}=\\frac1{221}\\approx0.0045$。",
+     "a_en": "(a) 3 aces remain among 51 cards: $\\frac{3}{51}=\\frac1{17}$. (b) $\\frac4{52}\\times\\frac3{51}=\\frac1{221}\\approx0.0045$.",
+     "from_zh": "第4课：条件概率",
+     "from_en": "Lesson 4: Conditional probability"
+    }
+   ]
+  },
+  {
+   "id": "genetics",
+   "zh": "遗传学",
+   "en": "Genetics",
+   "refs": "MIT 7.03 Genetics · Stanford Bio 82 · Griffiths《Introduction to Genetic Analysis》 · Hartwell《Genetics: From Genes to Genomes》",
+   "lesson_no": 11,
+   "total": 24,
+   "lesson": 10,
+   "title_zh": "细菌遗传学",
+   "title_en": "Bacterial genetics",
+   "reading": "Griffiths et al., Introduction to Genetic Analysis Ch. 5 (The Genetics of Bacteria and Their Viruses) · Hartwell, Genetics: From Genes to Genomes Ch. 14 · MIT 7.03 Lectures on bacterial genetics (conjugation, transduction) · Stanford BIO 82",
+   "lecture": [
+    [
+     "h",
+     "1. 为什么用细菌",
+     "1. Why bacteria"
+    ],
+    [
+     "p",
+     "细菌是单倍体：一条环状染色体（大肠杆菌约 460 万碱基对），外加可独立复制的小环状 DNA——质粒。单倍体意味着突变表型立刻显现，没有显隐性问题；一夜就能长出 $10^9$ 个细胞，罕见事件也能检测到。常用表型：营养缺陷型（如 his⁻ 不能自己合成组氨酸，必须在培养基中添加）、抗药性（如 strʳ 抗链霉素）、糖利用（lac⁻ 不能利用乳糖）。",
+     "Bacteria are haploid: one circular chromosome (about 4.6 million base pairs in E. coli) plus small independently replicating circles of DNA called plasmids. Haploidy means a mutant phenotype shows at once, with no dominance issues, and a culture reaches $10^9$ cells overnight, so rare events can be detected. Common phenotypes: auxotrophs (his⁻ cannot make histidine and needs it in the medium), drug resistance (strʳ, streptomycin resistant) and sugar use (lac⁻ cannot use lactose)."
+    ],
+    [
+     "p",
+     "Lederberg 夫妇的<b>影印培养</b>（1952）：把母板上的菌落用绒布同时印到含噬菌体 T1 的多块平板上，抗性菌落总出现在相同位置。说明抗性突变在接触选择<b>之前</b>就已随机产生，选择只是把它们挑出来。",
+     "The Lederbergs' <b>replica plating</b> (1952): colonies on a master plate are pressed with velvet onto several plates containing phage T1, and resistant colonies always appear at the same positions. Resistance mutations therefore arose randomly <b>before</b> exposure; selection only reveals them."
+    ],
+    [
+     "h",
+     "2. 三种基因转移方式",
+     "2. Three routes of gene transfer"
+    ],
+    [
+     "ul",
+     [
+      "<b>转化</b>：细胞从环境中摄取裸露 DNA 并重组进染色体（Griffith 1928；Avery、MacLeod、McCarty 1944 证明 DNA 是遗传物质）。",
+      "<b>接合</b>：通过性菌毛直接接触转移 DNA。带 F 因子的 F⁺ 细胞把 F 质粒传给 F⁻ 细胞；F 整合到染色体中成为 <b>Hfr</b>（高频重组）株，可从固定起点、按固定方向把染色体基因依次转入 F⁻。",
+      "<b>转导</b>：噬菌体误把宿主 DNA 包进颗粒，带到下一个细胞。<b>普遍性转导</b>（如 P1）可携带任意一段约 2 分钟（约 100 kb）的染色体；<b>局限性转导</b>（如 λ）只带插入位点附近的基因。"
+     ],
+     [
+      "<b>Transformation</b>: cells take up naked DNA from the environment and recombine it into the chromosome (Griffith 1928; Avery, MacLeod and McCarty 1944 showed DNA is the genetic material).",
+      "<b>Conjugation</b>: DNA passes through direct contact via a pilus. An F⁺ cell carrying the F factor transfers the F plasmid to an F⁻ cell; when F integrates into the chromosome the strain becomes <b>Hfr</b> (high frequency of recombination) and transfers chromosomal genes into F⁻ in order, from a fixed origin in a fixed direction.",
+      "<b>Transduction</b>: a phage mistakenly packages host DNA and carries it to the next cell. <b>Generalized transduction</b> (e.g. P1) can carry any segment of about 2 minutes (about 100 kb) of chromosome; <b>specialized transduction</b> (e.g. λ) carries only genes next to its insertion site."
+     ]
+    ],
+    [
+     "h",
+     "3. 中断杂交作图",
+     "3. Mapping by interrupted mating"
+    ],
+    [
+     "p",
+     "Wollman 和 Jacob 把 Hfr 与 F⁻ 混合，在不同时刻用搅拌器打断接合，再用选择性培养基检查哪些供体基因已进入受体。基因进入的时间与它到起点的距离成正比，所以大肠杆菌的图距单位是<b>分钟</b>，整条染色体约 100 分钟。例：某 Hfr 株的基因首次出现时间为 azi 9 分钟、ton 11 分钟、lac 18 分钟、gal 25 分钟，则顺序为 azi–ton–lac–gal，lac 与 gal 相距约 7 分钟。不同 Hfr 株起点和方向不同，把它们的顺序拼起来就得到<b>环状</b>图谱。",
+     "Wollman and Jacob mixed Hfr and F⁻ cells, broke apart mating pairs in a blender at different times, and used selective media to see which donor genes had entered. Entry time is proportional to distance from the origin, so the E. coli map unit is the <b>minute</b>, and the whole chromosome is about 100 minutes. Example: for one Hfr strain genes first appear at azi 9 min, ton 11 min, lac 18 min and gal 25 min, so the order is azi–ton–lac–gal and lac and gal are about 7 minutes apart. Different Hfr strains start at different origins and directions; overlapping their orders gives a <b>circular</b> map."
+    ],
+    [
+     "h",
+     "4. 共转导作图",
+     "4. Cotransduction mapping"
+    ],
+    [
+     "p",
+     "一个 P1 颗粒只装约 2 分钟的 DNA，所以两个基因靠得越近，越常被同一颗粒一起带入，<b>共转导频率</b>越高；相距超过约 2 分钟则几乎不共转导。用三个基因的共转导频率和最稀少的重组类型（需要 4 次交换）可以确定基因顺序，这与上一课三点测交中“双交换最少”的逻辑相同。",
+     "One P1 particle holds about 2 minutes of DNA, so the closer two genes are, the more often the same particle carries both, and the higher their <b>cotransduction frequency</b>; genes more than about 2 minutes apart are almost never cotransduced. Cotransduction frequencies of three genes, plus the rarest recombinant class (which needs 4 crossovers), fix the gene order, the same logic as 'double crossovers are rarest' in last lesson's three-point cross."
+    ],
+    [
+     "key",
+     "核心：细菌单倍体、繁殖快；转化、接合（F⁺、Hfr）、转导（普遍性/局限性）三种转移方式；Hfr 中断杂交按进入时间（分钟）作图，P1 共转导按频率作精细图。",
+     "Key: bacteria are haploid and fast-growing; genes move by transformation, conjugation (F⁺, Hfr) and transduction (generalized/specialized); Hfr interrupted mating maps by entry time in minutes, and P1 cotransduction gives fine maps by frequency."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第10课回顾：三点测交中，数量最多的两类是亲本型，最少的两类是双交换型；比较亲本型与双交换型，位置“换了”的那个基因在中间。图距 = 重组频率 × 100 cM；干涉 $I=1-$ 并发系数，并发系数 = 观察双交换数 / 预期双交换数。",
+     "Lesson 10 recap: in a three-point testcross the two most common classes are parental and the two rarest are double crossovers; comparing them, the gene that 'switches' is in the middle. Map distance = recombination frequency × 100 cM; interference $I=1-$ coefficient of coincidence, where the coefficient = observed / expected double crossovers."
+    ],
+    [
+     "p",
+     "第9课回顾：连锁基因重组频率低于 50%，重组来自减数分裂中同源染色体的交换。今天细菌没有减数分裂，但进入受体的 DNA 片段同样要靠（偶数次）交换整合进染色体。",
+     "Lesson 9 recap: linked genes recombine at less than 50%, through crossing over between homologs in meiosis. Bacteria have no meiosis, but incoming DNA must still be integrated by an (even number of) crossovers."
+    ],
+    [
+     "m",
+     "\\text{RF}=\\frac{\\text{recombinants}}{\\text{total}},\\qquad \\text{c.o.c.}=\\frac{\\text{observed DCO}}{\\text{RF}_1\\times\\text{RF}_2\\times N},\\qquad I=1-\\text{c.o.c.}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "一株 Hfr（对链霉素敏感，strˢ）与一株 F⁻（抗链霉素，strʳ）杂交，在不同时刻中断接合，接合后的细胞铺在含链霉素的选择性培养基上（Hfr 细胞被杀死），并检测各供体基因。基因首次出现的时间：a⁺ 8 分钟，b⁺ 15 分钟，c⁺ 27 分钟，d⁺ 40 分钟。写出基因顺序和相邻基因间的距离。",
+     "q_en": "An Hfr strain (streptomycin sensitive, strˢ) is mated with an F⁻ strain (streptomycin resistant, strʳ). Mating is interrupted at various times and cells are plated on streptomycin medium (killing the Hfr cells) to test for donor genes. First appearance times: a⁺ 8 min, b⁺ 15 min, c⁺ 27 min, d⁺ 40 min. Give the gene order and the distances between neighbouring genes.",
+     "a_zh": "顺序（从起点开始）a–b–c–d。距离：a–b 7 分钟，b–c 12 分钟，c–d 13 分钟。",
+     "a_en": "Order from the origin: a–b–c–d. Distances: a–b 7 min, b–c 12 min, c–d 13 min."
+    },
+    {
+     "q_zh": "三株 Hfr 按下列顺序转移基因（从先到后，只列前 4 个）：Hfr1：A B C D；Hfr2：C B A E；Hfr3：D F E A。假设染色体是环状的，推出 6 个基因在环上的顺序，并说明 Hfr2 的转移方向与 Hfr1 有何不同。",
+     "q_en": "Three Hfr strains transfer genes in these orders (first four only): Hfr1: A B C D; Hfr2: C B A E; Hfr3: D F E A. Assuming a circular chromosome, deduce the circular order of the six genes and explain how Hfr2's direction differs from Hfr1's.",
+     "a_zh": "环上顺序为 A–B–C–D–F–E（再回到 A）。Hfr1 从 A 前面开始顺时针转移；Hfr3 从 D 开始同方向：D F E A；Hfr2 从 C 开始沿相反方向：C B A E。方向不同是因为 F 因子以相反取向整合进染色体。",
+     "a_en": "The circular order is A–B–C–D–F–E (back to A). Hfr1 starts just before A and runs one way; Hfr3 starts at D in the same direction: D F E A; Hfr2 starts at C and runs the opposite way: C B A E. The direction differs because F integrated in the opposite orientation."
+    },
+    {
+     "q_zh": "在影印培养实验中，把同一块母板分别影印到两块含噬菌体 T1 的平板上，两块平板上的抗性菌落位置完全对应。这说明了什么？如果抗性是接触噬菌体后才“诱导”出来的，预期会看到什么？",
+     "q_en": "In a replica-plating experiment, one master plate is printed onto two plates containing phage T1, and the resistant colonies sit at exactly corresponding positions on both. What does this show? If resistance were induced only after contact with the phage, what would you expect?",
+     "a_zh": "抗性细胞在接触 T1 之前就存在于母板上相应菌落中，即突变是自发、随机产生的，选择只是筛出它们。若是接触后诱导，两块平板上的抗性菌落会随机分布、位置不对应。",
+     "a_en": "Resistant cells already existed in the corresponding master colonies before contact with T1: mutations arise spontaneously and randomly, and selection only reveals them. If resistance were induced after contact, resistant colonies would be scattered randomly with no correspondence between plates."
+    },
+    {
+     "q_zh": "（较难）用 P1 噬菌体从供体 a⁺ b⁺ c⁺ 转导受体 a b c，选择 a⁺ 转导子（假设每个转导颗粒携带随机的一段约 2 分钟 DNA，整合需偶数次交换）。在 a⁺ 转导子中：a⁺ b⁺ c⁺ 9%，a⁺ b⁺ c 51%，a⁺ b c⁺ 1%，a⁺ b c 39%。(a) 计算 b 和 c 与 a 的共转导频率。(b) 推断三个基因的顺序并说明理由。",
+     "q_en": "(Harder) Phage P1 grown on an a⁺ b⁺ c⁺ donor transduces an a b c recipient, selecting a⁺ transductants (assume each particle carries a random ~2-minute segment and integration needs an even number of crossovers). Among a⁺ transductants: a⁺ b⁺ c⁺ 9%, a⁺ b⁺ c 51%, a⁺ b c⁺ 1%, a⁺ b c 39%. (a) Compute the cotransduction frequencies of b and of c with a. (b) Deduce the gene order and explain.",
+     "a_zh": "(a) b 与 a 共转导：$9+51=60\\%$；c 与 a 共转导：$9+1=10\\%$。b 离 a 近得多。(b) 顺序 a–b–c。若 a–b–c，得到 a⁺ b c⁺ 需要在 a 与 b 之间、b 与 c 之间各再交换，共 4 次交换，应最稀少，实测 1% 正是最少的一类；而 c⁺ 几乎总是与 b⁺ 一起进入（10% 中有 9%），也说明 b 在 a 和 c 之间。",
+     "a_en": "(a) b with a: $9+51=60\\%$; c with a: $9+1=10\\%$. b is much closer to a. (b) Order a–b–c. With a–b–c, getting a⁺ b c⁺ needs extra crossovers between a and b and between b and c, 4 crossovers in all, so it should be rarest, and at 1% it is. Also c⁺ almost always comes in together with b⁺ (9 of the 10%), placing b between a and c."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "果蝇野生型为红眼。两个独立得到的白眼突变品系都是纯合隐性、真实遗传。两品系杂交，F1 全为红眼。两个突变位于同一基因还是不同基因？",
+     "q_en": "Wild-type fruit flies have red eyes. Two independently isolated white-eyed mutant lines are both homozygous recessive and true-breeding. Crossing the two lines gives all red-eyed F1. Are the mutations in the same gene or different genes?",
+     "a_zh": "不同基因。F1 每个基因都至少有一个来自另一亲本的野生型拷贝，两者互补，恢复红眼。若在同一基因，F1 两个拷贝都突变，仍为白眼。",
+     "a_en": "Different genes. Each F1 fly has at least one wild-type copy of each gene from the other parent, so the mutations complement and red eyes return. If they were in the same gene, both F1 copies would be mutant and the eyes would stay white.",
+     "from_zh": "第8课：互补测试",
+     "from_en": "Lesson 8: Complementation tests"
+    },
+    {
+     "q_zh": "一对表型正常的夫妇生了一个患某遗传病的女儿。假设该病由单个基因决定、完全外显，且这对夫妇确为亲生父母。最可能的遗传方式是什么？他们下一个孩子患病的概率是多少？",
+     "q_en": "Two unaffected parents have an affected daughter. Assume the disease is caused by a single gene with full penetrance and that these are the biological parents. What is the most likely mode of inheritance, and what is the chance their next child is affected?",
+     "a_zh": "常染色体隐性。若是 X 连锁隐性，女儿患病需要父亲患病，与题设矛盾；显性遗传则患病孩子至少有一个患病亲本。双亲均为携带者 $Aa\\times Aa$，下一个孩子患病概率 $\\frac14$。",
+     "a_en": "Autosomal recessive. An X-linked recessive daughter would need an affected father, which contradicts the data, and a dominant trait would need an affected parent. Both parents are carriers, $Aa\\times Aa$, so the next child is affected with probability $\\frac14$.",
+     "from_zh": "第4课：系谱分析",
+     "from_en": "Lesson 4: Pedigree analysis"
+    }
+   ]
+  },
+  {
+   "id": "molbio",
+   "zh": "分子生物学",
+   "en": "Molecular Biology",
+   "refs": "MIT 7.28 / 7.05 · Stanford Bio 83 · Alberts《Molecular Biology of the Cell》 · Watson《Molecular Biology of the Gene》 · Lodish《Molecular Cell Biology》",
+   "lesson_no": 11,
+   "total": 24,
+   "lesson": 10,
+   "title_zh": "蛋白质折叠与降解",
+   "title_en": "Protein folding and degradation",
+   "reading": "Alberts et al., Molecular Biology of the Cell Ch. 3 (protein folding) and Ch. 6 (§ 'The ubiquitin–proteasome system') · Lodish et al., Molecular Cell Biology §3.2–3.4 · MIT 7.05 / 7.28 lectures on chaperones and the proteasome · Harvard MCB 52",
+   "lecture": [
+    [
+     "h",
+     "1. 序列决定结构：Anfinsen 实验",
+     "1. Sequence determines structure: Anfinsen's experiment"
+    ],
+    [
+     "p",
+     "核糖核酸酶 A 有 124 个氨基酸、8 个半胱氨酸形成 4 个二硫键。Anfinsen 用尿素（破坏非共价相互作用）和 β-巯基乙醇（还原二硫键）使它完全变性失活；缓慢去除二者后，酶自发重新折叠，活性几乎完全恢复。结论：<b>一级序列包含了折叠成天然结构的全部信息</b>，天然结构是自由能最低的状态。",
+     "Ribonuclease A has 124 amino acids and 8 cysteines forming 4 disulfide bonds. Anfinsen fully denatured and inactivated it with urea (disrupting noncovalent interactions) and β-mercaptoethanol (reducing disulfides); when both were slowly removed the enzyme refolded on its own and regained nearly full activity. Conclusion: <b>the primary sequence holds all the information to fold into the native structure</b>, which is the lowest free-energy state."
+    ],
+    [
+     "p",
+     "对照：若先去尿素、在空气中氧化，再去还原剂，得到“错配”的二硫键，只有约 1% 活性。8 个半胱氨酸随机配对的方式数为 $7\\times5\\times3\\times1=105$，随机得到正确配对的概率约 $\\frac1{105}\\approx1\\%$。",
+     "Control: if urea is removed while the protein is oxidised in air before the reducing agent is removed, scrambled disulfides form and only about 1% activity returns. The number of ways to pair 8 cysteines randomly is $7\\times5\\times3\\times1=105$, so random pairing is right about $\\frac1{105}\\approx1\\%$ of the time."
+    ],
+    [
+     "h",
+     "2. Levinthal 悖论与折叠漏斗",
+     "2. Levinthal's paradox and the folding funnel"
+    ],
+    [
+     "p",
+     "若 100 个残基每个有 3 种构象，总构象数 $3^{100}\\approx5\\times10^{47}$；即使每秒尝试 $10^{13}$ 种，也要约 $10^{27}$ 年。但真实蛋白在毫秒到秒内折叠。解释：折叠不是随机搜索，而是沿能量“漏斗”下坡：疏水残基先塌缩成熔球态，局部二级结构迅速形成，部分正确的结构被保留。",
+     "If each of 100 residues had 3 conformations, there would be $3^{100}\\approx5\\times10^{47}$ in total; even at $10^{13}$ per second a search would take about $10^{27}$ years. Yet real proteins fold in milliseconds to seconds. Resolution: folding is not a random search but a downhill path on an energy 'funnel': hydrophobic residues collapse into a molten globule, local secondary structure forms quickly, and partly correct structure is kept."
+    ],
+    [
+     "h",
+     "3. 分子伴侣",
+     "3. Molecular chaperones"
+    ],
+    [
+     "ul",
+     [
+      "细胞内蛋白浓度高达约 300 mg/mL，新生肽链暴露的疏水片段容易相互粘连聚集。",
+      "<b>Hsp70</b>：结合新生肽链上暴露的疏水片段，利用 ATP 水解循环反复结合与释放，防止过早错误折叠。",
+      "<b>伴侣蛋白</b>（Hsp60，细菌中为 GroEL/GroES）：形成桶状腔室，把单个蛋白关在里面，让它在隔离环境中折叠，消耗 ATP。",
+      "伴侣不提供结构信息，只提高正确折叠的效率；结构信息仍来自序列。",
+      "错误折叠的蛋白可聚集成淀粉样纤维，与阿尔茨海默病、帕金森病和朊病毒病有关。"
+     ],
+     [
+      "Protein concentration in cells reaches about 300 mg/mL, so exposed hydrophobic segments of new chains tend to stick together and aggregate.",
+      "<b>Hsp70</b> binds exposed hydrophobic segments of nascent chains and, through an ATP hydrolysis cycle, binds and releases them repeatedly, preventing premature misfolding.",
+      "<b>Chaperonins</b> (Hsp60; GroEL/GroES in bacteria) form a barrel-shaped chamber that encloses a single protein so it can fold in isolation, using ATP.",
+      "Chaperones add no structural information; they only raise the efficiency of correct folding. The information still comes from the sequence.",
+      "Misfolded proteins can aggregate into amyloid fibrils, linked to Alzheimer's, Parkinson's and prion diseases."
+     ]
+    ],
+    [
+     "h",
+     "4. 泛素–蛋白酶体系统",
+     "4. The ubiquitin–proteasome system"
+    ],
+    [
+     "p",
+     "细胞用一个 76 氨基酸的小蛋白<b>泛素</b>给要降解的蛋白“贴标签”：E1（泛素激活酶）消耗 ATP 激活泛素；E2（结合酶）接过泛素；E3（连接酶）识别特定底物，把泛素连到底物赖氨酸上。重复后形成多聚泛素链（经泛素第 48 位赖氨酸相连，至少 4 个），被 <b>26S 蛋白酶体</b>识别：底物被解折叠、送入桶状核心切成短肽，泛素被回收。人类基因组编码数百种 E3，这是降解特异性的来源。",
+     "Cells tag proteins for destruction with <b>ubiquitin</b>, a small 76-amino-acid protein: E1 (activating enzyme) uses ATP to activate ubiquitin; E2 (conjugating enzyme) takes it over; E3 (ligase) recognises a specific substrate and attaches ubiquitin to its lysines. Repeating this builds a polyubiquitin chain (linked through ubiquitin's lysine 48, at least 4 units) that the <b>26S proteasome</b> recognises: the substrate is unfolded, threaded into the barrel-shaped core and cut into short peptides, and the ubiquitin is recycled. The human genome encodes hundreds of E3s, the source of specificity."
+    ],
+    [
+     "p",
+     "降解也是调控手段：细胞周期蛋白（cyclin）在有丝分裂中被 E3 复合物 APC/C 降解，细胞才能退出分裂；肿瘤抑制蛋白 p53 平时被 E3 MDM2 不断降解，DNA 损伤时稳定下来。长寿命蛋白、受损细胞器和大的聚集体则主要通过溶酶体和自噬清除。",
+     "Degradation is also a control device: cyclins are destroyed in mitosis by the E3 complex APC/C, letting cells exit division; the tumour suppressor p53 is constantly degraded by the E3 MDM2 and stabilised after DNA damage. Long-lived proteins, damaged organelles and large aggregates are cleared mainly by lysosomes and autophagy."
+    ],
+    [
+     "key",
+     "核心：序列决定结构（Anfinsen），折叠沿能量漏斗而非随机搜索（Levinthal）；Hsp70 与伴侣蛋白帮助折叠但不提供信息；E1→E2→E3 多聚泛素化，26S 蛋白酶体降解，E3 决定特异性。",
+     "Key: sequence determines structure (Anfinsen); folding follows an energy funnel, not a random search (Levinthal); Hsp70 and chaperonins assist folding without adding information; E1→E2→E3 polyubiquitination sends proteins to the 26S proteasome, with E3s supplying specificity."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第10课回顾：翻译分起始、延伸、终止。原核起始靠 SD 序列与 16S rRNA 配对，真核靠 5' 帽扫描到 AUG（Kozak 序列）。延伸中氨酰-tRNA 由 EF-Tu·GTP 送到 A 位，肽酰转移酶（23S/28S rRNA，核酶）催化成肽，EF-G 推动移位；tRNA 依次经过 A、P、E 位。终止密码子由释放因子识别。",
+     "Lesson 10 recap: translation has initiation, elongation and termination. Prokaryotes initiate by pairing the Shine–Dalgarno sequence with 16S rRNA; eukaryotes scan from the 5' cap to AUG (Kozak sequence). In elongation EF-Tu·GTP delivers aminoacyl-tRNA to the A site, peptidyl transferase (23S/28S rRNA, a ribozyme) forms the bond, and EF-G drives translocation; tRNAs move through the A, P and E sites. Release factors recognise stop codons."
+    ],
+    [
+     "p",
+     "第9课回顾：64 个密码子编码 20 种氨基酸和 3 个终止信号；摆动配对让一个 tRNA 识别多个密码子。氨酰-tRNA 合成酶把正确氨基酸装到 tRNA 上，是翻译准确性的关键。",
+     "Lesson 9 recap: 64 codons encode 20 amino acids and 3 stops; wobble pairing lets one tRNA read several codons. Aminoacyl-tRNA synthetases load the correct amino acid onto each tRNA, the key to translational accuracy."
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "在 Anfinsen 的“错配”实验中，向含错误二硫键的失活核糖核酸酶中加入微量 β-巯基乙醇（在不含尿素的缓冲液中），活性会逐渐恢复。为什么？这支持哪个结论？",
+     "q_en": "In Anfinsen's 'scrambled' experiment, adding a trace of β-mercaptoethanol (in buffer without urea) to inactive ribonuclease with wrong disulfides slowly restores activity. Why, and which conclusion does this support?",
+     "a_zh": "微量还原剂让二硫键可以断开并重新配对（二硫键交换），蛋白因此能在构象之间转换，最终到达自由能最低、最稳定的天然结构。这支持“天然结构是热力学最稳定状态，由序列决定”的结论。",
+     "a_en": "A trace of reducing agent lets disulfides break and re-pair (disulfide shuffling), so the protein can move between conformations and settle in the lowest free-energy, most stable native structure. This supports the conclusion that the native structure is the thermodynamically most stable state, encoded by the sequence."
+    },
+    {
+     "q_zh": "某蛋白有 6 个半胱氨酸，天然状态形成 3 个二硫键。若完全随机配对，可能的配对方式有多少种？随机得到天然配对的概率是多少？",
+     "q_en": "A protein has 6 cysteines that form 3 disulfide bonds in the native state. If pairing were completely random, how many pairings are possible, and what is the chance of getting the native one?",
+     "a_zh": "第一个半胱氨酸有 5 个可选伙伴，剩下 4 个中第一个有 3 个选择，最后 2 个只能互配：$5\\times3\\times1=15$ 种。随机得到天然配对的概率 $\\frac{1}{15}\\approx6.7\\%$。",
+     "a_en": "The first cysteine has 5 possible partners, the first of the remaining 4 has 3, and the last 2 must pair: $5\\times3\\times1=15$ pairings. The chance of the native one is $\\frac{1}{15}\\approx6.7\\%$."
+    },
+    {
+     "q_zh": "Levinthal 估算：一个 150 个残基的蛋白，假设每个残基只有 2 种构象，每秒能尝试 $10^{12}$ 种构象。遍历所有构象需要多少年？（$2^{150}\\approx1.43\\times10^{45}$，1 年 $\\approx3.15\\times10^7$ s，宇宙年龄约 $1.4\\times10^{10}$ 年。）这与真实折叠时间（毫秒到秒）相比说明什么？",
+     "q_en": "Levinthal estimate: a 150-residue protein with only 2 conformations per residue samples $10^{12}$ conformations per second. How many years to try them all? ($2^{150}\\approx1.43\\times10^{45}$, 1 year $\\approx3.15\\times10^7$ s, the universe is about $1.4\\times10^{10}$ years old.) What does comparing this with real folding times (milliseconds to seconds) show?",
+     "a_zh": "时间 $=\\frac{1.43\\times10^{45}}{10^{12}}=1.43\\times10^{33}$ s $\\approx\\frac{1.43\\times10^{33}}{3.15\\times10^7}\\approx4.5\\times10^{25}$ 年，是宇宙年龄的约 $3\\times10^{15}$ 倍。真实蛋白在毫秒到秒内折叠，说明折叠不是随机遍历，而是沿能量漏斗逐步形成有利结构。",
+     "a_en": "Time $=\\frac{1.43\\times10^{45}}{10^{12}}=1.43\\times10^{33}$ s $\\approx\\frac{1.43\\times10^{33}}{3.15\\times10^7}\\approx4.5\\times10^{25}$ years, about $3\\times10^{15}$ times the age of the universe. Since real proteins fold in milliseconds to seconds, folding cannot be a random search; it proceeds down an energy funnel, building favourable structure step by step."
+    },
+    {
+     "q_zh": "（较难）预测下列情况的结果，并说明理由：(a) 把某短寿命蛋白的所有赖氨酸突变为精氨酸（假设该蛋白只能在赖氨酸上被泛素化）；(b) 用蛋白酶体抑制剂处理细胞后，细胞内多聚泛素化蛋白的量；(c) 表达一种无法被 APC/C 识别、因而不能降解的细胞周期蛋白 B。",
+     "q_en": "(Harder) Predict the outcome and explain: (a) all lysines of a short-lived protein are mutated to arginine (assume the protein can be ubiquitinated only on lysines); (b) the amount of polyubiquitinated protein in cells treated with a proteasome inhibitor; (c) expressing a cyclin B that APC/C cannot recognise, so it cannot be degraded.",
+     "a_zh": "(a) 精氨酸同样带正电，但没有可接泛素的 ε-氨基，蛋白不能被泛素化，半衰期显著延长。(b) 泛素标记仍在进行但不能被降解，多聚泛素化蛋白积累。(c) 细胞周期蛋白 B 持续存在，CDK1 一直活跃，细胞停滞在有丝分裂中期之后，不能退出有丝分裂。",
+     "a_en": "(a) Arginine keeps the positive charge but lacks the ε-amino group that ubiquitin attaches to, so the protein cannot be ubiquitinated and its half-life rises sharply. (b) Tagging continues but tagged proteins are not destroyed, so polyubiquitinated proteins accumulate. (c) Cyclin B persists, CDK1 stays active, and cells arrest in mitosis, unable to exit."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "某真核基因的前体 mRNA 含 4 个外显子（长度依次为 150、200、100、250 nt）和 3 个内含子。加工后的成熟 mRNA 带有 200 nt 的 poly(A) 尾。不计 5' 帽，成熟 mRNA 长多少 nt？加工包括哪三个步骤？",
+     "q_en": "A eukaryotic pre-mRNA has 4 exons (150, 200, 100 and 250 nt) and 3 introns. The mature mRNA carries a 200-nt poly(A) tail. Ignoring the 5' cap, how long is the mature mRNA, and what are the three processing steps?",
+     "a_zh": "$150+200+100+250+200=900$ nt。三步：加 5' 帽、剪接去除内含子、3' 端切割并加 poly(A) 尾。",
+     "a_en": "$150+200+100+250+200=900$ nt. The steps: 5' capping, splicing out the introns, and 3' cleavage with poly(A) addition.",
+     "from_zh": "第8课：RNA加工与剪接",
+     "from_en": "Lesson 8: RNA processing and splicing"
+    },
+    {
+     "q_zh": "Meselson–Stahl 实验：大肠杆菌在 ¹⁵N 培养基中长了许多代，DNA 全为重型，然后转入 ¹⁴N 培养基。假设复制是半保留的，经过 2 代后，CsCl 密度梯度离心中重、杂合、轻三种 DNA 各占多少？",
+     "q_en": "Meselson–Stahl: E. coli grown for many generations in ¹⁵N medium (all DNA heavy) is moved to ¹⁴N medium. Assuming semiconservative replication, after 2 generations what fractions of DNA are heavy, hybrid and light in a CsCl density gradient?",
+     "a_zh": "第 1 代全为杂合（¹⁵N/¹⁴N）；第 2 代一半杂合、一半轻（¹⁴N/¹⁴N），重型 0%。",
+     "a_en": "Generation 1 is all hybrid (¹⁵N/¹⁴N); generation 2 is half hybrid and half light (¹⁴N/¹⁴N), with 0% heavy.",
+     "from_zh": "第4课：DNA复制机制",
+     "from_en": "Lesson 4: DNA replication"
+    }
+   ]
+  },
+  {
+   "id": "biochem",
+   "zh": "生物化学",
+   "en": "Biochemistry",
+   "refs": "MIT 7.05 / 5.07 · Stanford Biochem 200 · Lehninger《Principles of Biochemistry》 · Berg/Stryer《Biochemistry》",
+   "lesson_no": 11,
+   "total": 25,
+   "lesson": 10,
+   "title_zh": "糖类",
+   "title_en": "Carbohydrates",
+   "reading": "Lehninger, Principles of Biochemistry Ch. 7 (Carbohydrates and Glycobiology) §7.1–7.3 · Berg, Tymoczko & Stryer, Biochemistry Ch. 11 · MIT 7.05 lectures on sugars · Stanford BIOC 200",
+   "lecture": [
+    [
+     "h",
+     "1. 单糖：醛糖与酮糖",
+     "1. Monosaccharides: aldoses and ketoses"
+    ],
+    [
+     "p",
+     "单糖通式常为 $(\\mathrm{CH_2O})_n$，$n=3$ 到 7。羰基在链端（醛基）的是<b>醛糖</b>，在链中（酮基）的是<b>酮糖</b>。葡萄糖 $\\mathrm{C_6H_{12}O_6}$ 是醛己糖，果糖是酮己糖，核糖是醛戊糖。",
+     "Monosaccharides usually have the formula $(\\mathrm{CH_2O})_n$ with $n=3$ to 7. With the carbonyl at the chain end (aldehyde) the sugar is an <b>aldose</b>; inside the chain (ketone), a <b>ketose</b>. Glucose $\\mathrm{C_6H_{12}O_6}$ is an aldohexose, fructose a ketohexose and ribose an aldopentose."
+    ],
+    [
+     "p",
+     "有 $n$ 个手性碳就有 $2^n$ 个立体异构体。醛己糖有 4 个手性碳（C2–C5），共 16 种，其中 8 种为 D 型。D/L 由离羰基最远的手性碳（葡萄糖的 C5）决定：其羟基在费歇尔投影右侧为 D。生物体中的糖绝大多数是 D 型。",
+     "$n$ chiral carbons give $2^n$ stereoisomers. Aldohexoses have 4 chiral carbons (C2–C5), so 16 isomers, 8 of them D. D or L is set by the chiral carbon farthest from the carbonyl (C5 in glucose): hydroxyl on the right in the Fischer projection means D. Nearly all biological sugars are D."
+    ],
+    [
+     "h",
+     "2. 成环与异头物",
+     "2. Ring formation and anomers"
+    ],
+    [
+     "p",
+     "在水中，葡萄糖 C5 的羟基进攻 C1 醛基形成环状半缩醛（六元环，吡喃糖）。C1 成为新的手性中心，称为<b>异头碳</b>：C1 羟基与 C6 的 $\\mathrm{CH_2OH}$ 位于环的相反一侧为 α，同侧为 β。两种异头物通过开链形式相互转换，称为<b>变旋</b>。平衡时约 36% α、64% β，开链形式不到 1%。β 型更多，因为其所有大取代基都处于椅式构象的平伏键。",
+     "In water the C5 hydroxyl of glucose attacks the C1 aldehyde to form a cyclic hemiacetal (a six-membered pyranose ring). C1 becomes a new chiral centre, the <b>anomeric carbon</b>: C1 hydroxyl on the opposite side of the ring from the C6 $\\mathrm{CH_2OH}$ is α, on the same side β. The anomers interconvert through the open chain, called <b>mutarotation</b>. At equilibrium about 36% is α and 64% β, with under 1% open chain. β dominates because all its bulky groups sit in equatorial positions of the chair."
+    ],
+    [
+     "h",
+     "3. 糖苷键与二糖",
+     "3. Glycosidic bonds and disaccharides"
+    ],
+    [
+     "p",
+     "一个糖的异头碳与另一分子的羟基脱水，形成 <b>O-糖苷键</b>。异头碳若仍为游离半缩醛，能开环成醛并还原 $\\mathrm{Cu^{2+}}$（斐林/本尼迪特试剂），称为<b>还原糖</b>。",
+     "A sugar's anomeric carbon condenses with a hydroxyl of another molecule, releasing water, to form an <b>O-glycosidic bond</b>. If an anomeric carbon is still a free hemiacetal, it can open to an aldehyde and reduce $\\mathrm{Cu^{2+}}$ (Fehling's or Benedict's reagent): a <b>reducing sugar</b>."
+    ],
+    [
+     "ul",
+     [
+      "麦芽糖：Glc(α1→4)Glc，还原糖（右侧葡萄糖的 C1 游离）。",
+      "乳糖：Gal(β1→4)Glc，还原糖；乳糖酶缺乏导致乳糖不耐受。",
+      "蔗糖：Glc(α1↔2β)Fru，两个异头碳都参与成键，<b>非还原糖</b>。",
+      "海藻糖：Glc(α1↔1α)Glc，也是非还原糖。"
+     ],
+     [
+      "Maltose: Glc(α1→4)Glc, reducing (C1 of the right-hand glucose is free).",
+      "Lactose: Gal(β1→4)Glc, reducing; lactase deficiency causes lactose intolerance.",
+      "Sucrose: Glc(α1↔2β)Fru, both anomeric carbons are in the bond, so it is <b>non-reducing</b>.",
+      "Trehalose: Glc(α1↔1α)Glc, also non-reducing."
+     ]
+    ],
+    [
+     "h",
+     "4. 多糖：储能与结构",
+     "4. Polysaccharides: storage and structure"
+    ],
+    [
+     "ul",
+     [
+      "淀粉（植物储能）：直链淀粉为 α1→4 长链，呈螺旋；支链淀粉另有 α1→6 分支，约每 24–30 个残基一个。",
+      "糖原（动物储能，肝脏与肌肉）：结构像支链淀粉但分支更密，约每 8–12 个残基一个。分支多意味着非还原端多，糖原磷酸化酶可同时从许多末端释放葡萄糖。",
+      "纤维素（植物细胞壁）：β1→4 连接，每个残基相对前一个翻转 180°，形成笔直的长链，链间大量氢键形成坚韧纤维。人缺少水解 β1→4 键的纤维素酶。",
+      "几丁质（节肢动物外骨骼、真菌细胞壁）：N-乙酰葡糖胺的 β1→4 聚合物。"
+     ],
+     [
+      "Starch (plant storage): amylose is a long α1→4 chain that coils into a helix; amylopectin adds α1→6 branches about every 24–30 residues.",
+      "Glycogen (animal storage, liver and muscle): like amylopectin but more branched, about every 8–12 residues. More branches mean more non-reducing ends, so glycogen phosphorylase can release glucose from many ends at once.",
+      "Cellulose (plant cell walls): β1→4 links flip each residue 180° relative to the last, giving straight chains held by extensive hydrogen bonds into tough fibres. Humans lack cellulase to hydrolyse β1→4 bonds.",
+      "Chitin (arthropod exoskeletons, fungal walls): a β1→4 polymer of N-acetylglucosamine."
+     ]
+    ],
+    [
+     "p",
+     "糖还常连在蛋白和脂质上：N-连接糖链接在天冬酰胺上，O-连接糖链接在丝氨酸或苏氨酸上。ABO 血型就是红细胞表面糖链末端一个糖残基的差异。",
+     "Sugars are also attached to proteins and lipids: N-linked glycans on asparagine, O-linked glycans on serine or threonine. The ABO blood groups differ by a single terminal sugar residue on red-cell surface glycans."
+    ],
+    [
+     "key",
+     "核心：醛糖/酮糖，$2^n$ 个立体异构体，D/L 看最远手性碳；成环产生 α/β 异头物并变旋；游离异头碳=还原糖；α1→4 + α1→6 用于储能，β1→4 用于结构。",
+     "Key: aldoses/ketoses, $2^n$ stereoisomers, D/L from the farthest chiral carbon; ring closure creates α/β anomers that mutarotate; a free anomeric carbon makes a reducing sugar; α1→4 plus α1→6 for storage, β1→4 for structure."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第10课回顾：竞争性抑制剂与底物争夺活性位点，表观 $K_m$ 变为 $\\alpha K_m$、$V_{max}$ 不变；反竞争性抑制只结合 ES，$K_m$ 和 $V_{max}$ 同除以 $\\alpha'$；混合型两者都变。$\\alpha=1+\\frac{[I]}{K_I}$。别构酶的动力学曲线呈 S 形。",
+     "Lesson 10 recap: a competitive inhibitor competes for the active site, so the apparent $K_m$ becomes $\\alpha K_m$ and $V_{max}$ is unchanged; an uncompetitive inhibitor binds only ES, dividing both $K_m$ and $V_{max}$ by $\\alpha'$; mixed inhibition changes both. $\\alpha=1+\\frac{[I]}{K_I}$. Allosteric enzymes give sigmoidal kinetics."
+    ],
+    [
+     "p",
+     "第9课回顾：米氏方程描述初速度与底物浓度的关系；$[S]=K_m$ 时 $v=\\frac12V_{max}$。",
+     "Lesson 9 recap: the Michaelis–Menten equation relates initial rate to substrate concentration; at $[S]=K_m$, $v=\\frac12V_{max}$."
+    ],
+    [
+     "m",
+     "v_0=\\frac{V_{max}[S]}{K_m+[S]},\\qquad \\text{competitive: } v_0=\\frac{V_{max}[S]}{\\alpha K_m+[S]},\\quad \\alpha=1+\\frac{[I]}{K_I}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "开链形式的醛戊糖（如核糖）有几个手性碳？共有多少种立体异构体？其中多少种是 D 型？",
+     "q_en": "How many chiral carbons does an open-chain aldopentose (such as ribose) have? How many stereoisomers are there, and how many are D?",
+     "a_zh": "手性碳为 C2、C3、C4，共 3 个；立体异构体 $2^3=8$ 种，其中 D 型 4 种、L 型 4 种。",
+     "a_en": "C2, C3 and C4 are chiral, 3 in all; there are $2^3=8$ stereoisomers, 4 D and 4 L."
+    },
+    {
+     "q_zh": "已知比旋光度：α-D-吡喃葡萄糖 $+112.2^\\circ$，β-D-吡喃葡萄糖 $+18.7^\\circ$，平衡混合物 $+52.7^\\circ$（假设只有这两种形式贡献旋光，开链形式可忽略，旋光度按组成线性相加）。求平衡时 α 与 β 的比例。",
+     "q_en": "Specific rotations: α-D-glucopyranose $+112.2^\\circ$, β-D-glucopyranose $+18.7^\\circ$, equilibrium mixture $+52.7^\\circ$ (assume only these two forms contribute, the open chain is negligible, and rotation adds linearly with composition). Find the equilibrium fractions of α and β.",
+     "a_zh": "设 α 占 $x$：$112.2x+18.7(1-x)=52.7$，$93.5x=34.0$，$x\\approx0.364$。所以 α 约 36.4%，β 约 63.6%。",
+     "a_en": "Let α be a fraction $x$: $112.2x+18.7(1-x)=52.7$, so $93.5x=34.0$ and $x\\approx0.364$. Thus about 36.4% α and 63.6% β."
+    },
+    {
+     "q_zh": "下列糖中哪些是还原糖？麦芽糖 Glc(α1→4)Glc、蔗糖 Glc(α1↔2β)Fru、乳糖 Gal(β1→4)Glc、海藻糖 Glc(α1↔1α)Glc。说明判断依据。",
+     "q_en": "Which of these are reducing sugars? Maltose Glc(α1→4)Glc, sucrose Glc(α1↔2β)Fru, lactose Gal(β1→4)Glc, trehalose Glc(α1↔1α)Glc. Explain the criterion.",
+     "a_zh": "麦芽糖和乳糖是还原糖：第二个残基的异头碳（C1）未参与糖苷键，可开环成醛。蔗糖和海藻糖的两个异头碳都在糖苷键中（↔ 表示），不能开环，是非还原糖。",
+     "a_en": "Maltose and lactose are reducing: the second residue's anomeric carbon (C1) is not in the glycosidic bond and can open to an aldehyde. In sucrose and trehalose both anomeric carbons are in the bond (shown by ↔), so they cannot open and are non-reducing."
+    },
+    {
+     "q_zh": "（较难）一个糖原分子含 30000 个葡萄糖残基，假设平均每 10 个残基有一个 α1→6 分支点。(a) 估算分支点数目和非还原端数目（每增加一个分支多一个非还原端，主链本身有 1 个）。(b) 同样 30000 个残基的直链淀粉有几个非还原端？(c) 用这一差别解释为什么高度分支有利于在运动时快速动员葡萄糖（糖原磷酸化酶只从非还原端逐个切下葡萄糖）。",
+     "q_en": "(Harder) A glycogen molecule contains 30,000 glucose residues, with on average one α1→6 branch point per 10 residues. (a) Estimate the number of branch points and of non-reducing ends (each branch adds one non-reducing end; the main chain has 1). (b) How many non-reducing ends would an unbranched amylose of 30,000 residues have? (c) Use the difference to explain why heavy branching helps release glucose quickly during exercise (glycogen phosphorylase removes glucose one unit at a time only from non-reducing ends).",
+     "a_zh": "(a) 分支点约 $\\frac{30000}{10}=3000$ 个，非还原端约 $3000+1=3001$ 个。(b) 直链淀粉只有 1 个非还原端。(c) 糖原磷酸化酶可同时在约 3000 个末端工作，释放葡萄糖的速度约为直链的 3000 倍；分支还提高水溶性，使分子更紧凑。",
+     "a_en": "(a) About $\\frac{30000}{10}=3000$ branch points and $3000+1=3001$ non-reducing ends. (b) Amylose has just 1 non-reducing end. (c) Glycogen phosphorylase can work at about 3000 ends at once, releasing glucose about 3000 times faster than from a single chain; branching also raises solubility and keeps the molecule compact."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "某酶使反应的活化自由能降低 20 kJ/mol。温度 310 K，$R=8.314\\ \\text{J\\,mol}^{-1}\\text{K}^{-1}$，假设其他因素（指前因子）不变，速率常数 $k\\propto e^{-\\Delta G^\\ddagger/RT}$。反应加速多少倍？",
+     "q_en": "An enzyme lowers a reaction's activation free energy by 20 kJ/mol. At 310 K with $R=8.314\\ \\text{J\\,mol}^{-1}\\text{K}^{-1}$, and assuming everything else (the pre-exponential factor) is unchanged so that $k\\propto e^{-\\Delta G^\\ddagger/RT}$, by what factor does the rate rise?",
+     "a_zh": "倍数 $=e^{\\Delta\\Delta G^\\ddagger/RT}=e^{20000/(8.314\\times310)}=e^{7.76}\\approx2.3\\times10^3$。",
+     "a_en": "Factor $=e^{\\Delta\\Delta G^\\ddagger/RT}=e^{20000/(8.314\\times310)}=e^{7.76}\\approx2.3\\times10^3$.",
+     "from_zh": "第8课：酶催化原理",
+     "from_en": "Lesson 8: Principles of enzyme catalysis"
+    },
+    {
+     "q_zh": "三肽 Ala-Gly-Ser 由游离氨基酸脱水缩合而成。已知游离氨基酸摩尔质量：Ala 89.09、Gly 75.07、Ser 105.09 g/mol，水 18.02 g/mol。(a) 有几个肽键？(b) 求三肽的摩尔质量。(c) 为什么肽键是平面的？",
+     "q_en": "The tripeptide Ala-Gly-Ser forms from free amino acids by condensation. Molar masses of the free amino acids: Ala 89.09, Gly 75.07, Ser 105.09 g/mol; water 18.02 g/mol. (a) How many peptide bonds? (b) Find the tripeptide's molar mass. (c) Why is the peptide bond planar?",
+     "a_zh": "(a) 2 个，释放 2 分子水。(b) $89.09+75.07+105.09-2\\times18.02=233.21$ g/mol。(c) C–N 键与 C=O 共振，具有约 40% 双键性质，不能自由旋转，六个原子共面（通常为反式）。",
+     "a_en": "(a) 2, releasing 2 waters. (b) $89.09+75.07+105.09-2\\times18.02=233.21$ g/mol. (c) The C–N bond resonates with C=O and has about 40% double-bond character, so it cannot rotate freely and the six atoms lie in a plane (usually trans).",
+     "from_zh": "第4课：肽键与蛋白质一级结构",
+     "from_en": "Lesson 4: Peptide bonds and primary structure"
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "zh": "普通物理学",
+   "en": "General Physics",
+   "refs": "MIT 8.01/8.02 · Princeton PHY 103/104 · Stanford Physics 41/43 · Halliday, Resnick & Walker《Fundamentals of Physics》 · Kleppner & Kolenkow《An Introduction to Mechanics》 · Purcell《Electricity and Magnetism》",
+   "lesson_no": 11,
+   "total": 34,
+   "lesson": 10,
+   "title_zh": "刚体转动与转动惯量",
+   "title_en": "Rotation and moment of inertia",
+   "reading": "Halliday, Resnick & Walker, Fundamentals of Physics Ch. 10 §10.1–10.6 (rotational variables, kinetic energy of rotation, calculating the rotational inertia) · Kleppner & Kolenkow, An Introduction to Mechanics §7.1–7.3 · MIT 8.01 Lectures 19–20 · Princeton PHY 103",
+   "lecture": [
+    [
+     "h",
+     "1. 角量与转动运动学",
+     "1. Angular variables and rotational kinematics"
+    ],
+    [
+     "p",
+     "刚体绕固定轴转动时，所有点转过相同角度。角位置 $\\theta$（弧度），角速度 $\\omega=\\frac{d\\theta}{dt}$（rad/s），角加速度 $\\alpha=\\frac{d\\omega}{dt}$（rad/s²）。恒定 $\\alpha$ 时的公式与一维匀加速运动（第1课）完全对应：",
+     "When a rigid body rotates about a fixed axis, every point turns through the same angle. Angular position $\\theta$ (radians), angular velocity $\\omega=\\frac{d\\theta}{dt}$ (rad/s), angular acceleration $\\alpha=\\frac{d\\omega}{dt}$ (rad/s²). For constant $\\alpha$ the formulas mirror 1D constant-acceleration motion (Lesson 1):"
+    ],
+    [
+     "m",
+     "\\omega=\\omega_0+\\alpha t,\\qquad \\theta=\\omega_0t+\\tfrac12\\alpha t^2,\\qquad \\omega^2=\\omega_0^2+2\\alpha\\theta"
+    ],
+    [
+     "p",
+     "离轴距离 $r$ 的点：线速度 $v=r\\omega$，切向加速度 $a_t=r\\alpha$，向心加速度 $a_c=\\omega^2r=\\frac{v^2}{r}$。注意这些关系要求角度用弧度。",
+     "A point at distance $r$ from the axis has speed $v=r\\omega$, tangential acceleration $a_t=r\\alpha$ and centripetal acceleration $a_c=\\omega^2r=\\frac{v^2}{r}$. These relations require radians."
+    ],
+    [
+     "h",
+     "2. 转动动能与转动惯量",
+     "2. Rotational kinetic energy and moment of inertia"
+    ],
+    [
+     "p",
+     "把刚体看成许多质点 $m_i$，各自速度 $r_i\\omega$，总动能 $K=\\sum\\frac12m_ir_i^2\\omega^2$。定义<b>转动惯量</b> $I=\\sum m_ir_i^2$（连续体 $I=\\int r^2\\,dm$），则",
+     "Treat the body as many particles $m_i$ moving at $r_i\\omega$; the total kinetic energy is $K=\\sum\\frac12m_ir_i^2\\omega^2$. Defining the <b>moment of inertia</b> $I=\\sum m_ir_i^2$ (for a continuum $I=\\int r^2\\,dm$),"
+    ],
+    [
+     "m",
+     "K_{\\text{rot}}=\\tfrac12I\\omega^2\\qquad(\\text{compare } K=\\tfrac12mv^2)"
+    ],
+    [
+     "p",
+     "$I$ 是转动中的“惯性”，不仅取决于质量，还取决于质量离轴多远，而且<b>与转轴有关</b>。例：均匀细杆（质量 $M$，长 $L$）绕中点垂直轴，线密度 $\\lambda=\\frac ML$：$I=\\int_{-L/2}^{L/2}x^2\\lambda\\,dx=\\frac{\\lambda L^3}{12}=\\frac{ML^2}{12}$。",
+     "$I$ is rotational inertia; it depends not only on mass but on how far the mass sits from the axis, and it <b>depends on the axis</b>. Example: a uniform thin rod (mass $M$, length $L$) about a perpendicular axis through its centre, with $\\lambda=\\frac ML$: $I=\\int_{-L/2}^{L/2}x^2\\lambda\\,dx=\\frac{\\lambda L^3}{12}=\\frac{ML^2}{12}$."
+    ],
+    [
+     "h",
+     "3. 常见转动惯量与平行轴定理",
+     "3. Common moments of inertia and the parallel-axis theorem"
+    ],
+    [
+     "ul",
+     [
+      "细圆环绕中心轴：$MR^2$（所有质量都在半径 $R$ 处）。",
+      "均匀实心圆盘/圆柱绕中心轴：$\\frac12MR^2$。",
+      "均匀实心球绕直径：$\\frac25MR^2$；薄球壳：$\\frac23MR^2$。",
+      "细杆绕中点：$\\frac1{12}ML^2$；绕一端：$\\frac13ML^2$。"
+     ],
+     [
+      "Thin hoop about its central axis: $MR^2$ (all mass at radius $R$).",
+      "Uniform solid disk/cylinder about its central axis: $\\frac12MR^2$.",
+      "Uniform solid sphere about a diameter: $\\frac25MR^2$; thin spherical shell: $\\frac23MR^2$.",
+      "Thin rod about its centre: $\\frac1{12}ML^2$; about one end: $\\frac13ML^2$."
+     ]
+    ],
+    [
+     "m",
+     "I=I_{\\text{cm}}+Md^2\\qquad(\\text{parallel axes a distance } d \\text{ apart})"
+    ],
+    [
+     "p",
+     "平行轴定理：绕任意轴的 $I$ 等于绕过质心的平行轴的 $I_{\\text{cm}}$ 加 $Md^2$。所以绕质心轴的转动惯量最小。验证：细杆绕端点 $=\\frac1{12}ML^2+M\\left(\\frac L2\\right)^2=\\frac13ML^2$。例：飞轮为均匀圆盘 $M=10$ kg，$R=0.30$ m，转速 120 r/min：$\\omega=4\\pi\\approx12.57$ rad/s，$I=0.45\\ \\text{kg·m}^2$，$K=\\frac12(0.45)(12.57)^2\\approx35.5$ J。",
+     "Parallel-axis theorem: $I$ about any axis equals $I_{\\text{cm}}$ about the parallel axis through the centre of mass plus $Md^2$, so the centre-of-mass axis gives the smallest $I$. Check: a rod about its end $=\\frac1{12}ML^2+M\\left(\\frac L2\\right)^2=\\frac13ML^2$. Example: a flywheel that is a uniform disk with $M=10$ kg and $R=0.30$ m spins at 120 rev/min: $\\omega=4\\pi\\approx12.57$ rad/s, $I=0.45\\ \\text{kg·m}^2$, $K=\\frac12(0.45)(12.57)^2\\approx35.5$ J."
+    ],
+    [
+     "key",
+     "核心：$v=r\\omega$，$a_t=r\\alpha$，恒定 $\\alpha$ 公式与平动对应；$K=\\frac12I\\omega^2$，$I=\\int r^2dm$ 依赖于转轴；平行轴定理 $I=I_{\\text{cm}}+Md^2$。",
+     "Key: $v=r\\omega$, $a_t=r\\alpha$, constant-$\\alpha$ formulas mirror translation; $K=\\frac12I\\omega^2$ with $I=\\int r^2dm$ depending on the axis; parallel-axis theorem $I=I_{\\text{cm}}+Md^2$."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第10课回顾：质心 $\\vec r_{\\text{cm}}=\\frac{\\sum m_i\\vec r_i}{M}$；外力合力决定质心运动 $\\vec F_{\\text{ext}}=M\\vec a_{\\text{cm}}$；火箭方程 $\\Delta v=u\\ln\\frac{m_0}{m_f}$。今天平行轴定理中的 $d$ 正是到质心的距离。",
+     "Lesson 10 recap: centre of mass $\\vec r_{\\text{cm}}=\\frac{\\sum m_i\\vec r_i}{M}$; the net external force drives the centre of mass, $\\vec F_{\\text{ext}}=M\\vec a_{\\text{cm}}$; rocket equation $\\Delta v=u\\ln\\frac{m_0}{m_f}$. Today's parallel-axis distance $d$ is measured from the centre of mass."
+    ],
+    [
+     "p",
+     "第9课回顾：没有外力时动量守恒；弹性碰撞动能也守恒，完全非弹性碰撞后两物体共同运动。",
+     "Lesson 9 recap: momentum is conserved without external force; elastic collisions also conserve kinetic energy, and perfectly inelastic collisions leave the bodies moving together."
+    ],
+    [
+     "m",
+     "x_{\\text{cm}}=\\frac{\\sum m_ix_i}{\\sum m_i},\\qquad \\sum\\vec p_{\\text{before}}=\\sum\\vec p_{\\text{after}}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "一个轮子从静止开始以恒定角加速度 $2.0\\ \\text{rad/s}^2$ 转动。求 5.0 s 后的 (a) 角速度；(b) 转过的角度（及圈数）；(c) 离轴 0.40 m 处一点的线速度和向心加速度。",
+     "q_en": "A wheel starts from rest with constant angular acceleration $2.0\\ \\text{rad/s}^2$. After 5.0 s find (a) its angular velocity; (b) the angle turned (and number of revolutions); (c) the speed and centripetal acceleration of a point 0.40 m from the axis.",
+     "a_zh": "(a) $\\omega=\\alpha t=10$ rad/s。(b) $\\theta=\\frac12\\alpha t^2=25$ rad $\\approx\\frac{25}{2\\pi}\\approx3.98$ 圈。(c) $v=r\\omega=4.0$ m/s，$a_c=\\omega^2r=100\\times0.40=40\\ \\text{m/s}^2$。",
+     "a_en": "(a) $\\omega=\\alpha t=10$ rad/s. (b) $\\theta=\\frac12\\alpha t^2=25$ rad $\\approx\\frac{25}{2\\pi}\\approx3.98$ rev. (c) $v=r\\omega=4.0$ m/s and $a_c=\\omega^2r=100\\times0.40=40\\ \\text{m/s}^2$."
+    },
+    {
+     "q_zh": "一根质量可忽略的轻杆上固定三个质点：1 kg 在 $x=0$，2 kg 在 $x=0.50$ m，3 kg 在 $x=1.00$ m。求绕垂直于杆的轴的转动惯量：(a) 轴过 $x=0$；(b) 轴过质心（先求质心位置，再用平行轴定理，并直接计算验证）。",
+     "q_en": "Three point masses are fixed on a massless rod: 1 kg at $x=0$, 2 kg at $x=0.50$ m, 3 kg at $x=1.00$ m. Find the moment of inertia about an axis perpendicular to the rod (a) through $x=0$; (b) through the centre of mass (find it first, use the parallel-axis theorem, and verify directly).",
+     "a_zh": "(a) $I_0=0+2(0.25)+3(1)=3.5\\ \\text{kg·m}^2$。(b) $x_{\\text{cm}}=\\frac{0+1+3}{6}=\\frac23\\approx0.667$ m。$I_{\\text{cm}}=I_0-Md^2=3.5-6\\left(\\frac23\\right)^2=3.5-2.667=0.833\\ \\text{kg·m}^2$。直接计算：$1\\left(\\frac23\\right)^2+2\\left(\\frac16\\right)^2+3\\left(\\frac13\\right)^2=0.444+0.056+0.333=0.833$，一致。",
+     "a_en": "(a) $I_0=0+2(0.25)+3(1)=3.5\\ \\text{kg·m}^2$. (b) $x_{\\text{cm}}=\\frac{0+1+3}{6}=\\frac23\\approx0.667$ m. $I_{\\text{cm}}=I_0-Md^2=3.5-6\\left(\\frac23\\right)^2=3.5-2.667=0.833\\ \\text{kg·m}^2$. Directly: $1\\left(\\frac23\\right)^2+2\\left(\\frac16\\right)^2+3\\left(\\frac13\\right)^2=0.444+0.056+0.333=0.833$, matching."
+    },
+    {
+     "q_zh": "一个均匀实心圆盘质量 2.0 kg、半径 0.10 m，绕中心轴以 300 r/min 转动。求它的转动动能。",
+     "q_en": "A uniform solid disk of mass 2.0 kg and radius 0.10 m spins about its central axis at 300 rev/min. Find its rotational kinetic energy.",
+     "a_zh": "$\\omega=300\\times\\frac{2\\pi}{60}=10\\pi\\approx31.4$ rad/s；$I=\\frac12MR^2=\\frac12(2.0)(0.01)=0.010\\ \\text{kg·m}^2$；$K=\\frac12(0.010)(31.4)^2\\approx4.93$ J。",
+     "a_en": "$\\omega=300\\times\\frac{2\\pi}{60}=10\\pi\\approx31.4$ rad/s; $I=\\frac12MR^2=\\frac12(2.0)(0.01)=0.010\\ \\text{kg·m}^2$; $K=\\frac12(0.010)(31.4)^2\\approx4.93$ J."
+    },
+    {
+     "q_zh": "（较难）(a) 把均匀实心圆盘（质量 $M$，半径 $R$）分成许多细圆环，用积分证明 $I=\\frac12MR^2$。(b) 一根均匀细杆质量 1.2 kg、长 0.90 m，一端用光滑铰链固定，从水平位置由静止释放，绕铰链在竖直平面内摆下（$g=9.8\\ \\text{m/s}^2$，忽略摩擦和空气阻力）。求杆摆到竖直位置时的角速度和杆端的线速度。",
+     "q_en": "(Harder) (a) Slice a uniform solid disk (mass $M$, radius $R$) into thin rings and integrate to show $I=\\frac12MR^2$. (b) A uniform thin rod of mass 1.2 kg and length 0.90 m is pivoted at one end on a frictionless hinge and released from rest horizontal, swinging down in a vertical plane ($g=9.8\\ \\text{m/s}^2$, no friction or air resistance). Find its angular velocity and the speed of its free end when it hangs vertically.",
+     "a_zh": "(a) 面密度 $\\sigma=\\frac{M}{\\pi R^2}$，半径 $r$、宽 $dr$ 的圆环质量 $dm=\\sigma\\,2\\pi r\\,dr$，$I=\\int_0^R r^2\\sigma2\\pi r\\,dr=2\\pi\\sigma\\frac{R^4}{4}=\\frac12MR^2$。(b) 质心下降 $\\frac L2=0.45$ m。能量守恒：$Mg\\frac L2=\\frac12\\left(\\frac13ML^2\\right)\\omega^2$，得 $\\omega=\\sqrt{\\frac{3g}{L}}=\\sqrt{\\frac{29.4}{0.90}}\\approx5.72$ rad/s（与质量无关）。杆端速度 $v=\\omega L\\approx5.14$ m/s。",
+     "a_en": "(a) Surface density $\\sigma=\\frac{M}{\\pi R^2}$; a ring of radius $r$ and width $dr$ has $dm=\\sigma\\,2\\pi r\\,dr$, so $I=\\int_0^R r^2\\sigma2\\pi r\\,dr=2\\pi\\sigma\\frac{R^4}{4}=\\frac12MR^2$. (b) The centre of mass drops $\\frac L2=0.45$ m. Energy conservation: $Mg\\frac L2=\\frac12\\left(\\frac13ML^2\\right)\\omega^2$, so $\\omega=\\sqrt{\\frac{3g}{L}}=\\sqrt{\\frac{29.4}{0.90}}\\approx5.72$ rad/s (independent of mass). The end moves at $v=\\omega L\\approx5.14$ m/s."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "劲度系数 $k=200$ N/m 的轻弹簧被压缩 0.10 m，释放后把质量 0.050 kg 的木块沿光滑水平面弹出。求木块离开弹簧时的速度。",
+     "q_en": "A light spring with $k=200$ N/m is compressed by 0.10 m and, when released, launches a 0.050 kg block along a frictionless horizontal surface. Find the block's speed as it leaves the spring.",
+     "a_zh": "$\\frac12kx^2=\\frac12(200)(0.01)=1.0$ J $=\\frac12mv^2$，$v=\\sqrt{\\frac{2\\times1.0}{0.050}}=\\sqrt{40}\\approx6.32$ m/s。",
+     "a_en": "$\\frac12kx^2=\\frac12(200)(0.01)=1.0$ J $=\\frac12mv^2$, so $v=\\sqrt{\\frac{2\\times1.0}{0.050}}=\\sqrt{40}\\approx6.32$ m/s.",
+     "from_zh": "第8课：势能与机械能守恒",
+     "from_en": "Lesson 8: Potential energy and conservation"
+    },
+    {
+     "q_zh": "质量 2 kg 和 3 kg 的两木块并排放在光滑水平面上相互接触。用 10 N 的水平力推 2 kg 木块（力的方向指向 3 kg 木块）。求加速度和两木块间的接触力。",
+     "q_en": "Blocks of 2 kg and 3 kg sit side by side, touching, on a frictionless horizontal surface. A 10 N horizontal force pushes the 2 kg block toward the 3 kg block. Find the acceleration and the contact force between the blocks.",
+     "a_zh": "整体：$a=\\frac{10}{5}=2\\ \\text{m/s}^2$。对 3 kg 木块：$F_c=3\\times2=6$ N。",
+     "a_en": "Whole system: $a=\\frac{10}{5}=2\\ \\text{m/s}^2$. For the 3 kg block: $F_c=3\\times2=6$ N.",
+     "from_zh": "第4课：牛顿运动定律",
+     "from_en": "Lesson 4: Newton's laws"
+    }
+   ]
+  }
+ ],
+ "research": {
+  "topic_zh": "Bridge RNA 与可编程大片段基因组编辑",
+  "topic_en": "Bridge RNA and programmable large-DNA genome editing",
+  "note": {
+   "zh": "过去约7天（12月11–18日）没有找到新的 Bridge RNA / IS110 桥重组酶论文或预印本：PubMed（按入库日期检索 bridge RNA、bridge recombinase、IS110、IS621、seekRNA，以及CAST、丝氨酸整合酶、R2）和网络检索的新结果都已在昨天报道过或与主题无关。今天的文献数据库Crossref在本站环境中无法访问，所以检索可能漏掉最新的预印本。按惯例，今天补充一篇较早的相关背景论文（标“背景”）：东京大学与哈佛团队的大丝氨酸重组酶Bxb1结构与工程研究。内容依据PubMed摘要整理。",
+   "en": "No new bridge RNA / IS110 bridge recombinase paper or preprint turned up for roughly the past 7 days (Dec. 11–18): PubMed (entry-date search for bridge RNA, bridge recombinase, IS110, IS621, seekRNA, plus CAST, serine integrase and R2) and web searches returned only items already covered yesterday or off-topic hits. The Crossref database could not be reached from this site's builder today, so the newest preprints may be missed. As usual on a quiet day, one older related paper follows as Context: the University of Tokyo–Harvard study of the structure and engineering of the large serine recombinase Bxb1. Written from the PubMed abstract."
+  },
+  "items": [
+   {
+    "kind": "context",
+    "date": "Molecular Cell 2026-06 (online 2026-06-08)",
+    "tag_zh": "大丝氨酸重组酶 · 结构",
+    "tag_en": "Large serine recombinase · structure",
+    "title_zh": "大丝氨酸重组酶Bxb1的冷冻电镜结构与工程化：看清“旋转180°换链”，并改造出更适合人类细胞基因整合的变体",
+    "title_en": "Cryo-EM structures and engineering of the large serine recombinase Bxb1: watching the 180° strand-exchange rotation and building variants for gene integration in human cells",
+    "zh": "Bxb1是一种来自噬菌体的大丝氨酸重组酶，能在attP和attB两段识别序列之间进行重组，是PASTE等“先放落脚点、再整合大片段DNA”方法的核心工具，与桥重组酶同属可编程大片段写入方向。东京大学西増弘志团队与哈佛的Abudayyeh、Gootenberg团队（Soma等16位作者）解析了Bxb1–attP–attB突触复合物在重组循环中4个功能状态的冷冻电镜结构：结合attP和attB的两个Bxb1二聚体组装成四聚体；DNA切断后左右二聚体相对旋转约180°，完成链交换再重新连接。基于结构，他们设计了DNA偏好改变、活性增强的Bxb1变体，提高了人类细胞中可编程基因整合的效率。意义：为理性改造整合酶、把落脚点换到新位置提供了结构蓝图。",
+    "en": "Bxb1 is a phage-derived large serine recombinase that recombines DNA between attP and attB recognition sites. It is the core of methods such as PASTE that first install a landing site and then integrate large DNA cargo, the same programmable large-DNA writing direction as bridge recombinases. Hiroshi Nishimasu's lab at the University of Tokyo with Omar Abudayyeh and Jonathan Gootenberg at Harvard (Soma and 15 co-authors) solved cryo-EM structures of the Bxb1–attP–attB synaptic complex in four functional states of the recombination cycle: attP- and attB-bound Bxb1 dimers assemble into a tetramer, and after DNA cleavage the left and right dimers rotate about 180° relative to each other to exchange strands and religate. Guided by the structures, they engineered Bxb1 variants with altered DNA preferences and higher activity that improved programmable gene integration in human cells. Why it matters: a structural blueprint for rationally re-engineering integrases and moving their landing sites.",
+    "links": [
+     {
+      "label": "DOI: 10.1016/j.molcel.2026.05.018 (Mol Cell)",
+      "url": "https://doi.org/10.1016/j.molcel.2026.05.018"
+     },
+     {
+      "label": "PubMed 42259299",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42259299/"
+     }
+    ]
+   }
+  ]
+ }
+}
