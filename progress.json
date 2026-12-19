@@ -1,39 +1,39 @@
 {
  "subjects": {
   "calc": {
-   "last_lesson_index": 10,
-   "last_title": "线性近似与牛顿法",
-   "last_date": "2026-12-18"
+   "last_lesson_index": 11,
+   "last_title": "中值定理",
+   "last_date": "2026-12-19"
   },
   "linalg": {
-   "last_lesson_index": 10,
-   "last_title": "Ax=b的完整解",
-   "last_date": "2026-12-18"
+   "last_lesson_index": 11,
+   "last_title": "线性无关、基与维数",
+   "last_date": "2026-12-19"
   },
   "prob": {
-   "last_lesson_index": 10,
-   "last_title": "几何、负二项与泊松分布",
-   "last_date": "2026-12-18"
+   "last_lesson_index": 11,
+   "last_title": "连续随机变量与概率密度",
+   "last_date": "2026-12-19"
   },
   "genetics": {
-   "last_lesson_index": 10,
-   "last_title": "细菌遗传学",
-   "last_date": "2026-12-18"
+   "last_lesson_index": 11,
+   "last_title": "噬菌体遗传学",
+   "last_date": "2026-12-19"
   },
   "molbio": {
-   "last_lesson_index": 10,
-   "last_title": "蛋白质折叠与降解",
-   "last_date": "2026-12-18"
+   "last_lesson_index": 11,
+   "last_title": "乳糖操纵子",
+   "last_date": "2026-12-19"
   },
   "biochem": {
-   "last_lesson_index": 10,
-   "last_title": "糖类",
-   "last_date": "2026-12-18"
+   "last_lesson_index": 11,
+   "last_title": "脂类与生物膜",
+   "last_date": "2026-12-19"
   },
   "physics": {
-   "last_lesson_index": 10,
-   "last_title": "刚体转动与转动惯量",
-   "last_date": "2026-12-18"
+   "last_lesson_index": 11,
+   "last_title": "力矩与角动量",
+   "last_date": "2026-12-19"
   }
  },
  "history": [
@@ -167,6 +167,18 @@
     "molbio": 10,
     "biochem": 10,
     "physics": 10
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "lessons": {
+    "calc": 11,
+    "linalg": 11,
+    "prob": 11,
+    "genetics": 11,
+    "molbio": 11,
+    "biochem": 11,
+    "physics": 11
    }
   }
  ]
