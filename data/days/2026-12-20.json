@@ -1,0 +1,1446 @@
+{
+ "date": "2026-12-20",
+ "built_utc": "2026-12-20T06:00Z",
+ "note": {
+  "zh": "本期于美东时间12月20日（周日）凌晨（北京时间12月20日下午）发布，覆盖美东12月19日（周六）以及18日晚间的事件。周末美股休市，财经栏目以油价周线、美国消费者信心和美联储官员表态为主。BBC、纽约时报、路透社和联合早报的网站拒绝本站的自动抓取；今天链接了两条联合早报原文（特朗普与李在明会谈、芯片出口分歧），以及摘要网站列出的路透社、BBC原文链接，其余为交叉报道同一事件的可信媒体。昨天已报道的美股连涨、TikTok罚款、日本防卫预算、莎拉·杜特尔特被定罪，今天不再重复。科学栏目以本周《自然》《细胞》《科学》子刊、PRL论文和一篇arXiv数学预印本为主。",
+  "en": "This edition went out early on Sunday, Dec. 20, US Eastern time (afternoon of Dec. 20 in Beijing) and covers Saturday, Dec. 19 ET, plus Friday evening. US markets were shut for the weekend, so finance leans on oil's weekly close, US consumer sentiment and Fed speakers. BBC, NYT, Reuters and Lianhe Zaobao block this site's automated builder; today we link two Lianhe Zaobao originals (the Trump–Lee summit and the chip-export dispute) and Reuters and BBC URLs listed by digest sites, plus credible outlets cross-reporting the same events. Yesterday's stories (the stock rally, the TikTok fine, Japan's defence budget, Sara Duterte's conviction) are not repeated. Science leans on this week's Nature, Cell and Science-family papers, PRL, and one arXiv math preprint."
+ },
+ "politics": [
+  {
+   "tag_zh": "美韩/朝鲜半岛",
+   "tag_en": "US–South Korea",
+   "title_zh": "特朗普在海湖庄园会见李在明：称若贸易逆差不缩小将撤出驻韩美军，并表示明年将会见金正恩",
+   "title_en": "Trump tells Lee Jae Myung at Mar-a-Lago that US troops could leave South Korea unless the trade deficit narrows, and says he will meet Kim Jong Un next year",
+   "zh": "12月18日（周五），特朗普在佛罗里达海湖庄园与韩国总统李在明举行两人第四次会晤。特朗普首次把约900亿美元的美韩贸易逆差与驻韩美军挂钩，称首尔若不缩小逆差、不分担更多驻军费用，美军将撤出：“希望我们能谈成；谈不成，我们就只能离开。”韩国今年按2024年协议支付1.52万亿韩元驻军费用。特朗普同时表示希望“明年某个时候”会见朝鲜领导人金正恩，这将是两人七年多来首次会面（第一任期内曾会面三次）。为何重要：分析人士认为撤军威胁是换取贸易和防务让步的筹码，但它直接触动东北亚安全格局，也让首尔在对美谈判中承压。",
+   "en": "On Friday, Dec. 18, Trump hosted South Korean President Lee Jae Myung at Mar-a-Lago for their fourth meeting. For the first time he tied the roughly $90bn US trade deficit with South Korea to the US troop presence, saying forces would leave unless Seoul narrows the gap and pays more of the cost: \"Hopefully we can work something out. And if we can't, we'll have to leave.\" Seoul pays 1.52 trillion won this year under a 2024 cost-sharing deal. Trump also said he hopes to meet North Korean leader Kim Jong Un \"sometime next year\", which would be their first meeting in more than seven years (they met three times in his first term). Why it matters: analysts read the threat as a bargaining chip for trade and defence concessions, but it goes to the heart of Northeast Asian security and puts Seoul under pressure.",
+   "links": [
+    {
+     "label": "联合早报",
+     "url": "https://www.zaobao.com/news/world/story20261219-10179284"
+    },
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+    },
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/trump-north-korea-kim-jong-un-55b3f6798eb92913e829684806f891f6"
+    }
+   ]
+  },
+  {
+   "tag_zh": "中东/能源",
+   "tag_en": "Middle East / Energy",
+   "title_zh": "伊朗革命卫队宣布打击霍尔木兹“船对船”过驳，称又有两艘油轮爆炸；布伦特原油收于90.55美元，周涨6.41%",
+   "title_en": "Iran's IRGC vows to hit ship-to-ship oil transfers near Hormuz and says two more tankers exploded; Brent closes at $90.55, up 6.41% on the week",
+   "zh": "伊朗伊斯兰革命卫队海军表示，将加大打击霍尔木兹海峡东部“未经授权”的船对船原油过驳，并称周六又有两艘油轮爆炸（一艘在阿曼乌姆加纳姆岛以北，一艘在海峡以东），但未点名船只，也无法独立核实。伊朗军方人士称，12月初以来已有约30艘油轮遭爆炸或起火。过驳是3月伊朗封锁海峡后海湾原油外运的主要绕行办法，12月初阿曼湾过驳量一度约600万桶/日，遇袭后减少约200万桶/日。12月18日布伦特原油上涨0.99%至每桶90.55美元，周涨6.41%，从周二83.17美元的四个月收盘低点反弹；欧洲天然气涨3.47%。为何重要：袭击从海峡本身扩大到整个转运网络，油价风险溢价迅速回升，各国央行的通胀压力随之加大。",
+   "en": "Iran's IRGC navy says it is stepping up action against \"unauthorised\" ship-to-ship crude transfers in the eastern Strait of Hormuz, and said on Saturday that two more tankers exploded, one north of Oman's Umm al-Ghanam island and one east of the strait; it named no vessels and the claims cannot be independently verified. Iranian military figures say about 30 tankers have been hit by blasts or fires since early December. Such transfers are the main workaround for Gulf exports since Iran closed the strait in March: Gulf of Oman transfers reached about 6m barrels a day in early December, then fell by about 2m after the attacks. On Dec. 18 Brent rose 0.99% to $90.55 a barrel, up 6.41% on the week and rebounding from a four-month closing low of $83.17 on Tuesday; European gas rose 3.47%. Why it matters: attacks spreading from the strait to the whole transfer network are rebuilding the oil risk premium and adding to central banks' inflation worries.",
+   "links": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18"
+    },
+    {
+     "label": "Anadolu",
+     "url": "https://www.aa.com.tr/en/economy/brent-futures-top-90-as-middle-east-tanker-attacks-lift-energy-markets/4164031"
+    }
+   ]
+  },
+  {
+   "tag_zh": "黑海/北约",
+   "tag_en": "Black Sea / NATO",
+   "title_zh": "三艘商船在罗马尼亚苏利纳港附近遭无人机袭击，一船起火、船长失踪；罗马尼亚总统称“毫无疑问”是俄罗斯所为",
+   "title_en": "Drones hit three merchant ships near Romania's port of Sulina, setting one ablaze with its captain missing; Romania's president says there is 'no doubt' Russia did it",
+   "zh": "12月18日（周五）下午和傍晚，三艘商船在罗马尼亚黑海沿岸苏利纳运河入口附近分两波遭无人机袭击。巴拿马籍油品/化学品船“Oris Sofi”号（从土耳其驶往乌克兰伊兹梅尔，船员14人）在苏利纳东南约13公里处中弹起火，除土耳其籍船长跳海失踪外，其余船员获救；“GMA Sultan”号和“Queen B2”号也被击中。罗马尼亚总统丹（Nicușor Dan）表示，飞行轨迹显示无人机来自俄占克里米亚，“毫无疑问”是俄罗斯所为；欧洲理事会主席科斯塔称袭击“鲁莽”。近10周已有18艘商船在罗马尼亚和保加利亚外海被击中，莫斯科否认针对商船。为何重要：袭击发生在北约成员国水域附近，多瑙河—黑海航运风险上升，也考验北约的应对。",
+   "en": "On the afternoon and evening of Friday, Dec. 18, drones struck three merchant ships in two waves near the entrance to the Sulina Canal on Romania's Black Sea coast. The Panama-flagged oil and chemical tanker Oris Sofi, sailing from Turkey to Izmail in Ukraine with 14 crew, was hit about 13 km southeast of Sulina and caught fire; all crew were rescued except its Turkish captain, who is missing after jumping overboard. The GMA Sultan and Queen B2 were also hit. President Nicușor Dan said flight paths show the drones came from Russian-occupied Crimea and there is \"no doubt\" Russia was responsible; EU Council President António Costa called the strikes \"reckless\". Eighteen cargo ships have been hit off Romania and Bulgaria in 10 weeks; Moscow denies targeting merchant shipping. Why it matters: the strikes happen next to NATO waters, raise the risk for Danube–Black Sea trade and test NATO's response.",
+   "links": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea"
+    },
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+    },
+    {
+     "label": "Sofia Globe",
+     "url": "https://sofiaglobe.com/2026/12/19/romania-condemns-latest-attacks-on-commercial-ships-in-black-sea/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "联合国/黎巴嫩",
+   "tag_en": "UN / Lebanon",
+   "title_zh": "安理会以13票赞成、俄中弃权通过第2844号决议：联黎部队授权12月31日到期，2027年底前分阶段撤出",
+   "title_en": "The Security Council adopts Resolution 2844, 13–0 with Russia and China abstaining: UNIFIL's mandate ends Dec. 31 and it withdraws in phases by end-2027",
+   "zh": "12月18日，联合国安理会以13票赞成、0票反对、俄罗斯和中国弃权，通过法国起草的第2844号决议，规定联合国驻黎巴嫩临时部队（联黎部队）的撤离条件：现有授权（2025年8月第2790号决议）于12月31日到期，撤离在2027年底前完成，期间部队只保留排雷、联络等有限职能；安理会计划在2027年3月31日前决定此后的国际支持安排。联黎部队在黎巴嫩南部已驻扎近50年，目前约7500人。黎巴嫩总统和总理对决议表示欢迎。决议通过次日，以色列无人机在黎南部袭击一辆汽车，造成两人死亡。为何重要：维和部队撤出后，黎以边境的安全将更多依赖黎巴嫩军队，真主党与以色列之间的冲突风险受到关注。",
+   "en": "On Dec. 18 the UN Security Council voted 13–0, with Russia and China abstaining, to adopt French-drafted Resolution 2844 setting the terms of UNIFIL's exit from Lebanon: the current mandate (Resolution 2790 of August 2025) expires on Dec. 31, withdrawal is to be completed by the end of 2027, and during the exit the force keeps only limited duties such as de-mining and liaison; the council plans to decide on follow-on international support by March 31, 2027. UNIFIL has been in southern Lebanon for nearly 50 years and numbers about 7,500. Lebanon's president and prime minister welcomed the resolution. The day after the vote an Israeli drone struck a car in southern Lebanon, killing two. Why it matters: once the peacekeepers leave, border security will rest more on the Lebanese army, and the risk of renewed Hezbollah–Israel conflict is in focus.",
+   "links": [
+    {
+     "label": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/lebanese-president-premier-welcome-un-security-council-resolution-on-unifil-withdrawal/4164164"
+    },
+    {
+     "label": "UN Press",
+     "url": "https://press.un.org/en/2026/sc16549.doc.htm"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit"
+    }
+   ]
+  },
+  {
+   "tag_zh": "中美科技",
+   "tag_en": "US–China tech",
+   "title_zh": "特朗普称卢特尼克与贝森特已在会面后化解对华芯片出口分歧，两人“现在团结一致”",
+   "title_en": "Trump says Lutnick and Bessent have settled their dispute over chip exports to China and are 'united' after a meeting",
+   "zh": "12月18日，特朗普在海湖庄园对记者说，商务部长卢特尼克与财政部长贝森特已经会面，化解了在限制英伟达高端芯片对华出口问题上的分歧。特朗普和白宫幕僚长也出席了会面，他说两人性格“完全不同”，但会后“团结一致”。此前卢特尼克17日在参议院银行委员会听证会上，把对华芯片出口决定归咎于贝森特和贸易代表格里尔；贝森特被视为主张堵住漏洞的鹰派，他17日表示美国不会向中国出售比H200更先进的AI芯片。卢特尼克还称几周内将出台规则，要求出口管制芯片安装位置验证软件。为何重要：内阁分歧公开化后，白宫试图统一口径；芯片出口政策的走向直接影响英伟达等公司的中国业务和中美科技竞争。",
+   "en": "On Dec. 18 Trump told reporters at Mar-a-Lago that Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent had met and resolved their disagreement over limits on exports of high-end Nvidia chips to China. Trump, who attended the meeting along with his chief of staff, said the two are \"completely different\" types but are now \"united\". At a Senate Banking Committee hearing on Dec. 17 Lutnick had blamed Bessent and Trade Representative Jamieson Greer for decisions on China chip exports; Bessent, seen as the hawk who wants loopholes closed, said the same day that the US will not sell China AI chips more advanced than the H200. Lutnick also said rules due within weeks will require export-controlled chips to carry location-verification software. Why it matters: after a public cabinet split, the White House is trying to present one line, and where chip-export policy lands shapes Nvidia's China business and the wider US–China tech race.",
+   "links": [
+    {
+     "label": "联合早报",
+     "url": "https://www.zaobao.com/news/world/story20261219-10177540"
+    },
+    {
+     "label": "readmarkets（早报转载）",
+     "url": "https://www.readmarkets.com/news/20261219-cwzfx8"
+    },
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+    }
+   ]
+  },
+  {
+   "tag_zh": "台海/中日",
+   "tag_en": "Taiwan / China–Japan",
+   "title_zh": "美国务院称中方转述的特朗普涉台言论“不准确”、对台政策不变；北京就日台签署经济框架协议向东京提出严正交涉",
+   "title_en": "The State Department says China misquoted Trump on Taiwan and US policy is unchanged; Beijing protests to Tokyo over a Japan–Taiwan economic framework agreement",
+   "zh": "美国国务院18日表示，中方转述的特朗普在本周二（迈阿密G20峰会期间）与习近平会晤时关于台湾领导人的一句话“不准确”，美国对台政策没有改变。另一方面，日本台湾交流协会会长住秀三与台湾“台日关系协会”会长谢长廷约在12月16日于东京签署《经济框架协议》，确定经济韧性与创新、防灾产业合作、数字贸易、贸易便利化和可持续发展等优先领域，并签了产业合作平台和海关合作两份备忘录。中国外交部就此向日本提出严正交涉，要求东京停止在台湾问题上“越线”。中日关系自2025年11月高市早苗首相发表“台湾有事”言论以来一直紧张。台湾18日又接收三架美制F-16V战机。为何重要：中美峰会后各方对涉台表述高度敏感，日台经济合作升级可能令中日关系进一步恶化。",
+   "en": "The US State Department said on Dec. 18 that a remark about Taiwan's leader that China attributed to Trump from his meeting with Xi Jinping on Tuesday, during the G20 summit in Miami, is \"inaccurate\", and that US policy toward Taiwan has not changed. Separately, Shuzo Sumi of the Japan-Taiwan Exchange Association and Frank Hsieh of the Taiwan-Japan Relations Association signed an Economic Framework Agreement in Tokyo around Dec. 16, setting priority areas (economic resilience and innovation, disaster-prevention industries, digital trade, trade facilitation, sustainable development) alongside memoranda on industrial and customs cooperation. China's foreign ministry lodged a protest and told Tokyo to stop \"crossing the line\" on Taiwan; ties have been strained since PM Sanae Takaichi's November 2025 remarks about a Taiwan contingency. Taiwan also took delivery of three more US-built F-16V jets on Dec. 18. Why it matters: after the US–China summit every word on Taiwan is scrutinised, and closer Japan–Taiwan economic ties could further sour China–Japan relations.",
+   "links": [
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
+    },
+    {
+     "label": "The Taiwan Times",
+     "url": "https://thetaiwantimes.com/en/world-view/r/13245-japan-and-taiwan-sign-an-economic-framework-agreement-china-urges"
+    },
+    {
+     "label": "DW",
+     "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067"
+    }
+   ]
+  },
+  {
+   "tag_zh": "法国",
+   "tag_en": "France",
+   "title_zh": "法国2027年国家预算在四项不信任动议失败后完成议会程序；周六全国部署7万名警力应对生活成本抗议",
+   "title_en": "France completes its 2027 budget after four no-confidence motions fail; 70,000 police deploy nationwide for Saturday's cost-of-living protests",
+   "zh": "12月18日，法国少数派政府在没有表决的情况下强行通过2027年国家预算，左翼提出的四项不信任动议均未获通过，勒科尔尼总理政府得以完成预算的议会程序。12月19日（周六）圣诞前购物周末，政府在全国部署约7万名警察，以防10月17日抗议中的打砸抢再次发生；法院禁止巴黎市中心游行，法国总工会（CGT）随即取消游行，波尔多和马赛也禁止在购物中心附近集会。抗议始于9月学生对教师短缺和教育改革的不满，后扩大到生活成本问题。为何重要：预算通过暂时化解了政府倒台风险，但街头不满情绪持续，法国财政整顿与社会稳定之间的张力仍在。",
+   "en": "On Dec. 18 France's minority government forced its 2027 state budget through without a vote, and four left-wing no-confidence motions failed, letting PM Sébastien Lecornu's government complete the budget's passage through parliament. On Saturday, Dec. 19, the start of the pre-Christmas shopping weekend, authorities deployed about 70,000 police nationwide to prevent a repeat of the looting seen in the Oct. 17 protests; courts barred a march through central Paris, the CGT union called it off, and gatherings near shopping centres were banned in Bordeaux and Marseille. The protests began in September as student demonstrations over teacher shortages and school reforms and widened to the cost of living. Why it matters: passing the budget removes the immediate risk of the government falling, but anger on the streets persists, and the tension between fiscal repair and social peace remains.",
+   "links": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+    },
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail"
+    },
+    {
+     "label": "A News",
+     "url": "https://www.anews.com.tr/world/2026/12/16/french-national-assembly-adopts-2027-state-budget-after-rejecting-no-confidence-motions/amp"
+    }
+   ]
+  },
+  {
+   "tag_zh": "德国",
+   "tag_en": "Germany",
+   "title_zh": "德国联邦参议院支持成立联邦—州工作组，评估取缔极右翼AfD或切断其公共资助；萨克森-安哈尔特和巴伐利亚反对",
+   "title_en": "Germany's Bundesrat backs a federal–state working group to assess banning the far-right AfD or cutting its public funding; Saxony-Anhalt and Bavaria vote no",
+   "zh": "12月18日，德国联邦参议院（代表16个州）以多数通过一项不具约束力的动议，要求成立联邦与各州的联合工作组，收集证据并评估是否申请取缔“德国选择党”（AfD）或切断其国家资助；萨克森-安哈尔特州和巴伐利亚州投了反对票。AfD已在五个州被认定为“确定的右翼极端组织”，联邦层面的定性因诉讼推迟到明年3月。与此同时，AfD在民调中领先：ARD委托Infratest dimap的调查显示其支持率27%，高于联盟党（CDU/CSU）的20%；Forsa调查则显示51%的德国人反对取缔、43%支持。为何重要：取缔一个民调第一的政党在法律和政治上都极具争议，这一步将影响德国未来几年的政治格局。",
+   "en": "On Dec. 18 Germany's Bundesrat, which represents the 16 states, passed by a majority a non-binding motion to set up a joint federal–state working group to gather evidence and assess whether to seek a ban on the Alternative for Germany (AfD) or cut its state funding; Saxony-Anhalt and Bavaria voted against. The AfD is classed as \"confirmed right-wing extremist\" in five states, while a federal classification is on hold until March pending litigation. Meanwhile the party leads the polls: an Infratest dimap survey for ARD put it at 27%, ahead of the CDU/CSU at 20%, and a Forsa poll found 51% of Germans oppose a ban and 43% back one. Why it matters: trying to ban the party that tops national polls is legally and politically explosive and will shape German politics for years.",
+   "links": [
+    {
+     "label": "DW",
+     "url": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448"
+    },
+    {
+     "label": "Brussels Signal",
+     "url": "https://brusselssignal.eu/2026/12/german-states-push-afd-ban-review-as-party-tops-national-polls/"
+    },
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
+    }
+   ]
+  },
+  {
+   "tag_zh": "美国经济/美联储",
+   "tag_en": "US economy / Fed",
+   "title_zh": "12月密歇根消费者信心终值56.4、一年通胀预期3.5%；纽约联储威廉姆斯称AI投资是持久的需求冲击，可能需要更高利率",
+   "title_en": "December Michigan sentiment ends at 56.4 with one-year inflation expectations at 3.5%; the New York Fed's Williams calls AI spending a lasting demand shock that may need higher rates",
+   "zh": "密歇根大学12月消费者信心指数终值为56.4，高于预期和前值的55.7；一年期通胀预期终值3.5%，高于市场预期的3.4%。纽约联储主席威廉姆斯表示，AI投资和相关支出构成持久的需求冲击，可能推高企业和消费者价格，因而可能需要更高的利率；但他仍预计随着紧缩政策和供给冲击消退，通胀会逐步回落。这一看法与芝加哥联储古尔斯比相近，与白宫要求降息的立场相左。此前美联储本月加息并暗示2027年可能继续加息。周五VIX恐慌指数自12月10日以来首次跌破20，比特币升破4.6万美元。为何重要：通胀预期仍然偏高，联储官员把AI热潮视为通胀来源，意味着利率可能“更高更久”，影响全球资产定价。",
+   "en": "The University of Michigan's final December consumer sentiment index came in at 56.4, above the forecast and prior reading of 55.7, while final one-year inflation expectations were 3.5%, above the expected 3.4%. New York Fed President John Williams said AI investment and spending amount to a lasting demand shock that could push up business and consumer prices and may call for higher interest rates, though he still expects inflation to ease as tight policy and supply shocks fade. His view echoes Chicago Fed President Austan Goolsbee and clashes with the White House's push for cuts; the Fed hiked this month and signalled more increases in 2027. On Friday the VIX fell below 20 for the first time since Dec. 10 and bitcoin rose above $46,000. Why it matters: with inflation expectations still elevated and Fed officials treating the AI boom as an inflation source, rates may stay higher for longer, affecting asset prices worldwide.",
+   "links": [
+    {
+     "label": "新浪财经",
+     "url": "https://finance.sina.com.cn/headline/2026-12-19/doc-inkermpw0284606.shtml"
+    },
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+    },
+    {
+     "label": "BIS（威廉姆斯演讲）",
+     "url": "https://www.bis.org/speeches/20261217-undiscovered-country.pdf"
+    }
+   ]
+  },
+  {
+   "tag_zh": "俄乌战争",
+   "tag_en": "Russia–Ukraine war",
+   "title_zh": "乌克兰称袭击俄克拉斯诺达尔伊尔斯基炼油厂，俄方称击落180架无人机；节日停火前夕扎波罗热遭袭1死",
+   "title_en": "Ukraine says it hit Russia's Ilsky refinery as Moscow claims 180 drones downed; one killed in Zaporizhzhia days before a holiday truce",
+   "zh": "乌克兰称12月18日至19日夜间袭击了俄罗斯克拉斯诺达尔边疆区的伊尔斯基炼油厂，引发爆炸和火灾，当地政府证实起火并有高压线受损；在顿河畔罗斯托夫，无人机残骸损坏公寓楼，350名居民疏散、3人受伤。俄方称防空部队击落180架乌克兰无人机，并称克里米亚大桥再次遭袭、火车一度停运。俄军对扎波罗热的袭击造成1死至少3伤。双方此前完成了2022年以来最大规模的换俘（先后各约500人），俄方承诺的三次节日停火中第一次定于12月24日至26日。为何重要：乌方持续打击俄能源设施，停火前的密集攻势显示和谈仍然脆弱。",
+   "en": "Ukraine says it struck Russia's Ilsky refinery in Krasnodar region overnight from Dec. 18 to 19, causing explosions and fires; local authorities confirmed a blaze and a damaged high-voltage line. In Rostov-on-Don, drone debris damaged apartment blocks, 350 residents were evacuated and three were hurt. Russia said its air defences downed 180 Ukrainian drones and that the Crimean Bridge was attacked again, briefly halting trains. Russian strikes on Zaporizhzhia killed one person and injured at least three. The two sides recently completed their largest prisoner swap since 2022 (about 500 each way), and the first of Russia's three pledged holiday truces is set for Dec. 24–26. Why it matters: Ukraine keeps hitting Russian energy sites, and the burst of attacks before the truce shows how fragile any peace process remains.",
+   "links": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/three-injured-fire-breaks-out-enterprise-drone-attacks-southern-russia-2026-12-19/"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia"
+    }
+   ]
+  }
+ ],
+ "science": [
+  {
+   "tag_zh": "数学 · 图论",
+   "tag_en": "Math · Graph theory",
+   "title_zh": "arXiv预印本：Chen、Folz与Shan宣布证明1973年的Chvátal韧度猜想：每个10⁵²-韧图都是哈密顿连通的",
+   "title_en": "arXiv preprint: Chen, Folz and Shan claim a proof of Chvátal's 1973 toughness conjecture: every 10⁵²-tough graph is Hamilton-connected",
+   "zh": "图的“韧度”衡量删去一些顶点后图被拆成多少块：若删去任意 S 个顶点后剩下的连通分支数都不超过 |S|/t，就称图是 t-韧的。每个哈密顿图（存在经过每个顶点恰好一次的回路）都是1-韧的；1973年Chvátal猜想反过来也近似成立：存在常数 t，使每个 t-韧图都有哈密顿回路。这是图论中最著名的开放问题之一，已知 t 至少要大于9/4。Guantao Chen、Frederic Folz和Songling Shan在12月的arXiv预印本中宣称证明了更强的结论：每个至少有3个顶点的10⁵²-韧图都是哈密顿连通的（任意两点之间都有经过所有顶点的路径）。常数虽然巨大，但证明“存在常数”正是猜想的核心。注意：未经同行评审，需等待专家核查。",
+   "en": "A graph's 'toughness' measures how it falls apart when vertices are removed: a graph is t-tough if deleting any set S of vertices leaves at most |S|/t connected pieces. Every Hamiltonian graph (one with a cycle through each vertex exactly once) is 1-tough; in 1973 Chvátal conjectured a rough converse: there is a constant t such that every t-tough graph has a Hamiltonian cycle. It is one of the best-known open problems in graph theory, and t is known to need to exceed 9/4. In a December arXiv preprint Guantao Chen, Frederic Folz and Songling Shan claim a stronger result: every 10⁵²-tough graph with at least three vertices is Hamilton-connected (any two vertices are joined by a path through all vertices). The constant is huge, but the existence of some constant is the heart of the conjecture. Caveat: not peer reviewed; experts still need to check it.",
+   "links": [
+    {
+     "label": "arXiv:2612.22466（未经同行评审 / not peer reviewed）",
+     "url": "https://arxiv.org/abs/2612.22466"
+    },
+    {
+     "label": "arxivlens 解读",
+     "url": "https://arxivlens.com/explained/a-proof-of-chvatals-toughness-conjecture-4304-3911026"
+    }
+   ]
+  },
+  {
+   "tag_zh": "天体物理 · PRL",
+   "tag_en": "Astrophysics · PRL",
+   "title_zh": "PRL：6.25米分辨率的中子星并合模拟显示磁场在约5毫秒内放大337倍，支持并合直接产生磁星",
+   "title_en": "PRL: a neutron-star merger simulation at 6.25 m resolution shows the magnetic field amplified 337-fold within about 5 ms, supporting magnetar birth in mergers",
+   "zh": "马普引力物理研究所的Kiuchi、Shibata与日本东邦大学等合作者，在日本超算“富岳”上用约5.3亿CPU小时，以约6.25米的空间分辨率（此前最好为12.5米）模拟了两颗1.35倍太阳质量中子星的并合。结果显示，两星接触面上的开尔文—亥姆霍兹不稳定性驱动“运动学发电机”，在约5毫秒内把磁场放大337倍；更粗的模拟低估了湍流的放大作用。磁星的表面磁场可达约10¹⁵高斯，是宇宙中最强的磁体之一。APS《Physics》本周以“毫秒内诞生的磁星”为题发表评述。意义：为短伽马暴和快速射电暴等现象提供了可能的“发动机”，也说明数值分辨率对结论的重要性。",
+   "en": "Kenta Kiuchi, Masaru Shibata (Max Planck Institute for Gravitational Physics) and colleagues at Toho and Kyoto universities used about 530 million CPU hours on Japan's Fugaku supercomputer to simulate the merger of two 1.35-solar-mass neutron stars at about 6.25 m resolution, up from 12.5 m before. A Kelvin–Helmholtz instability at the contact surface drives a kinematic dynamo that amplifies the magnetic field 337-fold within about 5 ms; coarser runs underestimated the turbulent amplification. Magnetars can carry surface fields around 10¹⁵ gauss, among the strongest magnets in the universe. APS Physics ran a Viewpoint, 'Magnetars in Milliseconds', this week. Why it matters: it gives a possible engine for short gamma-ray bursts and fast radio bursts, and shows how much the conclusions depend on numerical resolution.",
+   "links": [
+    {
+     "label": "DOI: 10.1103/9jkn-qhrn (PRL 137, 241402)",
+     "url": "https://doi.org/10.1103/9jkn-qhrn"
+    },
+    {
+     "label": "AEI 新闻稿",
+     "url": "https://www.aei.mpg.de/1521563/high-resolution-simulation-of-merging-neutron-stars"
+    },
+    {
+     "label": "APS Physics Viewpoint",
+     "url": "https://physics.aps.org/articles/v19/167"
+    }
+   ]
+  },
+  {
+   "tag_zh": "凝聚态 · PRL",
+   "tag_en": "Condensed matter · PRL",
+   "title_zh": "PRL：港科大与清华提出“确定性磁翻转”的统一理论：必须打破连接目标态与其他态的全部“翻转对称性”",
+   "title_en": "PRL: HKUST and Tsinghua propose a unified theory of deterministic magnetic switching: every 'switching symmetry' linking the target state to others must be broken",
+   "zh": "磁存储器要把磁体可靠地翻到某一个确定的状态，而不是随机落入几个等价的状态之一。香港科技大学与清华大学的团队提出“翻转对称性”概念，即把不同磁基态相互联系起来的对称操作，并证明确定性翻转的充要条件是打破所有把目标态与其他态联系起来的翻转对称性。他们归纳出三种打破方式：非对称的状态、非对称的能垒和非对称的力矩。该框架同时适用于铁磁体、反铁磁体和新兴的交错磁体（altermagnet），也涵盖畴壁介导的翻转，并用交错磁体CrSb、反铁磁体CuMnAs和α-Fe₂O₃作了分析。意义：为设计更快、更省电的自旋电子学存储器提供统一的设计规则。",
+   "en": "Magnetic memory has to drive a magnet into one specific final state rather than letting it fall randomly into one of several equivalent states. A team from HKUST and Tsinghua University introduces 'switching symmetries', the symmetry operations that connect distinct magnetic ground states, and shows that deterministic switching requires breaking every switching symmetry linking the desired state to undesired ones. They identify three ways to do it: asymmetric states, asymmetric energy barriers and asymmetric torques. The framework covers ferromagnets, antiferromagnets and the newly identified altermagnets, as well as domain-wall-mediated switching, and is applied to the altermagnet CrSb and the antiferromagnets CuMnAs and α-Fe₂O₃. Why it matters: it gives one set of design rules for faster, lower-power spintronic memory.",
+   "links": [
+    {
+     "label": "DOI: 10.1103/5yxg-sgn1 (PRL)",
+     "url": "https://doi.org/10.1103/5yxg-sgn1"
+    },
+    {
+     "label": "BrightSurf 新闻稿",
+     "url": "https://www.brightsurf.com/news/86ZMY4G8/hkust-and-tsinghua-physicists-uncover-a-fundamental-rule-for-magnetic-memory-switching.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "神经科学 · Cell",
+   "tag_en": "Neuroscience · Cell",
+   "title_zh": "Cell：红色化学遗传谷氨酸探针iHaloGluSnFR，可与绿色多巴胺探针同时记录，显示学习让两种信号更同步",
+   "title_en": "Cell: red chemigenetic glutamate sensors (iHaloGluSnFR) record alongside a green dopamine sensor and show learning tightens the two signals",
+   "zh": "谷氨酸是大脑最主要的兴奋性神经递质，但现有荧光探针多为绿色，难以与其他绿色探针同时使用。马克斯·普朗克佛罗里达神经科学研究所联合HHMI珍利亚研究园区等团队，把一种合成染料连接到HaloTag蛋白上，使其只有在结合谷氨酸时才发出红光；他们构建并筛选了约2500个变体，得到一组在灵敏度、速度、亮度和颜色上各不相同的iHaloGluSnFR探针。在培养神经元中，探针能分辨单个突触释放谷氨酸的概率差异；在自由活动的小鼠中，红色谷氨酸探针与绿色多巴胺探针同时记录，发现随着学习，两种信号都更清晰，且在接近奖励时两者的时间差缩短。意义：让研究者能在同一只动物中同时观察多种神经化学信号。",
+   "en": "Glutamate is the brain's main excitatory neurotransmitter, but most fluorescent glutamate sensors are green, which makes it hard to combine them with other green sensors. A team led from the Max Planck Florida Institute for Neuroscience, with HHMI Janelia and others, attached a synthetic dye to a HaloTag protein so that it glows red only when glutamate binds; screening about 2,500 variants yielded a suite of iHaloGluSnFR sensors differing in sensitivity, speed, brightness and colour. In cultured neurons they resolved differences in release probability at single synapses; in freely moving mice, recording the red glutamate sensor alongside a green dopamine sensor during a water-reward task showed that learning sharpened both signals and shortened the lag between them as the animal approached the reward. Why it matters: researchers can now watch several neurochemical signals at once in the same animal.",
+   "links": [
+    {
+     "label": "DOI: 10.1016/j.cell.2026.11.033 (Cell)",
+     "url": "https://doi.org/10.1016/j.cell.2026.11.033"
+    },
+    {
+     "label": "BrightSurf 新闻稿",
+     "url": "https://www.brightsurf.com/news/LQ4YPKK8/lighting-up-the-brain.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "进化生物学 · Nature",
+   "tag_en": "Evolution · Nature",
+   "title_zh": "Nature：存在约5.4亿年的鳃曳动物曾发生全基因组加倍，却没有带来新的身体构型，多数多余基因又丢失了",
+   "title_en": "Nature: priapulid worms, around for about 540 million years, duplicated their whole genome without gaining new body plans, then lost most extra genes",
+   "zh": "全基因组加倍常被认为是演化创新的“原料”，例如脊椎动物早期的两轮加倍。德国耶拿大学团队测序了两种鳃曳动物（priapulid，一类形态几乎5.4亿年未变的海洋蠕虫）的基因组，发现其祖先曾经整体加倍，但与多数案例不同，这次加倍没有引发物种辐射或体型改变，许多多余的基因拷贝随后丢失；少数保留的拷贝可能参与了蠕虫前端带刺“吻部”（introvert）的形成。由于鳃曳动物在蜕皮动物（包括昆虫、线虫）中的位置较原始，它们的基因组也为理解这一大类群的基因组演化提供了参照。意义：说明基因组加倍本身并不必然带来创新。",
+   "en": "Whole-genome duplication is often seen as raw material for evolutionary innovation, as with the two early rounds in vertebrates. A team at the University of Jena sequenced the genomes of two priapulids, marine worms whose form has barely changed in about 540 million years, and found that their ancestor duplicated its entire genome. Unlike most cases, the duplication triggered no burst of diversification and no change in body plan, and many extra gene copies were later lost; a few retained copies may have helped build the worm's spiny front section, the introvert. Because priapulids branch early among the Ecdysozoa (which include insects and nematodes), their genomes also serve as a reference for genome evolution across that huge group. Why it matters: duplication alone does not guarantee innovation.",
+   "links": [
+    {
+     "label": "DOI: 10.1038/s41586-026-11425-3 (Nature)",
+     "url": "https://doi.org/10.1038/s41586-026-11425-3"
+    },
+    {
+     "label": "BrightSurf 新闻稿",
+     "url": "https://www.brightsurf.com/news/147492N1/worm-leaves-genetic-potential-untapped.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "医学AI · Nature Genetics",
+   "tag_en": "Medical AI · Nature Genetics",
+   "title_zh": "Nature Genetics：GestaltMatcher用更多样的人群数据训练后，对代表性不足人群的罕见病面部诊断准确率平均提高17个百分点以上",
+   "title_en": "Nature Genetics: training GestaltMatcher on more diverse data raises facial-diagnosis accuracy of rare diseases for under-represented groups by over 17 points on average",
+   "zh": "许多罕见遗传病会在面部留下特征，AI面部分析可以帮助医生缩小诊断范围，但现有系统主要用欧洲/西方患者数据训练。德国波恩大学医院、科隆大学医院等组成的GestaltMatcher数据库联盟收集了来自8346名患者、涉及581种罕见遗传病的10980张正面照片，其中1493张为106家机构的138名临床医生新贡献的未发表图像。用更具多样性的数据训练后，对代表性不足的祖源群体，诊断准确率平均提高17个百分点以上，而对欧洲祖源患者的准确率仍保持在同等高水平。作者强调该工具不能取代体检和基因检测，推广前还需适当验证。意义：说明医学AI的公平性可以通过数据多样性直接改善。",
+   "en": "Many rare genetic diseases leave characteristic facial features, and AI facial analysis can help doctors narrow a diagnosis, but existing systems were trained mostly on European or Western patients. The GestaltMatcher Database Consortium, led from University Hospital Bonn with University Hospital Cologne and others, assembled 10,980 frontal portraits of 8,346 patients with 581 rare genetic disorders, including 1,493 unpublished images from 138 clinicians at 106 institutions. Training on more diverse data raised diagnostic accuracy for under-represented ancestral groups by more than 17 percentage points on average, while accuracy for patients of European ancestry stayed comparably high. The authors stress that the tool does not replace clinical examination or genetic testing and needs validation before wider use. Why it matters: fairness in medical AI can be improved directly through data diversity.",
+   "links": [
+    {
+     "label": "DOI: 10.1038/s41588-026-02868-5 (Nature Genetics)",
+     "url": "https://doi.org/10.1038/s41588-026-02868-5"
+    },
+    {
+     "label": "BrightSurf 新闻稿",
+     "url": "https://www.brightsurf.com/news/L592VJ38/ai-needs-diversity.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "疫苗 · Nature Communications",
+   "tag_en": "Vaccines · Nature Communications",
+   "title_zh": "Nature Communications：四价外膜囊泡疫苗Kp-OMV4在小鼠中对多株耐药肺炎克雷伯菌提供保护，细菌量下降83%–99%",
+   "title_en": "Nature Communications: a four-strain outer-membrane-vesicle vaccine, Kp-OMV4, protects mice against drug-resistant Klebsiella, cutting bacterial loads 83–99%",
+   "zh": "肺炎克雷伯菌是耐药性最强的细菌之一，在一些中低收入地区导致近20%的婴儿败血症死亡。美国圣母大学McConnell团队与西班牙、法国合作者，把引起约80%感染的四种最常见血清型细菌释放的外膜囊泡组合成疫苗Kp-OMV4；囊泡上携带近130种在多株细菌中共有的膜蛋白。两剂接种即可在实验中产生保护性抗体，能杀死高毒力耐药菌株；感染后，接种小鼠体内细菌量下降83%–99%。局限：目前只有实验室和小鼠数据，进入临床前还需研究降低副作用；团队计划探索孕妇接种以保护新生儿。意义：为应对耐药菌提供不依赖抗生素的预防手段。",
+   "en": "Klebsiella pneumoniae is among the most drug-resistant bacteria and causes nearly 20% of infant sepsis deaths in some low- and middle-income regions. Michael McConnell's team at the University of Notre Dame, with partners in Spain and France, combined outer membrane vesicles from the four most common serotypes, which cause about 80% of infections, into a vaccine called Kp-OMV4; the vesicles carry nearly 130 membrane proteins shared across many strains. Two doses produced protective antibodies that killed aggressive drug-resistant strains in the lab, and after infection vaccinated mice had 83–99% lower bacterial loads. Limitations: only lab and mouse data so far, and side effects must be reduced before trials; the team plans to explore maternal immunisation to protect newborns. Why it matters: it offers prevention against resistant bacteria that does not rely on antibiotics.",
+   "links": [
+    {
+     "label": "DOI: 10.1038/s41467-026-78859-1 (Nat Commun)",
+     "url": "https://doi.org/10.1038/s41467-026-78859-1"
+    },
+    {
+     "label": "BrightSurf 新闻稿",
+     "url": "https://www.brightsurf.com/news/1ZZPM7N1/researchers-develop-vaccine-against-drug-resistant-infections.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "气候/生态 · Science Advances",
+   "tag_en": "Climate / Ecology · Science Advances",
+   "title_zh": "Science Advances：树轮显示1901–2014年全球叶片光合速率上升约25%，森林对CO₂的响应强于主流气候模型",
+   "title_en": "Science Advances: tree rings show leaf photosynthesis rose about 25% worldwide from 1901 to 2014, a stronger CO₂ response than leading climate models assume",
+   "zh": "美国俄勒冈州立大学Haagsma、Still等人利用树木年轮中的碳同位素和气候再分析数据，分析了全球近500个森林样地、144个树种。结果显示，1901至2014年间叶片层面的光合速率上升约25%，而气孔导度下降约12%；水分利用效率提高的部分中，超过60%来自光合作用增强，而不是水分损失减少。相比之下，常用的陆面模型CLM5对同一时期模拟出的是光合作用略有下降。作者认为，森林对大气CO₂上升的响应比许多模型假设的更强。意义：森林碳汇可能被低估，气候模型需要修正植物生理过程。",
+   "en": "Marja Haagsma, Christopher Still and colleagues at Oregon State University combined carbon isotopes in tree rings with climate reanalysis for 144 tree species at nearly 500 forest sites worldwide. Leaf-level photosynthesis rose about 25% between 1901 and 2014 while stomatal conductance fell about 12%, and more than 60% of the gain in water-use efficiency came from higher photosynthesis rather than reduced water loss. By contrast, the widely used Community Land Model version 5 simulates a slight decline in photosynthesis over the same period. The authors conclude forests have responded to rising CO₂ more strongly than many leading models assume. Why it matters: the forest carbon sink may be underestimated, and climate models need better plant physiology.",
+   "links": [
+    {
+     "label": "DOI: 10.1126/sciadv.aem9401 (Sci Adv)",
+     "url": "https://doi.org/10.1126/sciadv.aem9401"
+    },
+    {
+     "label": "BrightSurf 新闻稿",
+     "url": "https://www.brightsurf.com/news/LRDYZ5O8/research-shows-why-forests-are-even-more-beneficial-than-climate-models-suggest.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "肿瘤免疫 · Science Immunology",
+   "tag_en": "Tumour immunology · Science Immunology",
+   "title_zh": "Science Immunology：皮肤共生螨虫通过IL-15扩增“虚拟记忆”CD8 T细胞，增强小鼠免疫检查点疗法的抗癌效果",
+   "title_en": "Science Immunology: commensal skin mites expand 'virtual memory' CD8 T cells via IL-15 and boost checkpoint immunotherapy in mice",
+   "zh": "实验室小鼠生活环境过于洁净，免疫系统与野外动物差别很大。研究者（第一作者Ji Hoon Oh）使用携带野外微生物的“野化”小鼠，发现皮肤上的共生螨虫会诱导白细胞介素15（IL-15），使一类不经抗原刺激就具备记忆特征的“虚拟记忆”CD8 T细胞扩增和活化；这些细胞借助趋化因子CXCL9和CXCL10进入肿瘤，在免疫检查点阻断治疗中发挥抗肿瘤作用，且依赖干扰素γ。局限：目前只在小鼠中得到证明。意义：提示皮肤微生物环境可能影响患者对免疫疗法的反应，也提醒“过于干净”的模型可能低估免疫疗法。",
+   "en": "Lab mice live in very clean conditions, so their immune systems differ greatly from wild animals'. Using 'wildling' mice carrying wild microbes, researchers led by first author Ji Hoon Oh found that commensal skin mites induce interleukin-15 (IL-15), which expands and activates 'virtual memory' CD8 T cells, cells with memory-like features that never met their antigen. These cells reach tumours via the chemokines CXCL9 and CXCL10 and fight the tumour during checkpoint-blockade therapy, in an interferon-gamma-dependent way. Limitation: shown only in mice so far. Why it matters: the skin's microbial environment may shape how patients respond to immunotherapy, and overly clean models may understate what it can do.",
+   "links": [
+    {
+     "label": "DOI: 10.1126/sciimmunol.adx5785 (Sci Immunol)",
+     "url": "https://doi.org/10.1126/sciimmunol.adx5785"
+    },
+    {
+     "label": "BrightSurf 新闻稿",
+     "url": "https://www.brightsurf.com/news/1EOM2KQL/skin-mites-enhance-immunotherapy-through-virtual-memory-t-cells-in-mice.html"
+    }
+   ]
+  },
+  {
+   "tag_zh": "化学 · Science",
+   "tag_en": "Chemistry · Science",
+   "title_zh": "Science：斯克里普斯余金权团队用一种手性钯催化剂实现七种不对称C–H活化反应，制得难合成的手性叔醇和环氧化物",
+   "title_en": "Science: Jin-Quan Yu's team at Scripps uses one chiral palladium catalyst for seven asymmetric C–H activation reactions, making hard-to-access chiral tertiary alcohols and epoxides",
+   "zh": "药物分子常需要特定“手性”的三维结构，而手性叔醇（羟基连在有三个碳取代基的碳上）很难高效合成。斯克里普斯研究所余金权团队与香港中文大学张兴龙团队开发了一种手性钯催化剂，以常见的α-氧代酰胺为原料直接活化C–H键：同一催化剂可驱动七种不同反应，其中五种可依次串联，并实现了对同一分子不同位置进行修饰的12种顺序组合。意外的是，在某些条件下含醇分子会生成手性环氧化物，团队再用多种试剂开环，得到更多结构。论文于12月初发表，研究所本周发布新闻稿。意义：为药物发现提供构建复杂手性分子的通用工具。",
+   "en": "Drug molecules often need a specific 'handed' 3D shape, and chiral tertiary alcohols (a hydroxyl on a carbon bearing three carbon groups) are hard to make efficiently. Jin-Quan Yu's group at Scripps Research, with Xinglong Zhang's group at the Chinese University of Hong Kong, developed a chiral palladium catalyst that activates C–H bonds directly in common α-oxy amides: one catalyst drives seven different reactions, five of which can be chained, giving 12 sequential pairings that modify different parts of the same molecule. Unexpectedly, alcohol-containing products formed chiral epoxides under some conditions, which the team opened with various partners to make still more structures. The paper appeared in early December; Scripps released the news this week. Why it matters: it is a general tool for building complex chiral molecules for drug discovery.",
+   "links": [
+    {
+     "label": "DOI: 10.1126/science.aeh7574 (Science)",
+     "url": "https://doi.org/10.1126/science.aeh7574"
+    },
+    {
+     "label": "BrightSurf 新闻稿",
+     "url": "https://www.brightsurf.com/news/LQ4YPJK8/new-chemistry-strategy-from-scripps-research-opens-access-to-hard-to-make-chiral-3d-molecules-for-drug-discovery.html"
+    }
+   ]
+  }
+ ],
+ "study": [
+  {
+   "id": "calc",
+   "zh": "微积分",
+   "en": "Calculus",
+   "refs": "MIT 18.01/18.02 · Stanford Math 19–21, 51 · Strang《Calculus》(MIT OCW 免费) · Stewart《Calculus》 · Apostol《Calculus》(进阶)",
+   "lesson_no": 13,
+   "total": 36,
+   "lesson": 12,
+   "title_zh": "函数作图：单调性与凹凸性",
+   "title_en": "Curve sketching: monotonicity and concavity",
+   "reading": "Stewart, Calculus §4.3 (How derivatives affect the shape of a graph) and §4.5 (Summary of curve sketching) · Strang, Calculus §3.2–3.3 · MIT 18.01 Lectures 13–14 (Curve sketching; max–min) · Stanford Math 19/20 · Apostol, Calculus Vol. 1 §4.16–4.19 (进阶 / advanced)",
+   "lecture": [
+    [
+     "h",
+     "1. 一阶导数：单调性与极值",
+     "1. The first derivative: monotonicity and extrema"
+    ],
+    [
+     "p",
+     "由上一课的中值定理：在区间上若 $f'(x)>0$，则 $f$ 严格递增；若 $f'(x)<0$，则严格递减。使 $f'(c)=0$ 或 $f'(c)$ 不存在的内点 $c$ 称为<b>临界点</b>。<b>一阶导数判别法</b>：经过临界点 $c$ 时，若 $f'$ 由正变负，$f(c)$ 是局部极大值；由负变正，是局部极小值；不变号，则不是极值（如 $x^3$ 在 0 处）。",
+     "From last lesson's mean value theorem: if $f'(x)>0$ on an interval, $f$ is strictly increasing there; if $f'(x)<0$, strictly decreasing. An interior point $c$ where $f'(c)=0$ or $f'(c)$ does not exist is a <b>critical point</b>. <b>First derivative test</b>: if $f'$ changes from positive to negative at $c$, $f(c)$ is a local maximum; from negative to positive, a local minimum; if it does not change sign, there is no extremum (as for $x^3$ at 0)."
+    ],
+    [
+     "h",
+     "2. 二阶导数：凹凸性与拐点",
+     "2. The second derivative: concavity and inflection points"
+    ],
+    [
+     "p",
+     "若在区间上 $f''(x)>0$，则 $f'$ 递增，图像<b>上凹</b>（像杯口朝上，位于切线上方）；若 $f''(x)<0$，图像<b>下凹</b>（位于切线下方）。凹凸性改变的点叫<b>拐点</b>，通常出现在 $f''=0$ 或 $f''$ 不存在且两侧变号之处。注意：$f''(c)=0$ 不一定是拐点，如 $x^4$ 在 0 处 $f''=0$ 但两侧都上凹。",
+     "If $f''(x)>0$ on an interval, $f'$ is increasing and the graph is <b>concave up</b> (cup-shaped, above its tangent lines); if $f''(x)<0$, it is <b>concave down</b> (below its tangents). A point where concavity changes is an <b>inflection point</b>, usually where $f''=0$ or $f''$ fails to exist and changes sign. Careful: $f''(c)=0$ does not guarantee an inflection point; $x^4$ has $f''(0)=0$ but is concave up on both sides."
+    ],
+    [
+     "p",
+     "<b>二阶导数判别法</b>：若 $f'(c)=0$ 且 $f''(c)>0$，则 $f(c)$ 为局部极小；若 $f''(c)<0$，为局部极大；若 $f''(c)=0$，判别法失效，需回到一阶导数判别法。",
+     "<b>Second derivative test</b>: if $f'(c)=0$ and $f''(c)>0$, then $f(c)$ is a local minimum; if $f''(c)<0$, a local maximum; if $f''(c)=0$ the test is inconclusive and you go back to the first derivative test."
+    ],
+    [
+     "h",
+     "3. 例题：三次函数",
+     "3. Worked example: a cubic"
+    ],
+    [
+     "p",
+     "$f(x)=x^3-3x^2-9x+5$。$f'(x)=3x^2-6x-9=3(x-3)(x+1)$，临界点 $x=-1,3$。符号：$x<-1$ 时 $f'>0$，$-1<x<3$ 时 $f'<0$，$x>3$ 时 $f'>0$。所以 $f(-1)=10$ 为局部极大，$f(3)=-22$ 为局部极小。$f''(x)=6x-6$，在 $x=1$ 变号，拐点为 $(1,-6)$：$x<1$ 下凹，$x>1$ 上凹。",
+     "$f(x)=x^3-3x^2-9x+5$. $f'(x)=3x^2-6x-9=3(x-3)(x+1)$, critical points $x=-1,3$. Signs: $f'>0$ for $x<-1$, $f'<0$ for $-1<x<3$, $f'>0$ for $x>3$. So $f(-1)=10$ is a local max and $f(3)=-22$ a local min. $f''(x)=6x-6$ changes sign at $x=1$, so $(1,-6)$ is an inflection point: concave down for $x<1$, concave up for $x>1$."
+    ],
+    [
+     "m",
+     "\\begin{array}{c|ccccc} x & (-\\infty,-1) & -1 & (-1,3) & 3 & (3,\\infty)\\\\ \\hline f' & + & 0 & - & 0 & + \\\\ f & \\nearrow & 10 & \\searrow & -22 & \\nearrow \\end{array}"
+    ],
+    [
+     "h",
+     "4. 作图清单",
+     "4. A curve-sketching checklist"
+    ],
+    [
+     "ul",
+     [
+      "定义域、截距、对称性（奇偶性、周期性）。",
+      "渐近线：$\\lim_{x\\to\\pm\\infty}f(x)$ 给出水平渐近线；分母为零处检查竖直渐近线。",
+      "$f'$ 的符号表：单调区间与极值。",
+      "$f''$ 的符号表：凹凸区间与拐点。",
+      "描出关键点，再用以上信息连成光滑曲线。例：$f(x)=xe^{-x}$ 有 $f'=(1-x)e^{-x}$，在 $x=1$ 取最大值 $1/e$；$f''=(x-2)e^{-x}$，拐点在 $x=2$；$x\\to\\infty$ 时 $f\\to0$。"
+     ],
+     [
+      "Domain, intercepts, symmetry (even/odd, periodic).",
+      "Asymptotes: $\\lim_{x\\to\\pm\\infty}f(x)$ gives horizontal asymptotes; check vertical ones where a denominator vanishes.",
+      "Sign chart of $f'$: intervals of increase/decrease and extrema.",
+      "Sign chart of $f''$: concavity and inflection points.",
+      "Plot the key points and join them smoothly. Example: $f(x)=xe^{-x}$ has $f'=(1-x)e^{-x}$, a maximum $1/e$ at $x=1$; $f''=(x-2)e^{-x}$, an inflection point at $x=2$; $f\\to0$ as $x\\to\\infty$."
+     ]
+    ],
+    [
+     "key",
+     "$f'$ 管“往哪走”（升或降），$f''$ 管“怎么弯”（上凹或下凹）。先求临界点和 $f''$ 的零点，把数轴分段，逐段判断符号，图像就基本确定了。",
+     "$f'$ tells you which way the graph goes (up or down); $f''$ tells you how it bends (up or down). Find the critical points and the zeros of $f''$, split the line into intervals, check signs on each, and the shape is essentially determined."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第12课回顾：中值定理 $f'(c)=\\frac{f(b)-f(a)}{b-a}$（$f$ 在 $[a,b]$ 连续、$(a,b)$ 可导）；推论：$f'=0$ 则 $f$ 为常数，$f'>0$ 则递增；还可用来证明不等式，如 $\\ln(1+x)<x$（$x>0$）。",
+     "Lesson 12 recap: the MVT $f'(c)=\\frac{f(b)-f(a)}{b-a}$ (for $f$ continuous on $[a,b]$ and differentiable on $(a,b)$); consequences: $f'=0$ means constant, $f'>0$ means increasing; it also proves inequalities such as $\\ln(1+x)<x$ for $x>0$."
+    ],
+    [
+     "p",
+     "第11课回顾：线性近似 $f(x)\\approx f(a)+f'(a)(x-a)$ 与牛顿法 $x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}$。今天的凹凸性能说明线性近似的误差方向：上凹时切线在曲线下方，近似值偏小。",
+     "Lesson 11 recap: linear approximation $f(x)\\approx f(a)+f'(a)(x-a)$ and Newton's method $x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}$. Today's concavity tells you the sign of the linear-approximation error: when the graph is concave up, the tangent lies below it and the estimate is too small."
+    ],
+    [
+     "m",
+     "|f(b)-f(a)|\\le M\\,|b-a|\\quad\\text{if}\\ |f'|\\le M"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "设 $f(x)=x^4-4x^3$（定义在全体实数上）。求单调区间、局部极值、凹凸区间和拐点。",
+     "q_en": "Let $f(x)=x^4-4x^3$ (defined for all real $x$). Find the intervals of increase and decrease, the local extrema, the intervals of concavity and the inflection points.",
+     "a_zh": "$f'(x)=4x^3-12x^2=4x^2(x-3)$，临界点 $x=0,3$。$x<3$（$x\\ne0$）时 $f'<0$，$x>3$ 时 $f'>0$：在 $(-\\infty,3]$ 递减，$[3,\\infty)$ 递增；$f(3)=81-108=-27$ 为局部（也是全局）极小；$x=0$ 处 $f'$ 不变号，不是极值。$f''(x)=12x^2-24x=12x(x-2)$：$x<0$ 上凹，$0<x<2$ 下凹，$x>2$ 上凹；拐点 $(0,0)$ 和 $(2,-16)$。",
+     "a_en": "$f'(x)=4x^3-12x^2=4x^2(x-3)$, critical points $x=0,3$. For $x<3$ ($x\\ne0$) $f'<0$, for $x>3$ $f'>0$: decreasing on $(-\\infty,3]$, increasing on $[3,\\infty)$; $f(3)=81-108=-27$ is a local (indeed global) minimum; at $x=0$ $f'$ does not change sign, so no extremum. $f''(x)=12x^2-24x=12x(x-2)$: concave up for $x<0$, down for $0<x<2$, up for $x>2$; inflection points $(0,0)$ and $(2,-16)$."
+    },
+    {
+     "q_zh": "用二阶导数判别法求 $f(x)=x+\\frac{4}{x}$（$x\\ne0$）的局部极值。",
+     "q_en": "Use the second derivative test to find the local extrema of $f(x)=x+\\frac{4}{x}$ ($x\\ne0$).",
+     "a_zh": "$f'(x)=1-\\frac{4}{x^2}=0$ 得 $x=\\pm2$。$f''(x)=\\frac{8}{x^3}$。$f''(2)=1>0$，$f(2)=4$ 为局部极小；$f''(-2)=-1<0$，$f(-2)=-4$ 为局部极大。（注意局部极大值 $-4$ 小于局部极小值 $4$，因为两者在被 $x=0$ 隔开的不同分支上。）",
+     "a_en": "$f'(x)=1-\\frac{4}{x^2}=0$ gives $x=\\pm2$. $f''(x)=\\frac{8}{x^3}$. $f''(2)=1>0$, so $f(2)=4$ is a local min; $f''(-2)=-1<0$, so $f(-2)=-4$ is a local max. (The local max $-4$ is below the local min $4$ because they lie on different branches separated by $x=0$.)"
+    },
+    {
+     "q_zh": "作函数 $f(x)=\\frac{x}{x^2+1}$ 的草图：求它的对称性、水平渐近线、单调区间和极值。",
+     "q_en": "Sketch $f(x)=\\frac{x}{x^2+1}$: find its symmetry, horizontal asymptote, intervals of increase/decrease and extrema.",
+     "a_zh": "$f(-x)=-f(x)$，奇函数，关于原点对称。$x\\to\\pm\\infty$ 时 $f\\to0$，水平渐近线 $y=0$；无竖直渐近线（分母恒正）。商法则：$f'(x)=\\frac{(x^2+1)-x\\cdot2x}{(x^2+1)^2}=\\frac{1-x^2}{(x^2+1)^2}$。在 $(-1,1)$ 上 $f'>0$ 递增，在 $|x|>1$ 时递减。极大值 $f(1)=\\frac12$，极小值 $f(-1)=-\\frac12$（也是全局最值）。",
+     "a_en": "$f(-x)=-f(x)$: odd, symmetric about the origin. As $x\\to\\pm\\infty$, $f\\to0$, so $y=0$ is a horizontal asymptote; there is no vertical asymptote (the denominator is always positive). Quotient rule: $f'(x)=\\frac{(x^2+1)-x\\cdot2x}{(x^2+1)^2}=\\frac{1-x^2}{(x^2+1)^2}$. Increasing on $(-1,1)$, decreasing for $|x|>1$. Max $f(1)=\\frac12$, min $f(-1)=-\\frac12$ (also global)."
+    },
+    {
+     "q_zh": "（较难）设 $f(x)=x^3+ax^2+bx+c$，$a,b,c$ 为实常数。(a) 证明 $f$ 恰有一个拐点，并求其横坐标。(b) 求 $a,b$ 满足什么条件时 $f$ 在整个实数轴上单调递增（允许个别点 $f'=0$）。",
+     "q_en": "(Harder) Let $f(x)=x^3+ax^2+bx+c$ with real constants $a,b,c$. (a) Show that $f$ has exactly one inflection point and find its $x$-coordinate. (b) For which $a,b$ is $f$ increasing on the whole real line (allowing $f'=0$ at isolated points)?",
+     "a_zh": "(a) $f''(x)=6x+2a$，是一次函数，只在 $x=-\\frac a3$ 为零且在两侧变号，所以恰有一个拐点，横坐标 $-\\frac a3$。(b) $f'(x)=3x^2+2ax+b$ 是开口向上的抛物线，处处 $\\ge0$ 当且仅当判别式 $4a^2-12b\\le0$，即 $a^2\\le3b$。此时 $f'$ 至多在一个点为零，$f$ 在整个实数轴上递增。",
+     "a_en": "(a) $f''(x)=6x+2a$ is linear, vanishing only at $x=-\\frac a3$ and changing sign there, so there is exactly one inflection point, at $x=-\\frac a3$. (b) $f'(x)=3x^2+2ax+b$ is an upward parabola; it is $\\ge0$ everywhere iff its discriminant $4a^2-12b\\le0$, i.e. $a^2\\le3b$. Then $f'$ vanishes at most at one point and $f$ is increasing on the whole line."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "曲线 $x^2+y^2=25$ 是圆心在原点、半径 5 的圆。用隐函数求导求 $\\frac{dy}{dx}$，并求在点 $(3,4)$ 处切线的斜率。",
+     "q_en": "The curve $x^2+y^2=25$ is the circle of radius 5 centred at the origin. Use implicit differentiation to find $\\frac{dy}{dx}$ and the slope of the tangent at $(3,4)$.",
+     "a_zh": "两边对 $x$ 求导：$2x+2y\\,y'=0$，所以 $y'=-\\frac{x}{y}$。在 $(3,4)$ 处斜率为 $-\\frac34$。",
+     "a_en": "Differentiate in $x$: $2x+2y\\,y'=0$, so $y'=-\\frac{x}{y}$. At $(3,4)$ the slope is $-\\frac34$.",
+     "from_zh": "第10课：隐函数求导与相关变化率",
+     "from_en": "Lesson 10: Implicit differentiation and related rates"
+    },
+    {
+     "q_zh": "用商法则求 $g(x)=\\frac{x^2+1}{x-1}$（$x\\ne1$）的导数，并求 $g'(2)$。",
+     "q_en": "Use the quotient rule to differentiate $g(x)=\\frac{x^2+1}{x-1}$ ($x\\ne1$) and find $g'(2)$.",
+     "a_zh": "$g'(x)=\\frac{2x(x-1)-(x^2+1)}{(x-1)^2}=\\frac{x^2-2x-1}{(x-1)^2}$。$g'(2)=\\frac{4-4-1}{1}=-1$。",
+     "a_en": "$g'(x)=\\frac{2x(x-1)-(x^2+1)}{(x-1)^2}=\\frac{x^2-2x-1}{(x-1)^2}$. $g'(2)=\\frac{4-4-1}{1}=-1$.",
+     "from_zh": "第6课：乘积、商法则",
+     "from_en": "Lesson 6: Product and quotient rules"
+    },
+    {
+     "q_zh": "求 $\\lim_{x\\to3}\\frac{x^2-9}{x-3}$，并说明为什么不能直接代入 $x=3$。",
+     "q_en": "Find $\\lim_{x\\to3}\\frac{x^2-9}{x-3}$ and explain why you cannot simply substitute $x=3$.",
+     "a_zh": "直接代入得 $\\frac00$，无定义。对 $x\\ne3$，$\\frac{x^2-9}{x-3}=\\frac{(x-3)(x+3)}{x-3}=x+3$，极限只看 $x\\ne3$ 的值，所以极限为 $3+3=6$。",
+     "a_en": "Substituting gives $\\frac00$, which is undefined. For $x\\ne3$, $\\frac{x^2-9}{x-3}=\\frac{(x-3)(x+3)}{x-3}=x+3$; a limit only uses values with $x\\ne3$, so the limit is $3+3=6$.",
+     "from_zh": "第2课：极限的直觉与运算法则",
+     "from_en": "Lesson 2: Limits: intuition and limit laws"
+    }
+   ]
+  },
+  {
+   "id": "linalg",
+   "zh": "线性代数",
+   "en": "Linear Algebra",
+   "refs": "MIT 18.06 (Gilbert Strang) · Stanford Math 51 · Strang《Introduction to Linear Algebra》 · Axler《Linear Algebra Done Right》(进阶)",
+   "lesson_no": 13,
+   "total": 30,
+   "lesson": 12,
+   "title_zh": "四个基本子空间",
+   "title_en": "The four fundamental subspaces",
+   "reading": "Strang, Introduction to Linear Algebra §3.5 (Dimensions of the four subspaces) · MIT 18.06 Lecture 10 (The four fundamental subspaces) · Stanford Math 51 (column space, null space, rank–nullity) · Axler, Linear Algebra Done Right Ch. 3.B, 3.F (进阶 / advanced)",
+   "lecture": [
+    [
+     "h",
+     "1. 四个子空间",
+     "1. The four subspaces"
+    ],
+    [
+     "p",
+     "设 $A$ 是 $m\\times n$ 矩阵，秩为 $r$。它带来四个子空间：",
+     "Let $A$ be an $m\\times n$ matrix of rank $r$. It comes with four subspaces:"
+    ],
+    [
+     "ul",
+     [
+      "<b>列空间</b> $C(A)\\subseteq\\mathbb R^m$：$A$ 的列的所有线性组合，维数 $r$。",
+      "<b>零空间</b> $N(A)\\subseteq\\mathbb R^n$：$Ax=0$ 的全部解，维数 $n-r$。",
+      "<b>行空间</b> $C(A^T)\\subseteq\\mathbb R^n$：$A$ 的行的所有线性组合，维数 $r$。",
+      "<b>左零空间</b> $N(A^T)\\subseteq\\mathbb R^m$：满足 $A^Ty=0$（即 $y^TA=0^T$）的全部 $y$，维数 $m-r$。"
+     ],
+     [
+      "The <b>column space</b> $C(A)\\subseteq\\mathbb R^m$: all combinations of the columns, dimension $r$.",
+      "The <b>nullspace</b> $N(A)\\subseteq\\mathbb R^n$: all solutions of $Ax=0$, dimension $n-r$.",
+      "The <b>row space</b> $C(A^T)\\subseteq\\mathbb R^n$: all combinations of the rows, dimension $r$.",
+      "The <b>left nullspace</b> $N(A^T)\\subseteq\\mathbb R^m$: all $y$ with $A^Ty=0$ (that is, $y^TA=0^T$), dimension $m-r$."
+     ]
+    ],
+    [
+     "m",
+     "\\dim C(A^T)+\\dim N(A)=r+(n-r)=n,\\qquad \\dim C(A)+\\dim N(A^T)=r+(m-r)=m"
+    ],
+    [
+     "h",
+     "2. 如何求基",
+     "2. How to find bases"
+    ],
+    [
+     "p",
+     "把 $A$ 化成行最简形 $R$（$EA=R$，$E$ 为可逆的消元矩阵）。行变换不改变行空间和零空间，但会改变列空间。所以：$R$ 的非零行是行空间的基；$Ax=0$ 的“特解”（每个自由变量取 1、其余自由变量取 0）是零空间的基；<b>$A$ 本身</b>的主元列是列空间的基；$E$ 的最后 $m-r$ 行（它们把 $A$ 的行组合成零行）是左零空间的基。",
+     "Reduce $A$ to row-reduced echelon form $R$ ($EA=R$ with $E$ invertible). Row operations keep the row space and the nullspace but change the column space. So: the nonzero rows of $R$ are a basis of the row space; the special solutions of $Ax=0$ (one free variable set to 1, the others 0) are a basis of the nullspace; the pivot columns <b>of $A$ itself</b> are a basis of the column space; the last $m-r$ rows of $E$ (which combine the rows of $A$ into zero rows) are a basis of the left nullspace."
+    ],
+    [
+     "h",
+     "3. 例题",
+     "3. Worked example"
+    ],
+    [
+     "p",
+     "$A=\\begin{bmatrix}1&2&1\\\\2&4&3\\\\3&6&4\\end{bmatrix}$。消元：$R_2-2R_1=(0,0,1)$，$R_3-3R_1=(0,0,1)$，再 $R_3-R_2=0$，$R_1-R_2=(1,2,0)$，得 $R=\\begin{bmatrix}1&2&0\\\\0&0&1\\\\0&0&0\\end{bmatrix}$，$r=2$。行空间基：$(1,2,0),(0,0,1)$。零空间：$x_2$ 自由，$x=(-2,1,0)$。列空间：$A$ 的第 1、3 列 $(1,2,3),(1,3,4)$。左零空间：第三行 = 第一行 + 第二行，所以 $y=(1,1,-1)$。",
+     "$A=\\begin{bmatrix}1&2&1\\\\2&4&3\\\\3&6&4\\end{bmatrix}$. Elimination: $R_2-2R_1=(0,0,1)$, $R_3-3R_1=(0,0,1)$, then $R_3-R_2=0$ and $R_1-R_2=(1,2,0)$, giving $R=\\begin{bmatrix}1&2&0\\\\0&0&1\\\\0&0&0\\end{bmatrix}$, $r=2$. Row space basis: $(1,2,0),(0,0,1)$. Nullspace: $x_2$ free, $x=(-2,1,0)$. Column space: columns 1 and 3 of $A$, $(1,2,3),(1,3,4)$. Left nullspace: row 3 = row 1 + row 2, so $y=(1,1,-1)$."
+    ],
+    [
+     "p",
+     "检验：$(-2,1,0)$ 与行空间的两个基向量点积都为 0；$(1,1,-1)$ 与 $(1,2,3)$、$(1,3,4)$ 的点积也都为 0。这不是巧合：$Ax=0$ 正是说 $x$ 与 $A$ 的每一行正交，所以<b>零空间与行空间正交</b>；同理<b>左零空间与列空间正交</b>（下一课“正交性”的主题）。",
+     "Check: $(-2,1,0)$ has zero dot product with both row-space basis vectors, and $(1,1,-1)$ has zero dot product with $(1,2,3)$ and $(1,3,4)$. Not a coincidence: $Ax=0$ says exactly that $x$ is orthogonal to every row of $A$, so <b>the nullspace is orthogonal to the row space</b>; likewise <b>the left nullspace is orthogonal to the column space</b> (next lesson's topic, orthogonality)."
+    ],
+    [
+     "key",
+     "秩 $r$ 一个数决定了四个子空间的维数：$r,\\ n-r,\\ r,\\ m-r$。$Ax=b$ 有解 ⟺ $b\\in C(A)$ ⟺ $b$ 与左零空间中每个向量正交。",
+     "The single number $r$ fixes all four dimensions: $r,\\ n-r,\\ r,\\ m-r$. $Ax=b$ is solvable ⟺ $b\\in C(A)$ ⟺ $b$ is orthogonal to every vector in the left nullspace."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第12课回顾：向量组线性无关 ⟺ 只有零组合为零；基 = 线性无关且张成整个空间；维数 = 基中向量个数，例如 $\\mathbb R^n$ 的维数为 $n$。",
+     "Lesson 12 recap: vectors are independent ⟺ only the zero combination gives zero; a basis is independent and spans the space; the dimension is the number of basis vectors, e.g. $\\dim\\mathbb R^n=n$."
+    ],
+    [
+     "p",
+     "第11课回顾：$Ax=b$ 的完整解 $x=x_p+x_n$，$x_p$ 为一个特解，$x_n$ 取遍零空间；可解条件就是 $b$ 在列空间中。",
+     "Lesson 11 recap: the complete solution of $Ax=b$ is $x=x_p+x_n$, with $x_p$ one particular solution and $x_n$ ranging over the nullspace; solvability means $b$ lies in the column space."
+    ],
+    [
+     "m",
+     "x=x_p+x_n,\\qquad Ax_p=b,\\quad Ax_n=0"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "矩阵 $A$ 的大小为 $5\\times7$，秩为 3。写出四个基本子空间各自所在的空间（$\\mathbb R^?$）和维数。",
+     "q_en": "A matrix $A$ is $5\\times7$ with rank 3. For each of the four fundamental subspaces, say which space $\\mathbb R^?$ it lives in and its dimension.",
+     "a_zh": "$m=5,n=7,r=3$。列空间 $\\subseteq\\mathbb R^5$，维数 3；左零空间 $\\subseteq\\mathbb R^5$，维数 $5-3=2$；行空间 $\\subseteq\\mathbb R^7$，维数 3；零空间 $\\subseteq\\mathbb R^7$，维数 $7-3=4$。",
+     "a_en": "$m=5,n=7,r=3$. Column space $\\subseteq\\mathbb R^5$, dimension 3; left nullspace $\\subseteq\\mathbb R^5$, dimension $5-3=2$; row space $\\subseteq\\mathbb R^7$, dimension 3; nullspace $\\subseteq\\mathbb R^7$, dimension $7-3=4$."
+    },
+    {
+     "q_zh": "对 $A=\\begin{bmatrix}1&2\\\\3&6\\end{bmatrix}$，求四个基本子空间的基。",
+     "q_en": "For $A=\\begin{bmatrix}1&2\\\\3&6\\end{bmatrix}$, find a basis of each of the four fundamental subspaces.",
+     "a_zh": "第二行是第一行的 3 倍，$r=1$。列空间：$(1,3)$；行空间：$(1,2)$；零空间：$x_1+2x_2=0$，基 $(-2,1)$；左零空间：$y_1+3y_2=0$，基 $(-3,1)$。检验：$(-2,1)\\cdot(1,2)=0$，$(-3,1)\\cdot(1,3)=0$。",
+     "a_en": "Row 2 is 3 times row 1, so $r=1$. Column space: $(1,3)$; row space: $(1,2)$; nullspace: $x_1+2x_2=0$, basis $(-2,1)$; left nullspace: $y_1+3y_2=0$, basis $(-3,1)$. Check: $(-2,1)\\cdot(1,2)=0$ and $(-3,1)\\cdot(1,3)=0$."
+    },
+    {
+     "q_zh": "是否存在一个 $3\\times3$ 矩阵，其行空间包含 $(1,0,1)$，而零空间包含 $(1,1,0)$？说明理由。",
+     "q_en": "Is there a $3\\times3$ matrix whose row space contains $(1,0,1)$ and whose nullspace contains $(1,1,0)$? Explain.",
+     "a_zh": "不存在。零空间中的向量必须与行空间中每个向量正交，但 $(1,0,1)\\cdot(1,1,0)=1\\ne0$。",
+     "a_en": "No. Every nullspace vector must be orthogonal to every row-space vector, but $(1,0,1)\\cdot(1,1,0)=1\\ne0$."
+    },
+    {
+     "q_zh": "（较难）设 $A=\\begin{bmatrix}1&2\\\\2&4\\\\3&6\\end{bmatrix}$，$b=(b_1,b_2,b_3)$。求左零空间的一组基，并由此写出 $Ax=b$ 有解的充要条件。",
+     "q_en": "(Harder) Let $A=\\begin{bmatrix}1&2\\\\2&4\\\\3&6\\end{bmatrix}$ and $b=(b_1,b_2,b_3)$. Find a basis of the left nullspace and use it to state exactly when $Ax=b$ is solvable.",
+     "a_zh": "$r=1$，左零空间维数 $3-1=2$。$A^Ty=0$ 化为一个方程 $y_1+2y_2+3y_3=0$（第二个方程是它的 2 倍），基为 $(-2,1,0)$ 和 $(-3,0,1)$。$Ax=b$ 有解 ⟺ $b$ 与二者都正交：$-2b_1+b_2=0$ 且 $-3b_1+b_3=0$，即 $b_2=2b_1,\\ b_3=3b_1$（$b$ 是 $(1,2,3)$ 的倍数，正是列空间）。",
+     "a_en": "$r=1$, so the left nullspace has dimension $3-1=2$. $A^Ty=0$ reduces to one equation $y_1+2y_2+3y_3=0$ (the second is twice it), with basis $(-2,1,0)$ and $(-3,0,1)$. $Ax=b$ is solvable ⟺ $b$ is orthogonal to both: $-2b_1+b_2=0$ and $-3b_1+b_3=0$, i.e. $b_2=2b_1,\\ b_3=3b_1$ ($b$ is a multiple of $(1,2,3)$, which is exactly the column space)."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "求 $A=\\begin{bmatrix}1&1&1\\end{bmatrix}$（$1\\times3$）的零空间的一组基，它的维数是多少？",
+     "q_en": "Find a basis of the nullspace of $A=\\begin{bmatrix}1&1&1\\end{bmatrix}$ ($1\\times3$). What is its dimension?",
+     "a_zh": "方程 $x_1+x_2+x_3=0$，$x_2,x_3$ 自由。特解 $(-1,1,0)$ 和 $(-1,0,1)$ 构成基，维数为 2（是 $\\mathbb R^3$ 中过原点的平面）。",
+     "a_en": "The equation $x_1+x_2+x_3=0$ has $x_2,x_3$ free. The special solutions $(-1,1,0)$ and $(-1,0,1)$ form a basis; the dimension is 2 (a plane through the origin in $\\mathbb R^3$).",
+     "from_zh": "第10课：零空间与Ax=0",
+     "from_en": "Lesson 10: The nullspace and Ax=0"
+    },
+    {
+     "q_zh": "求 $A=\\begin{bmatrix}2&1\\\\5&3\\end{bmatrix}$ 的逆矩阵，并验证 $AA^{-1}=I$。",
+     "q_en": "Find the inverse of $A=\\begin{bmatrix}2&1\\\\5&3\\end{bmatrix}$ and check $AA^{-1}=I$.",
+     "a_zh": "$\\det A=2\\cdot3-1\\cdot5=1$，$A^{-1}=\\frac{1}{1}\\begin{bmatrix}3&-1\\\\-5&2\\end{bmatrix}$。检验：$\\begin{bmatrix}2&1\\\\5&3\\end{bmatrix}\\begin{bmatrix}3&-1\\\\-5&2\\end{bmatrix}=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$。",
+     "a_en": "$\\det A=2\\cdot3-1\\cdot5=1$, so $A^{-1}=\\begin{bmatrix}3&-1\\\\-5&2\\end{bmatrix}$. Check: $\\begin{bmatrix}2&1\\\\5&3\\end{bmatrix}\\begin{bmatrix}3&-1\\\\-5&2\\end{bmatrix}=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$.",
+     "from_zh": "第6课：逆矩阵",
+     "from_en": "Lesson 6: Inverse matrices"
+    },
+    {
+     "q_zh": "求向量 $v=(1,0)$ 与 $w=(1,1)$ 的长度和夹角。",
+     "q_en": "Find the lengths of $v=(1,0)$ and $w=(1,1)$ and the angle between them.",
+     "a_zh": "$\\|v\\|=1$，$\\|w\\|=\\sqrt2$，$v\\cdot w=1$。$\\cos\\theta=\\frac{1}{1\\cdot\\sqrt2}=\\frac{\\sqrt2}{2}$，$\\theta=45^\\circ$。",
+     "a_en": "$\\|v\\|=1$, $\\|w\\|=\\sqrt2$, $v\\cdot w=1$. $\\cos\\theta=\\frac{1}{1\\cdot\\sqrt2}=\\frac{\\sqrt2}{2}$, so $\\theta=45^\\circ$.",
+     "from_zh": "第2课：长度与点积",
+     "from_en": "Lesson 2: Lengths and dot products"
+    }
+   ]
+  },
+  {
+   "id": "prob",
+   "zh": "概率与统计",
+   "en": "Probability & Statistics",
+   "refs": "MIT 18.05 · Harvard Stat 110 · Stanford Stat 116/117 · Blitzstein & Hwang《Introduction to Probability》 · DeGroot & Schervish《Probability and Statistics》",
+   "lesson_no": 13,
+   "total": 30,
+   "lesson": 12,
+   "title_zh": "均匀分布与正态分布",
+   "title_en": "Uniform and normal distributions",
+   "reading": "Blitzstein & Hwang, Introduction to Probability §5.2 (Uniform) and §5.4 (Normal) · MIT 18.05 Class 5b–6 (Uniform, exponential, normal; the standard normal table) · Harvard Stat 110 Lectures 12–13 · DeGroot & Schervish §5.6",
+   "lecture": [
+    [
+     "h",
+     "1. 均匀分布",
+     "1. The uniform distribution"
+    ],
+    [
+     "p",
+     "$X\\sim\\mathrm{Unif}(a,b)$ 表示 $X$ 在 $[a,b]$ 内“每处等可能”：密度在区间内为常数，在区间外为 0。任意子区间的概率与其长度成正比。",
+     "$X\\sim\\mathrm{Unif}(a,b)$ means $X$ is 'equally likely anywhere' in $[a,b]$: the density is constant on the interval and 0 outside. The probability of any subinterval is proportional to its length."
+    ],
+    [
+     "m",
+     "f(x)=\\frac{1}{b-a}\\ (a\\le x\\le b),\\qquad E[X]=\\frac{a+b}{2},\\qquad \\mathrm{Var}(X)=\\frac{(b-a)^2}{12}"
+    ],
+    [
+     "p",
+     "推导方差：$E[X^2]=\\int_a^b\\frac{x^2}{b-a}dx=\\frac{a^2+ab+b^2}{3}$，所以 $\\mathrm{Var}(X)=\\frac{a^2+ab+b^2}{3}-\\frac{(a+b)^2}{4}=\\frac{(b-a)^2}{12}$。",
+     "Variance: $E[X^2]=\\int_a^b\\frac{x^2}{b-a}dx=\\frac{a^2+ab+b^2}{3}$, so $\\mathrm{Var}(X)=\\frac{a^2+ab+b^2}{3}-\\frac{(a+b)^2}{4}=\\frac{(b-a)^2}{12}$."
+    ],
+    [
+     "h",
+     "2. 正态分布",
+     "2. The normal distribution"
+    ],
+    [
+     "p",
+     "$X\\sim N(\\mu,\\sigma^2)$ 的密度是以 $\\mu$ 为中心的钟形曲线，$\\sigma$ 控制宽度。标准正态 $Z\\sim N(0,1)$ 的分布函数记为 $\\Phi(z)=P(Z\\le z)$，它没有初等函数表达式，要查表或用计算器。",
+     "$X\\sim N(\\mu,\\sigma^2)$ has a bell-shaped density centred at $\\mu$, with width set by $\\sigma$. The standard normal $Z\\sim N(0,1)$ has CDF $\\Phi(z)=P(Z\\le z)$, which has no elementary formula and is read from a table or calculator."
+    ],
+    [
+     "m",
+     "f(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\,e^{-\\frac{(x-\\mu)^2}{2\\sigma^2}},\\qquad Z=\\frac{X-\\mu}{\\sigma}\\sim N(0,1)"
+    ],
+    [
+     "ul",
+     [
+      "标准化：$P(X\\le x)=\\Phi\\!\\left(\\frac{x-\\mu}{\\sigma}\\right)$。",
+      "对称性：$\\Phi(-z)=1-\\Phi(z)$。",
+      "68–95–99.7 法则：约 68%、95%、99.7% 的概率落在 $\\mu\\pm\\sigma$、$\\mu\\pm2\\sigma$、$\\mu\\pm3\\sigma$ 内。",
+      "线性变换仍为正态：若 $X\\sim N(\\mu,\\sigma^2)$，则 $aX+b\\sim N(a\\mu+b,\\ a^2\\sigma^2)$。"
+     ],
+     [
+      "Standardise: $P(X\\le x)=\\Phi\\!\\left(\\frac{x-\\mu}{\\sigma}\\right)$.",
+      "Symmetry: $\\Phi(-z)=1-\\Phi(z)$.",
+      "The 68–95–99.7 rule: about 68%, 95% and 99.7% of the probability lies within $\\mu\\pm\\sigma$, $\\mu\\pm2\\sigma$, $\\mu\\pm3\\sigma$.",
+      "Linear maps stay normal: if $X\\sim N(\\mu,\\sigma^2)$ then $aX+b\\sim N(a\\mu+b,\\ a^2\\sigma^2)$."
+     ]
+    ],
+    [
+     "p",
+     "例：某地成年男性身高 $X\\sim N(170,7^2)$（单位 cm）。$P(X>180)=P\\!\\left(Z>\\frac{10}{7}\\right)\\approx1-\\Phi(1.43)\\approx1-0.9236=0.0764$，约 7.6%。",
+     "Example: adult male heights in a region are $X\\sim N(170,7^2)$ cm. $P(X>180)=P\\!\\left(Z>\\frac{10}{7}\\right)\\approx1-\\Phi(1.43)\\approx1-0.9236=0.0764$, about 7.6%."
+    ],
+    [
+     "key",
+     "正态分布的一切计算都归结为“标准化，再查 $\\Phi$”。均匀分布则直接用“长度之比”。",
+     "Every normal calculation comes down to 'standardise, then look up $\\Phi$'. For the uniform distribution, just use ratios of lengths."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第12课回顾：连续随机变量用密度 $f$ 描述，$P(a\\le X\\le b)=\\int_a^bf(x)\\,dx$，$\\int_{-\\infty}^{\\infty}f=1$，单点概率为 0；$E[X]=\\int xf(x)\\,dx$。",
+     "Lesson 12 recap: a continuous random variable has a density $f$ with $P(a\\le X\\le b)=\\int_a^bf(x)\\,dx$ and $\\int_{-\\infty}^{\\infty}f=1$; single points have probability 0; $E[X]=\\int xf(x)\\,dx$."
+    ],
+    [
+     "p",
+     "第11课回顾：几何分布（首次成功所需次数）、负二项分布、泊松分布 $P(X=k)=e^{-\\lambda}\\frac{\\lambda^k}{k!}$（均值和方差都为 $\\lambda$）。",
+     "Lesson 11 recap: the geometric (trials until first success), negative binomial and Poisson $P(X=k)=e^{-\\lambda}\\frac{\\lambda^k}{k!}$ (mean and variance both $\\lambda$) distributions."
+    ],
+    [
+     "m",
+     "\\mathrm{Var}(X)=E[X^2]-(E[X])^2"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "$X\\sim\\mathrm{Unif}(0,10)$。求 $P(3<X<7)$、$E[X]$ 和 $\\mathrm{Var}(X)$。",
+     "q_en": "$X\\sim\\mathrm{Unif}(0,10)$. Find $P(3<X<7)$, $E[X]$ and $\\mathrm{Var}(X)$.",
+     "a_zh": "$P(3<X<7)=\\frac{7-3}{10}=0.4$；$E[X]=5$；$\\mathrm{Var}(X)=\\frac{10^2}{12}=\\frac{25}{3}\\approx8.33$。",
+     "a_en": "$P(3<X<7)=\\frac{7-3}{10}=0.4$; $E[X]=5$; $\\mathrm{Var}(X)=\\frac{10^2}{12}=\\frac{25}{3}\\approx8.33$."
+    },
+    {
+     "q_zh": "某公交车每 20 分钟一班。你在随机时刻到站，假设等车时间 $W$ 服从 $\\mathrm{Unif}(0,20)$（单位：分钟）。求等车超过 15 分钟的概率和平均等车时间。",
+     "q_en": "A bus comes every 20 minutes. You arrive at a random time; assume your waiting time $W$ is $\\mathrm{Unif}(0,20)$ minutes. Find the probability of waiting more than 15 minutes and the mean wait.",
+     "a_zh": "$P(W>15)=\\frac{20-15}{20}=0.25$；$E[W]=\\frac{0+20}{2}=10$ 分钟。",
+     "a_en": "$P(W>15)=\\frac{20-15}{20}=0.25$; $E[W]=\\frac{0+20}{2}=10$ minutes."
+    },
+    {
+     "q_zh": "某次考试成绩 $X\\sim N(70,10^2)$。已知标准正态分布函数 $\\Phi(1.5)=0.9332$。求成绩高于 85 分的概率，以及低于 55 分的概率。",
+     "q_en": "Exam scores are $X\\sim N(70,10^2)$. Given the standard normal CDF value $\\Phi(1.5)=0.9332$, find the probability of a score above 85 and of a score below 55.",
+     "a_zh": "$P(X>85)=P(Z>1.5)=1-0.9332=0.0668$。$P(X<55)=P(Z<-1.5)=1-\\Phi(1.5)=0.0668$（由对称性，两者相等）。",
+     "a_en": "$P(X>85)=P(Z>1.5)=1-0.9332=0.0668$. $P(X<55)=P(Z<-1.5)=1-\\Phi(1.5)=0.0668$ (equal by symmetry)."
+    },
+    {
+     "q_zh": "（较难）智商分数 $X\\sim N(100,15^2)$。已知 $\\Phi(1)=0.8413$，$\\Phi(1.645)=0.95$。(a) 求 $P(85<X<115)$。(b) 求分数线 $c$，使恰好 5% 的人高于 $c$。(c) 设 $Y=\\frac{X-100}{15}\\cdot10+50$，$Y$ 服从什么分布？",
+     "q_en": "(Harder) IQ scores are $X\\sim N(100,15^2)$. Given $\\Phi(1)=0.8413$ and $\\Phi(1.645)=0.95$: (a) find $P(85<X<115)$; (b) find the cutoff $c$ such that exactly 5% score above $c$; (c) if $Y=\\frac{X-100}{15}\\cdot10+50$, what is the distribution of $Y$?",
+     "a_zh": "(a) $P(-1<Z<1)=2\\Phi(1)-1=0.6826$。(b) $P(Z>z)=0.05$ 得 $z=1.645$，$c=100+1.645\\times15\\approx124.7$。(c) $\\frac{X-100}{15}=Z\\sim N(0,1)$，所以 $Y=10Z+50\\sim N(50,10^2)$。",
+     "a_en": "(a) $P(-1<Z<1)=2\\Phi(1)-1=0.6826$. (b) $P(Z>z)=0.05$ gives $z=1.645$, so $c=100+1.645\\times15\\approx124.7$. (c) $\\frac{X-100}{15}=Z\\sim N(0,1)$, so $Y=10Z+50\\sim N(50,10^2)$."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "随机变量 $X$ 的方差为 $\\mathrm{Var}(X)=4$。求 $\\mathrm{Var}(2X+3)$ 和 $2X+3$ 的标准差。",
+     "q_en": "A random variable $X$ has $\\mathrm{Var}(X)=4$. Find $\\mathrm{Var}(2X+3)$ and the standard deviation of $2X+3$.",
+     "a_zh": "加常数不改变方差，乘 2 使方差乘 $2^2$：$\\mathrm{Var}(2X+3)=4\\cdot4=16$，标准差为 4。",
+     "a_en": "Adding a constant does not change variance; multiplying by 2 multiplies it by $2^2$: $\\mathrm{Var}(2X+3)=4\\cdot4=16$, standard deviation 4.",
+     "from_zh": "第10课：方差",
+     "from_en": "Lesson 10: Variance"
+    },
+    {
+     "q_zh": "事件 $A$、$B$ 相互独立，$P(A)=0.3$，$P(B)=0.5$。求 $P(A\\cap B)$ 和 $P(A\\cup B)$。",
+     "q_en": "Events $A$ and $B$ are independent with $P(A)=0.3$ and $P(B)=0.5$. Find $P(A\\cap B)$ and $P(A\\cup B)$.",
+     "a_zh": "$P(A\\cap B)=0.3\\times0.5=0.15$；$P(A\\cup B)=0.3+0.5-0.15=0.65$。",
+     "a_en": "$P(A\\cap B)=0.3\\times0.5=0.15$; $P(A\\cup B)=0.3+0.5-0.15=0.65$.",
+     "from_zh": "第6课：独立性",
+     "from_en": "Lesson 6: Independence"
+    },
+    {
+     "q_zh": "从 10 名同学中选出 3 人组成委员会（不分职务）。有多少种选法？若 3 人分别担任主席、秘书、财务，又有多少种？",
+     "q_en": "From 10 students, how many 3-person committees (no roles) can be chosen? How many if the three get distinct roles (chair, secretary, treasurer)?",
+     "a_zh": "不分职务：$\\binom{10}{3}=120$。分职务（有序）：$10\\cdot9\\cdot8=720$。",
+     "a_en": "No roles: $\\binom{10}{3}=120$. With roles (ordered): $10\\cdot9\\cdot8=720$.",
+     "from_zh": "第2课：计数原理：排列与组合",
+     "from_en": "Lesson 2: Counting: permutations and combinations"
+    }
+   ]
+  },
+  {
+   "id": "genetics",
+   "zh": "遗传学",
+   "en": "Genetics",
+   "refs": "MIT 7.03 Genetics · Stanford Bio 82 · Griffiths《Introduction to Genetic Analysis》 · Hartwell《Genetics: From Genes to Genomes》",
+   "lesson_no": 13,
+   "total": 24,
+   "lesson": 12,
+   "title_zh": "突变与DNA修复",
+   "title_en": "Mutation and DNA repair",
+   "reading": "Griffiths, Introduction to Genetic Analysis Ch. 16 (Mutation, repair and recombination) · Hartwell, Genetics: From Genes to Genomes Ch. 7 · MIT 7.03 (mutagenesis, fluctuation test, Ames test) · Stanford Bio 82",
+   "lecture": [
+    [
+     "h",
+     "1. 突变的类型",
+     "1. Kinds of mutation"
+    ],
+    [
+     "ul",
+     [
+      "<b>碱基替换</b>：转换（嘌呤↔嘌呤或嘧啶↔嘧啶，如 G:C→A:T）与颠换（嘌呤↔嘧啶）。",
+      "按对蛋白的影响：<b>同义（沉默）</b>突变不改变氨基酸；<b>错义</b>突变换成另一个氨基酸；<b>无义</b>突变产生终止密码子，蛋白被截短。",
+      "<b>移码突变</b>：插入或缺失的碱基数不是 3 的倍数，下游阅读框全部改变。",
+      "按功能：<b>功能丧失</b>（通常隐性）与<b>功能获得</b>（常为显性）。"
+     ],
+     [
+      "<b>Base substitutions</b>: transitions (purine↔purine or pyrimidine↔pyrimidine, e.g. G:C→A:T) and transversions (purine↔pyrimidine).",
+      "By effect on the protein: <b>synonymous (silent)</b> mutations keep the amino acid; <b>missense</b> mutations change it; <b>nonsense</b> mutations create a stop codon and truncate the protein.",
+      "<b>Frameshifts</b>: insertions or deletions not a multiple of 3 change the whole downstream reading frame.",
+      "By function: <b>loss of function</b> (usually recessive) versus <b>gain of function</b> (often dominant)."
+     ]
+    ],
+    [
+     "h",
+     "2. 自发突变与诱发突变",
+     "2. Spontaneous and induced mutation"
+    ],
+    [
+     "p",
+     "自发损伤：脱嘌呤（失去碱基）、胞嘧啶脱氨变成尿嘧啶（复制后 C:G→T:A），5-甲基胞嘧啶脱氨直接变成胸腺嘧啶（因此 CpG 是突变热点）、复制错误。诱变剂：碱基类似物（5-溴尿嘧啶）、烷化剂 EMS（把 G 变成 O⁶-乙基鸟嘌呤，与 T 配对，造成 G:C→A:T 转换）、嵌入剂（吖啶橙，造成移码）、紫外线（相邻嘧啶形成二聚体）、电离辐射（双链断裂）。",
+     "Spontaneous lesions: depurination (loss of a base), deamination of cytosine to uracil (C:G→T:A after replication), deamination of 5-methylcytosine straight to thymine (why CpG sites are hotspots), and replication errors. Mutagens: base analogues (5-bromouracil), alkylating agents such as EMS (turns G into O⁶-ethylguanine, which pairs with T, giving G:C→A:T transitions), intercalators (acridine orange, frameshifts), UV light (pyrimidine dimers) and ionising radiation (double-strand breaks)."
+    ],
+    [
+     "h",
+     "3. 突变是随机的：Luria–Delbrück 波动试验（1943）",
+     "3. Mutations are random: the Luria–Delbrück fluctuation test (1943)"
+    ],
+    [
+     "p",
+     "把少量大肠杆菌分到许多平行培养管中，长满后分别涂布含噬菌体 T1 的平板，数抗性菌落。若抗性是接触噬菌体后才“诱导”出来的，各管抗性数应相近（服从泊松分布，方差≈均值）；若突变在接触前随机发生，早发生突变的管会产生大量抗性后代（“中大奖”），各管数目波动极大。实验观察到巨大的波动，证明突变是随机产生、再被选择的，而非环境定向诱导。",
+     "Split a small number of E. coli into many parallel cultures, grow them up, and plate each on phage T1 to count resistant colonies. If resistance were induced by exposure, counts would be similar across cultures (Poisson, variance ≈ mean); if mutations arise randomly before exposure, a culture with an early mutation yields a 'jackpot' of resistant descendants, so counts fluctuate wildly. The huge fluctuation observed showed that mutations arise at random and are then selected, not directed by the environment."
+    ],
+    [
+     "m",
+     "P(\\text{no mutant in a culture})=e^{-m}\\ \\Rightarrow\\ m=-\\ln p_0"
+    ],
+    [
+     "h",
+     "4. DNA 修复途径",
+     "4. DNA repair pathways"
+    ],
+    [
+     "ul",
+     [
+      "<b>直接修复</b>：光裂合酶（细菌、植物）逆转嘧啶二聚体；MGMT 去除 O⁶-烷基。",
+      "<b>碱基切除修复（BER）</b>：糖基化酶切除单个受损碱基（如尿嘧啶），再补上。",
+      "<b>核苷酸切除修复（NER）</b>：切除包含大块损伤（如紫外二聚体）的一段寡核苷酸；人类缺陷导致着色性干皮病（XP），极易患皮肤癌。",
+      "<b>错配修复（MMR）</b>：修正复制错配；大肠杆菌靠 GATC 甲基化区分新旧链（MutS/MutL/MutH）；人类缺陷导致林奇综合征（遗传性非息肉病性结直肠癌）。",
+      "<b>双链断裂</b>：非同源末端连接（快但易出错）与同源重组（以姐妹染色单体为模板，精确；BRCA1/2 参与）。"
+     ],
+     [
+      "<b>Direct reversal</b>: photolyase (bacteria, plants) undoes pyrimidine dimers; MGMT removes O⁶-alkyl groups.",
+      "<b>Base excision repair (BER)</b>: a glycosylase removes one damaged base (e.g. uracil), which is then replaced.",
+      "<b>Nucleotide excision repair (NER)</b>: cuts out an oligonucleotide around a bulky lesion such as a UV dimer; defects in humans cause xeroderma pigmentosum (XP) and very high skin-cancer risk.",
+      "<b>Mismatch repair (MMR)</b>: fixes replication mismatches; E. coli tells old from new strand by GATC methylation (MutS/MutL/MutH); human defects cause Lynch syndrome (hereditary non-polyposis colorectal cancer).",
+      "<b>Double-strand breaks</b>: non-homologous end joining (fast, error-prone) and homologous recombination (uses the sister chromatid; accurate; involves BRCA1/2)."
+     ]
+    ],
+    [
+     "key",
+     "突变是随机的原材料，修复系统决定其中多少会留下来。修复基因本身的缺陷会提高整个基因组的突变率，这就是许多遗传性癌症综合征的根源。",
+     "Mutations are random raw material; repair systems decide how many of them stick. Defects in repair genes raise the mutation rate genome-wide, which underlies many inherited cancer syndromes."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第12课回顾：噬菌体遗传学：噬菌斑形态突变体的杂交、重组频率作图；Benzer 用 rII 突变体的互补测验定义了“顺反子”，并把基因内部的突变位点精细作图。",
+     "Lesson 12 recap: phage genetics: crosses between plaque-morphology mutants and mapping by recombination frequency; Benzer used complementation of rII mutants to define the cistron and mapped mutation sites within a gene at fine scale."
+    ],
+    [
+     "p",
+     "第11课回顾：细菌遗传学：接合（F 因子、Hfr 中断杂交按进入时间作图）、转化与转导。",
+     "Lesson 11 recap: bacterial genetics: conjugation (the F factor; Hfr interrupted mating maps genes by entry time), transformation and transduction."
+    ],
+    [
+     "m",
+     "\\text{RF}=\\frac{\\text{recombinant plaques}}{\\text{total plaques}}\\times100\\%"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "某基因编码链（与 mRNA 序列相同、T 代替 U）上有一个密码子 5′-TAC-3′，编码酪氨酸（标准遗传密码：TAC 和 TAT 都编码酪氨酸 Tyr，TAA 为终止密码子）。分别判断下列变化属于哪类突变：(a) TAC→TAT；(b) TAC→TAA；(c) 在该密码子前插入一个碱基 G。",
+     "q_en": "A codon on a gene's coding strand (same sequence as the mRNA, with T for U) reads 5′-TAC-3′ and encodes tyrosine (standard code: TAC and TAT both encode Tyr; TAA is a stop codon). Classify each change: (a) TAC→TAT; (b) TAC→TAA; (c) insertion of one G just before this codon.",
+     "a_zh": "(a) 仍编码 Tyr：同义（沉默）突变，C→T 属于转换。(b) 变成终止密码子：无义突变，蛋白被截短，C→A 属于颠换。(c) 插入 1 个碱基：移码突变，下游所有密码子都改变。",
+     "a_en": "(a) Still Tyr: a synonymous (silent) mutation; C→T is a transition. (b) Becomes a stop codon: a nonsense mutation that truncates the protein; C→A is a transversion. (c) A one-base insertion: a frameshift that changes every downstream codon."
+    },
+    {
+     "q_zh": "烷化剂 EMS 把 DNA 中的 G 修饰成 O⁶-乙基鸟嘌呤，复制时它倾向与 T 而不是 C 配对。假设损伤未被修复，某处原为 G:C 碱基对，经过两轮复制后，会产生什么样的突变碱基对？这属于转换还是颠换？",
+     "q_en": "The alkylating agent EMS turns G in DNA into O⁶-ethylguanine, which tends to pair with T rather than C during replication. Assuming the lesion is not repaired, what mutant base pair arises at an original G:C site after two rounds of replication? Is it a transition or a transversion?",
+     "a_zh": "第一轮：修饰的 G 对面插入 T（得到 G*:T）。第二轮：T 对面插入 A，得到 A:T。结果 G:C→A:T，嘌呤换嘌呤、嘧啶换嘧啶，是转换。",
+     "a_en": "Round 1: T is inserted opposite the modified G (G*:T). Round 2: A is inserted opposite that T, giving A:T. The result is G:C→A:T, purine for purine and pyrimidine for pyrimidine: a transition."
+    },
+    {
+     "q_zh": "在波动试验中，20 个平行培养管各涂一块含噬菌体 T1 的平板，抗性菌落数分别为：0,0,1,0,0,5,0,107,0,2,0,0,0,64,1,0,0,3,0,0；从同一大管中取 20 份等量样品涂板，得到的数目都在 9 到 14 之间。这一结果支持“突变随机产生”还是“噬菌体诱导抗性”？为什么？",
+     "q_en": "In a fluctuation test, 20 parallel cultures are each plated on phage T1, giving resistant colony counts 0,0,1,0,0,5,0,107,0,2,0,0,0,64,1,0,0,3,0,0; 20 equal samples from one large culture all give counts between 9 and 14. Does this support random mutation or phage-induced resistance? Why?",
+     "a_zh": "支持随机突变。平行管之间波动极大（多数为 0，个别为 107、64 的“大奖”），说明突变在接触噬菌体之前、在不同时间随机发生，早发生的突变留下大量抗性后代。同一大管的样品数目相近，说明波动不是计数误差造成的。若是诱导抗性，各平行管的数目应像同一大管的样品一样相近。",
+     "a_en": "Random mutation. The parallel cultures vary enormously (mostly 0, with 'jackpots' of 107 and 64), meaning mutations arose at random times before phage exposure, and early ones left many resistant descendants. Samples from one culture agree closely, so the spread is not counting error. Induced resistance would make the parallel cultures as uniform as those samples."
+    },
+    {
+     "q_zh": "（较难）用“零类法”估计突变率：做 30 个平行培养，每管最终约有 $N=2\\times10^8$ 个细胞，其中 11 管没有任何抗性突变体。假设每管中发生的突变事件数服从均值为 $m$ 的泊松分布，且最终细胞数近似等于发生的细胞分裂次数。已知 $\\ln\\frac{11}{30}\\approx-1.003$。求 $m$ 和每次细胞分裂的突变率。",
+     "q_en": "(Harder) Estimate a mutation rate by the p₀ method: 30 parallel cultures each end with about $N=2\\times10^8$ cells, and 11 contain no resistant mutants. Assume the number of mutation events per culture is Poisson with mean $m$, and that the final cell number approximates the number of cell divisions. Given $\\ln\\frac{11}{30}\\approx-1.003$, find $m$ and the mutation rate per cell division.",
+     "a_zh": "$p_0=\\frac{11}{30}=e^{-m}$，所以 $m=-\\ln\\frac{11}{30}\\approx1.00$，即每管平均约发生 1 次突变事件。突变率 $\\approx\\frac{m}{N}=\\frac{1.0}{2\\times10^8}=5\\times10^{-9}$（每次细胞分裂）。注意：用抗性菌落总数除以细胞数会因“大奖”而严重高估。",
+     "a_en": "$p_0=\\frac{11}{30}=e^{-m}$, so $m=-\\ln\\frac{11}{30}\\approx1.00$ mutation event per culture. The rate is $\\approx\\frac{m}{N}=\\frac{1.0}{2\\times10^8}=5\\times10^{-9}$ per cell division. Dividing total resistant colonies by cell number would badly overestimate it because of jackpots."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "三个连锁基因的两两重组频率为：A–B 12%，B–C 8%，A–C 20%。确定基因顺序；若无干涉（双交换频率等于两个单交换频率之积），在 1000 个测交后代中预计有多少个双交换个体？",
+     "q_en": "Three linked genes have pairwise recombination frequencies A–B 12%, B–C 8% and A–C 20%. Find the gene order. Assuming no interference (double-crossover frequency equals the product of the two single-interval frequencies), how many double crossovers are expected among 1000 testcross progeny?",
+     "a_zh": "$12+8=20$，所以 B 在中间，顺序 A–B–C。预期双交换频率 $0.12\\times0.08=0.0096$，1000 个后代中约 9.6 个（约 10 个）。",
+     "a_en": "$12+8=20$, so B is in the middle: A–B–C. Expected double-crossover frequency $0.12\\times0.08=0.0096$, about 9.6 (≈10) of 1000 progeny.",
+     "from_zh": "第10课：遗传作图与三点测交",
+     "from_en": "Lesson 10: Genetic mapping and three-point crosses"
+    },
+    {
+     "q_zh": "红绿色盲是 X 连锁隐性性状。一位携带者女性（视觉正常，杂合）与一位视觉正常的男性结婚。假设没有新突变，求他们的儿子患色盲的概率，以及女儿患病和成为携带者的概率。",
+     "q_en": "Red–green colour blindness is X-linked recessive. A carrier woman (normal vision, heterozygous) marries a man with normal vision. Assuming no new mutations, find the probability a son is colour-blind, and the probabilities that a daughter is affected or a carrier.",
+     "a_zh": "母亲 $X^BX^b$，父亲 $X^BY$。儿子的 X 来自母亲：患病概率 $\\frac12$。女儿从父亲得到 $X^B$：患病概率 0，携带者概率 $\\frac12$。",
+     "a_en": "Mother $X^BX^b$, father $X^BY$. A son's X comes from his mother: affected with probability $\\frac12$. A daughter gets $X^B$ from her father: affected with probability 0, carrier with probability $\\frac12$.",
+     "from_zh": "第6课：伴性遗传",
+     "from_en": "Lesson 6: Sex linkage"
+    },
+    {
+     "q_zh": "三对基因位于不同染色体上，自由组合，且每对都是完全显性。$AaBbCc\\times AaBbCc$ 的后代中，基因型为 $aabbcc$ 的比例是多少？三个性状都表现显性（$A\\_B\\_C\\_$）的比例是多少？",
+     "q_en": "Three genes lie on different chromosomes, assort independently and each shows complete dominance. Among progeny of $AaBbCc\\times AaBbCc$, what fraction are $aabbcc$? What fraction show all three dominant traits ($A\\_B\\_C\\_$)?",
+     "a_zh": "每对 $Aa\\times Aa$ 得 $aa$ 的概率 $\\frac14$，得显性表型 $\\frac34$。自由组合相乘：$aabbcc$ 为 $\\left(\\frac14\\right)^3=\\frac1{64}$；$A\\_B\\_C\\_$ 为 $\\left(\\frac34\\right)^3=\\frac{27}{64}$。",
+     "a_en": "Each $Aa\\times Aa$ gives $aa$ with probability $\\frac14$ and the dominant phenotype with $\\frac34$. Multiply for independent assortment: $aabbcc$ is $\\left(\\frac14\\right)^3=\\frac1{64}$; $A\\_B\\_C\\_$ is $\\left(\\frac34\\right)^3=\\frac{27}{64}$.",
+     "from_zh": "第2课：自由组合定律与概率",
+     "from_en": "Lesson 2: Independent assortment and probability"
+    }
+   ]
+  },
+  {
+   "id": "molbio",
+   "zh": "分子生物学",
+   "en": "Molecular Biology",
+   "refs": "MIT 7.28 / 7.05 · Stanford Bio 83 · Alberts《Molecular Biology of the Cell》 · Watson《Molecular Biology of the Gene》 · Lodish《Molecular Cell Biology》",
+   "lesson_no": 13,
+   "total": 24,
+   "lesson": 12,
+   "title_zh": "真核转录调控",
+   "title_en": "Eukaryotic transcriptional control",
+   "reading": "Alberts, Molecular Biology of the Cell Ch. 7 (Transcription regulators; eukaryotic gene switches) · Watson, Molecular Biology of the Gene Ch. 19 (Transcriptional regulation in eukaryotes) · MIT 7.28 / 7.05 · Stanford Bio 83",
+   "lecture": [
+    [
+     "h",
+     "1. 三种 RNA 聚合酶与核心启动子",
+     "1. Three RNA polymerases and the core promoter"
+    ],
+    [
+     "p",
+     "真核细胞有三种 RNA 聚合酶：Pol I 转录大部分 rRNA，Pol II 转录 mRNA（及多数 snRNA、miRNA），Pol III 转录 tRNA 和 5S rRNA。Pol II 的核心启动子常含 TATA 框（转录起点上游约 25–30 bp）和起始子（Inr）。与细菌 σ 因子不同，Pol II 自己不能识别启动子，需要<b>通用转录因子</b>：TFIID（其中 TBP 结合 TATA 框并使 DNA 弯折）、TFIIB、TFIIF、TFIIE、TFIIH（解旋酶活性打开 DNA，激酶磷酸化 Pol II C 端结构域 CTD 的 Ser5，使聚合酶脱离启动子）。它们组装成<b>前起始复合物</b>。",
+     "Eukaryotes have three RNA polymerases: Pol I makes most rRNA, Pol II makes mRNA (and most snRNAs and miRNAs), Pol III makes tRNA and 5S rRNA. Pol II core promoters often contain a TATA box (about 25–30 bp upstream of the start site) and an initiator (Inr). Unlike bacterial σ factors, Pol II cannot recognise the promoter alone and needs the <b>general transcription factors</b>: TFIID (whose TBP binds the TATA box and bends DNA), TFIIB, TFIIF, TFIIE and TFIIH (a helicase that opens DNA and a kinase that phosphorylates Ser5 of the Pol II C-terminal domain, CTD, releasing the polymerase from the promoter). Together they form the <b>preinitiation complex</b>."
+    ],
+    [
+     "h",
+     "2. 增强子与激活因子",
+     "2. Enhancers and activators"
+    ],
+    [
+     "p",
+     "<b>增强子</b>是可以位于基因上游、下游甚至内含子中、距离可达数万碱基的调控序列；把它倒转方向或移动位置，仍能激活转录。<b>激活因子</b>是模块化的蛋白：一个 DNA 结合结构域（DBD）识别特定序列，一个激活结构域（AD）招募辅激活因子。两者可以“拆开再拼接”：把 LexA 的 DBD 和 Gal4 的 AD 融合，得到的蛋白能激活带 LexA 结合位点的报告基因（这一原理也是酵母双杂交的基础）。",
+     "<b>Enhancers</b> are regulatory sequences that can sit upstream, downstream or inside introns, tens of kilobases away; flipping or moving them still activates transcription. <b>Activators</b> are modular proteins: a DNA-binding domain (DBD) recognises a specific sequence and an activation domain (AD) recruits coactivators. The parts can be swapped: fusing the LexA DBD to the Gal4 AD gives a protein that activates a reporter carrying LexA binding sites (the principle behind the yeast two-hybrid assay)."
+    ],
+    [
+     "p",
+     "远处的增强子靠 DNA 成环与启动子接触。激活因子通过<b>中介体（Mediator）</b>复合物把信号传给 Pol II，并招募<b>染色质修饰酶</b>：组蛋白乙酰转移酶（HAT）给组蛋白尾部的赖氨酸加乙酰基，中和正电荷、使染色质松开；组蛋白去乙酰化酶（HDAC）则相反，常被阻遏因子招募。ATP 依赖的染色质重塑复合物（如 SWI/SNF）可移动核小体，暴露启动子。<b>绝缘子</b>（如结合 CTCF 的序列）限制增强子只作用于特定区域内的基因。",
+     "A distant enhancer reaches the promoter by DNA looping. Activators signal to Pol II through the <b>Mediator</b> complex and recruit <b>chromatin-modifying enzymes</b>: histone acetyltransferases (HATs) acetylate lysines in histone tails, neutralising positive charge and loosening chromatin; histone deacetylases (HDACs) do the reverse and are often recruited by repressors. ATP-dependent remodelling complexes (such as SWI/SNF) slide nucleosomes to expose promoters. <b>Insulators</b> (e.g. CTCF-bound sites) confine an enhancer's action to genes within a domain."
+    ],
+    [
+     "h",
+     "3. 例：酵母 GAL 基因开关",
+     "3. Example: the yeast GAL switch"
+    ],
+    [
+     "p",
+     "在酵母中，激活因子 Gal4 结合 GAL 基因上游的 UAS（上游激活序列，相当于增强子）。没有半乳糖时，Gal80 结合 Gal4 的激活结构域，使其无活性；有半乳糖时，Gal3 结合半乳糖后与 Gal80 结合，解除抑制，Gal4 招募中介体等，GAL 基因被大量转录（葡萄糖存在时另有抑制机制）。与乳糖操纵子相比：都靠“抑制因子被诱导物移开”，但真核开关作用于激活因子并要应对染色质。",
+     "In yeast, the activator Gal4 binds the UAS (upstream activating sequence, an enhancer) of the GAL genes. Without galactose, Gal80 binds Gal4's activation domain and blocks it; with galactose, galactose-bound Gal3 binds Gal80 and relieves the block, so Gal4 recruits Mediator and other factors and the GAL genes are strongly transcribed (glucose adds a separate repression). Compared with the lac operon: both rely on an inducer moving an inhibitor, but the eukaryotic switch acts on an activator and must deal with chromatin."
+    ],
+    [
+     "ul",
+     [
+      "<b>组合调控</b>：每个基因由多个增强子、多个转录因子共同控制，少量因子的不同组合就能产生大量不同的表达模式。",
+      "<b>转录起始只是第一步</b>：此后还有 Pol II 暂停与释放、RNA 加工和输出等调控层次。"
+     ],
+     [
+      "<b>Combinatorial control</b>: each gene is governed by several enhancers and factors, so combinations of a modest number of factors yield a huge variety of expression patterns.",
+      "<b>Initiation is only the first step</b>: Pol II pausing and release, RNA processing and export add further layers of control."
+     ]
+    ],
+    [
+     "key",
+     "真核基因“默认关闭”：染色质把 DNA 包起来，通用转录因子只提供基础水平。真正决定开关的是结合在增强子上的激活因子和阻遏因子，它们通过中介体和染色质修饰发挥作用。",
+     "Eukaryotic genes are off by default: chromatin wraps the DNA and the general factors give only a basal level. What really flips the switch are activators and repressors bound at enhancers, acting through Mediator and chromatin modification."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第12课回顾：乳糖操纵子：LacI 阻遏蛋白结合操纵基因；异乳糖（诱导物）使阻遏蛋白脱离；葡萄糖低时 cAMP–CAP 激活转录。$lacI^-$ 组成型表达，$lacO^c$ 顺式显性，$lacI^s$ 不可诱导。",
+     "Lesson 12 recap: the lac operon: LacI repressor binds the operator; allolactose (inducer) releases it; when glucose is low, cAMP–CAP activates transcription. $lacI^-$ is constitutive, $lacO^c$ is cis-dominant, $lacI^s$ is uninducible."
+    ],
+    [
+     "p",
+     "第11课回顾：蛋白质折叠由分子伴侣（Hsp70、GroEL/ES）协助；错误折叠或不需要的蛋白被多聚泛素化，再由 26S 蛋白酶体降解。",
+     "Lesson 11 recap: chaperones (Hsp70, GroEL/ES) help proteins fold; misfolded or unneeded proteins are polyubiquitinated and destroyed by the 26S proteasome."
+    ],
+    [
+     "m",
+     "\\text{lac: } I^-\\Rightarrow\\text{constitutive},\\quad O^c\\Rightarrow\\text{cis-dominant constitutive},\\quad I^s\\Rightarrow\\text{uninducible}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "研究者把某基因上游 5 kb 处的一段序列 E 做了三种改造：(1) 移到上游 10 kb 处；(2) 原位倒转方向；(3) 移到基因下游 3 kb 处。三种情况下基因仍被高水平转录，而删除 E 后转录下降 50 倍。E 最可能是什么元件？依据是什么？",
+     "q_en": "Researchers modify a sequence E located 5 kb upstream of a gene in three ways: (1) move it to 10 kb upstream; (2) invert it in place; (3) move it 3 kb downstream of the gene. In all three cases the gene is still highly transcribed, while deleting E cuts transcription 50-fold. What kind of element is E most likely, and why?",
+     "a_zh": "增强子。它能远距离、与方向无关、与位置（上游或下游）无关地提高转录，这正是增强子的定义特征；核心启动子则必须位于起点附近且方向固定。",
+     "a_en": "An enhancer. It boosts transcription at a distance, independent of orientation and of position (upstream or downstream), the defining features of an enhancer; a core promoter must sit near the start site in a fixed orientation."
+    },
+    {
+     "q_zh": "酵母中有一个报告基因，上游只有 LexA 结合位点（没有 Gal4 结合的 UAS）。分别表达下列蛋白时报告基因是否被激活？(a) 完整的 Gal4；(b) LexA 的 DNA 结合结构域单独存在；(c) LexA DNA 结合结构域与 Gal4 激活结构域的融合蛋白。说明原理。",
+     "q_en": "A yeast reporter gene has only LexA binding sites upstream (no Gal4-binding UAS). Is it activated when each of the following is expressed? (a) full-length Gal4; (b) the LexA DNA-binding domain alone; (c) a fusion of the LexA DNA-binding domain to the Gal4 activation domain. Explain.",
+     "a_zh": "(a) 否：Gal4 的 DBD 找不到它的结合位点。(b) 否：能结合 DNA，但没有激活结构域招募转录机器。(c) 是：LexA DBD 把蛋白带到报告基因上，Gal4 AD 招募中介体等。说明激活因子是模块化的，结合与激活是两个可分离的功能。",
+     "a_en": "(a) No: Gal4's DBD has no site to bind. (b) No: it binds DNA but has no activation domain to recruit the machinery. (c) Yes: the LexA DBD brings the protein to the reporter and the Gal4 AD recruits Mediator and other factors. Activators are modular: binding and activating are separable functions."
+    },
+    {
+     "q_zh": "某基因在细胞中处于低表达状态，其启动子区组蛋白乙酰化水平很低。用组蛋白去乙酰化酶（HDAC）抑制剂曲古抑菌素 A 处理细胞后，该基因的表达升高。用组蛋白乙酰化与染色质结构解释这一结果。",
+     "q_en": "A gene is expressed at a low level and its promoter has little histone acetylation. Treating cells with trichostatin A, an inhibitor of histone deacetylases (HDACs), raises its expression. Explain using histone acetylation and chromatin structure.",
+     "a_zh": "HDAC 去掉组蛋白尾部赖氨酸上的乙酰基，恢复其正电荷，使组蛋白更紧地结合带负电的 DNA，染色质致密、转录受抑。抑制 HDAC 后乙酰化积累，染色质变松，转录因子和 Pol II 更容易接近启动子，表达升高。这提示该基因受招募 HDAC 的阻遏机制控制。",
+     "a_en": "HDACs remove acetyl groups from histone-tail lysines, restoring positive charge so histones grip the negatively charged DNA more tightly; chromatin compacts and transcription is repressed. Blocking HDACs lets acetylation build up, loosening chromatin so factors and Pol II reach the promoter more easily and expression rises. This suggests the gene is held down by a repressor that recruits HDACs."
+    },
+    {
+     "q_zh": "（较难）按以下模型分析酵母 GAL 基因：Gal4 是结合 UAS 的激活因子；Gal80 结合 Gal4 的激活结构域并抑制它；Gal3 结合半乳糖后会结合 Gal80，解除其抑制。培养基中没有葡萄糖。预测下列突变株在“无半乳糖”和“有半乳糖”时 GAL 基因是否表达：(a) $gal80$ 缺失；(b) $gal4$ 缺失；(c) $gal3$ 缺失；(d) $gal4\\ gal80$ 双缺失。哪个基因对 $gal80$ 上位？",
+     "q_en": "(Harder) Use this model of the yeast GAL genes: Gal4 is a UAS-binding activator; Gal80 binds Gal4's activation domain and inhibits it; galactose-bound Gal3 binds Gal80 and relieves the inhibition. There is no glucose in the medium. Predict whether the GAL genes are expressed without and with galactose in: (a) a $gal80$ deletion; (b) a $gal4$ deletion; (c) a $gal3$ deletion; (d) a $gal4\\ gal80$ double deletion. Which gene is epistatic to $gal80$?",
+     "a_zh": "(a) 无论有无半乳糖都表达（组成型），因为没有 Gal80 抑制 Gal4。(b) 都不表达（不可诱导），没有激活因子。(c) 都不表达：半乳糖无法通过 Gal3 解除 Gal80 的抑制。(d) 都不表达，与 $gal4$ 单突变相同。所以 $gal4$ 对 $gal80$ 上位，说明 Gal4 在通路中位于 Gal80 的下游，Gal80 通过抑制 Gal4 起作用。",
+     "a_en": "(a) Expressed with or without galactose (constitutive): nothing inhibits Gal4. (b) Never expressed (uninducible): no activator. (c) Never expressed: galactose cannot act through Gal3 to relieve Gal80. (d) Never expressed, like the $gal4$ single mutant. So $gal4$ is epistatic to $gal80$: Gal4 acts downstream, and Gal80 works by inhibiting Gal4."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "估算合成一条 100 个氨基酸的多肽所消耗的高能磷酸键数。假设：每个氨基酸活化（ATP→AMP+PPi）消耗 2 个高能键；每个延伸循环（形成一个肽键）消耗 2 个 GTP（EF-Tu 与 EF-G 各 1 个）；忽略起始和终止的消耗。",
+     "q_en": "Estimate the number of high-energy phosphate bonds used to make a 100-residue polypeptide. Assume: charging each amino acid (ATP→AMP+PPi) costs 2 high-energy bonds; each elongation cycle (one peptide bond) costs 2 GTP (one for EF-Tu, one for EF-G); ignore initiation and termination.",
+     "a_zh": "活化：$100\\times2=200$。肽键数为 99，延伸：$99\\times2=198$。合计约 398 个高能磷酸键，即每个肽键约 4 个。",
+     "a_en": "Charging: $100\\times2=200$. There are 99 peptide bonds, so elongation costs $99\\times2=198$. Total about 398 high-energy bonds, roughly 4 per peptide bond.",
+     "from_zh": "第10课：翻译与核糖体",
+     "from_en": "Lesson 10: Translation and the ribosome"
+    },
+    {
+     "q_zh": "大肠杆菌 σ⁷⁰ 启动子的两个共有序列是什么，大约位于转录起点上游多少碱基？σ 因子在转录中起什么作用？",
+     "q_en": "What are the two consensus sequences of an E. coli σ⁷⁰ promoter, and roughly how far upstream of the start site are they? What does the σ factor do?",
+     "a_zh": "−35 区 TTGACA 和 −10 区 TATAAT（Pribnow 框）。σ 因子与核心酶结合成全酶，识别并结合这两个区域，帮助在 −10 区解开 DNA 起始转录；起始后 σ 通常解离。",
+     "a_en": "The −35 box TTGACA and the −10 box TATAAT (Pribnow box). σ joins the core enzyme to form holoenzyme, recognises and binds these boxes and helps melt DNA at −10 to start transcription; it usually leaves after initiation.",
+     "from_zh": "第6课：转录（原核）",
+     "from_en": "Lesson 6: Transcription in bacteria"
+    },
+    {
+     "q_zh": "两段双链 DNA 长度相同（各 500 bp），处于相同的盐浓度中，一段 GC 含量为 40%，另一段为 60%。哪一段的解链温度 $T_m$ 更高？为什么？另：若某双链 DNA 中 A 占全部碱基的 20%，G 占多少？",
+     "q_en": "Two double-stranded DNAs of equal length (500 bp each) in the same salt solution have GC contents of 40% and 60%. Which has the higher melting temperature $T_m$, and why? Also: if A is 20% of all bases in a double-stranded DNA, what percentage is G?",
+     "a_zh": "GC 含量 60% 的 $T_m$ 更高：G:C 有 3 个氢键（A:T 只有 2 个），且 GC 碱基堆积作用更强，解开需要更多能量。按 Chargaff 规则 A=T=20%，则 G+C=60%，G=30%。",
+     "a_en": "The 60% GC DNA has the higher $T_m$: G:C pairs have 3 hydrogen bonds (A:T has 2) and GC stacking is stronger, so more energy is needed to separate the strands. By Chargaff's rules A=T=20%, so G+C=60% and G=30%.",
+     "from_zh": "第2课：DNA双螺旋的物理化学",
+     "from_en": "Lesson 2: Physical chemistry of the double helix"
+    }
+   ]
+  },
+  {
+   "id": "biochem",
+   "zh": "生物化学",
+   "en": "Biochemistry",
+   "refs": "MIT 7.05 / 5.07 · Stanford Biochem 200 · Lehninger《Principles of Biochemistry》 · Berg/Stryer《Biochemistry》",
+   "lesson_no": 13,
+   "total": 25,
+   "lesson": 12,
+   "title_zh": "膜转运",
+   "title_en": "Membrane transport",
+   "reading": "Lehninger, Principles of Biochemistry §11.3 (Solute transport across membranes) · Berg/Stryer, Biochemistry Ch. 13 (Membrane channels and pumps) · MIT 7.05 · Stanford Biochem 200",
+   "lecture": [
+    [
+     "h",
+     "1. 谁能直接穿过脂双层",
+     "1. What crosses the bilayer on its own"
+    ],
+    [
+     "p",
+     "脂双层的疏水核心是带电和极性分子的屏障。小的非极性分子（O₂、CO₂、N₂）和小的不带电极性分子（乙醇、尿素、水，水较慢）可以简单扩散；葡萄糖等较大的极性分子很慢；离子（Na⁺、K⁺、Cl⁻）几乎不能通过，因为脱去水合层的能量代价太高。所以细胞需要<b>转运蛋白</b>。",
+     "The bilayer's hydrophobic core is a barrier to charged and polar molecules. Small nonpolar molecules (O₂, CO₂, N₂) and small uncharged polar ones (ethanol, urea, water, the last more slowly) diffuse through; larger polar molecules such as glucose are very slow; ions (Na⁺, K⁺, Cl⁻) essentially cannot cross, because stripping off their water shell costs too much energy. Hence cells need <b>transport proteins</b>."
+    ],
+    [
+     "h",
+     "2. 被动转运：载体与通道",
+     "2. Passive transport: carriers and channels"
+    ],
+    [
+     "p",
+     "<b>易化扩散</b>顺浓度梯度进行，不耗能。<b>载体</b>（如红细胞葡萄糖转运体 GLUT1）交替向两侧开口，具有饱和性和特异性，动力学与米氏方程同形：$v=\\frac{V_{max}[S]}{K_t+[S]}$。<b>通道</b>（如水通道蛋白、K⁺ 通道）形成孔道，速度快得多（每秒可达 $10^7$–$10^8$ 个离子）；K⁺ 通道的选择性过滤器用羰基氧原子模拟水合层，因此让 K⁺ 通过而挡住更小的 Na⁺。",
+     "<b>Facilitated diffusion</b> runs down the gradient and needs no energy input. <b>Carriers</b> such as the red-cell glucose transporter GLUT1 open alternately to each side; they saturate and are specific, with Michaelis–Menten-shaped kinetics $v=\\frac{V_{max}[S]}{K_t+[S]}$. <b>Channels</b> (aquaporins, K⁺ channels) form pores and are far faster (up to $10^7$–$10^8$ ions per second); the K⁺ channel's selectivity filter uses carbonyl oxygens to mimic the water shell, letting K⁺ through but not the smaller Na⁺."
+    ],
+    [
+     "h",
+     "3. 转运的自由能",
+     "3. The free energy of transport"
+    ],
+    [
+     "p",
+     "把 1 mol 电荷为 $z$ 的溶质从浓度 $C_1$ 处移到 $C_2$ 处，$\\Delta\\psi$ 为终点电势减起点电势，则（$R=8.314$ J·mol⁻¹·K⁻¹，$F=96485$ C·mol⁻¹）：",
+     "Moving 1 mol of a solute of charge $z$ from concentration $C_1$ to $C_2$, with $\\Delta\\psi$ = potential at the destination minus the origin ($R=8.314$ J mol⁻¹ K⁻¹, $F=96485$ C mol⁻¹):"
+    ],
+    [
+     "m",
+     "\\Delta G=RT\\ln\\frac{C_2}{C_1}+zF\\Delta\\psi"
+    ],
+    [
+     "p",
+     "例 1：37 °C（$T=310$ K，$RT\\approx2577$ J/mol）下把葡萄糖从 0.5 mM 运到 12 mM：$\\Delta G=2577\\ln24\\approx+8.2$ kJ/mol，需要能量。例 2：Na⁺ 由胞外 145 mM 进入胞内 12 mM，膜电位 −70 mV（内负）：$\\Delta G=2577\\ln\\frac{12}{145}+96485\\times(-0.070)\\approx-6.4-6.8=-13.2$ kJ/mol，浓度和电位两项都“推”Na⁺ 进来。",
+     "Example 1: at 37 °C ($T=310$ K, $RT\\approx2577$ J/mol), moving glucose from 0.5 mM to 12 mM costs $\\Delta G=2577\\ln24\\approx+8.2$ kJ/mol. Example 2: Na⁺ entering from 145 mM outside to 12 mM inside with a membrane potential of −70 mV (inside negative): $\\Delta G=2577\\ln\\frac{12}{145}+96485\\times(-0.070)\\approx-6.4-6.8=-13.2$ kJ/mol; both the concentration and the voltage push Na⁺ in."
+    ],
+    [
+     "h",
+     "4. 主动转运",
+     "4. Active transport"
+    ],
+    [
+     "ul",
+     [
+      "<b>初级主动转运</b>直接用 ATP：Na⁺/K⁺-ATP 酶（P 型泵）每水解 1 个 ATP，泵出 3 个 Na⁺、泵入 2 个 K⁺，产生电化学梯度并消耗细胞相当大比例的 ATP；ABC 转运体（如多药耐药蛋白 P-糖蛋白、CFTR）也属于 ATP 驱动。",
+      "<b>次级主动转运</b>利用已有的离子梯度：小肠上皮的 SGLT1 让 2 个 Na⁺ 顺梯度进入的同时带入 1 个葡萄糖（同向转运）；细菌的乳糖透性酶利用 H⁺ 梯度。逆向转运体（如 Na⁺/Ca²⁺ 交换体）则让两种物质反向移动。"
+     ],
+     [
+      "<b>Primary active transport</b> uses ATP directly: the Na⁺/K⁺-ATPase (a P-type pump) moves 3 Na⁺ out and 2 K⁺ in per ATP, building the electrochemical gradient and using a large share of cellular ATP; ABC transporters (e.g. P-glycoprotein, CFTR) are ATP-driven too.",
+      "<b>Secondary active transport</b> spends an existing ion gradient: intestinal SGLT1 brings in 1 glucose with 2 Na⁺ moving downhill (symport); bacterial lactose permease uses the H⁺ gradient. Antiporters (e.g. the Na⁺/Ca²⁺ exchanger) move two species in opposite directions."
+     ]
+    ],
+    [
+     "key",
+     "转运方向由 $\\Delta G$ 决定：$\\Delta G<0$ 可被动进行；$\\Delta G>0$ 必须与 ATP 水解或另一种离子的“下坡”运动偶联。对离子，膜电位项 $zF\\Delta\\psi$ 与浓度项同样重要。",
+     "$\\Delta G$ decides the direction: if $\\Delta G<0$ transport can be passive; if $\\Delta G>0$ it must be coupled to ATP hydrolysis or to another ion moving downhill. For ions, the voltage term $zF\\Delta\\psi$ matters as much as the concentration term."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第12课回顾：膜脂（甘油磷脂、鞘脂、胆固醇）是两亲分子，在水中自发形成双层；流体镶嵌模型：脂质和蛋白在膜平面内侧向扩散，跨膜翻转很慢；不饱和脂肪酸和较短的链提高流动性。",
+     "Lesson 12 recap: membrane lipids (glycerophospholipids, sphingolipids, cholesterol) are amphipathic and form bilayers spontaneously; fluid mosaic model: lipids and proteins diffuse laterally, flip-flop is slow; unsaturated and shorter chains raise fluidity."
+    ],
+    [
+     "p",
+     "第11课回顾：糖类：单糖的环化（α/β 异头物）、糖苷键、二糖（蔗糖、乳糖）和多糖（淀粉、糖原、纤维素）。今天的葡萄糖转运体正是把这些分子运进细胞的通道。",
+     "Lesson 11 recap: carbohydrates: cyclisation of monosaccharides (α/β anomers), glycosidic bonds, disaccharides (sucrose, lactose) and polysaccharides (starch, glycogen, cellulose). Today's glucose transporters are how these sugars get into cells."
+    ],
+    [
+     "m",
+     "v=\\frac{V_{max}[S]}{K_m+[S]}"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "假设只有纯脂双层（没有任何转运蛋白），把下列分子按跨膜扩散速度从快到慢排序：葡萄糖、O₂、Na⁺、乙醇。说明依据。",
+     "q_en": "Assuming a pure lipid bilayer (no transport proteins), rank by rate of diffusion across it, fastest first: glucose, O₂, Na⁺, ethanol. Explain.",
+     "a_zh": "O₂ > 乙醇 > 葡萄糖 > Na⁺。O₂ 小且非极性；乙醇小、极性不大；葡萄糖较大且有多个羟基，很慢；Na⁺ 带电且有水合层，几乎不能通过。",
+     "a_en": "O₂ > ethanol > glucose > Na⁺. O₂ is small and nonpolar; ethanol is small and only modestly polar; glucose is larger with many hydroxyls and very slow; Na⁺ is charged and hydrated and essentially cannot cross."
+    },
+    {
+     "q_zh": "某葡萄糖载体的动力学服从 $v=\\frac{V_{max}[S]}{K_t+[S]}$，其中 $K_t=1.5$ mM。当胞外葡萄糖浓度为 4.5 mM（假设胞内浓度很低可忽略）时，转运速度是 $V_{max}$ 的多少？若浓度降到 1.5 mM 呢？",
+     "q_en": "A glucose carrier follows $v=\\frac{V_{max}[S]}{K_t+[S]}$ with $K_t=1.5$ mM. With outside glucose at 4.5 mM (inside concentration negligible), what fraction of $V_{max}$ is the transport rate? What if the concentration drops to 1.5 mM?",
+     "a_zh": "$\\frac{4.5}{1.5+4.5}=0.75$，即 75% $V_{max}$。浓度为 1.5 mM 时 $\\frac{1.5}{3}=0.5$，即一半 $V_{max}$（$K_t$ 的含义）。",
+     "a_en": "$\\frac{4.5}{1.5+4.5}=0.75$, i.e. 75% of $V_{max}$. At 1.5 mM, $\\frac{1.5}{3}=0.5$, half of $V_{max}$ (the meaning of $K_t$)."
+    },
+    {
+     "q_zh": "37 °C（$T=310$ K）下，细胞把 Ca²⁺ 从胞质（0.1 μM）泵到胞外（1 mM）。膜电位为 −60 mV（胞内相对胞外为负）。$R=8.314$ J·mol⁻¹·K⁻¹，$F=96485$ C·mol⁻¹，$\\ln(10^4)\\approx9.21$。求每摩尔 Ca²⁺ 的 $\\Delta G$。若细胞内 ATP 水解的实际 $\\Delta G=-50$ kJ/mol，一个 ATP 足以泵出一个 Ca²⁺ 吗？",
+     "q_en": "At 37 °C ($T=310$ K) a cell pumps Ca²⁺ from the cytosol (0.1 μM) to the outside (1 mM). The membrane potential is −60 mV (inside negative relative to outside). $R=8.314$ J mol⁻¹ K⁻¹, $F=96485$ C mol⁻¹, $\\ln(10^4)\\approx9.21$. Find $\\Delta G$ per mole of Ca²⁺. If ATP hydrolysis in the cell has $\\Delta G=-50$ kJ/mol, can one ATP pump out one Ca²⁺?",
+     "a_zh": "浓度项：$RT\\ln\\frac{10^{-3}}{10^{-7}}=8.314\\times310\\times9.21\\approx23.7$ kJ/mol。电位项：从内（−60 mV）到外（0），$\\Delta\\psi=+0.060$ V，$zF\\Delta\\psi=2\\times96485\\times0.060\\approx11.6$ kJ/mol。合计 $\\Delta G\\approx+35.3$ kJ/mol。因为 $35.3<50$，一个 ATP 的能量足够泵出一个 Ca²⁺（实际的 SERCA 泵每个 ATP 运 2 个 Ca²⁺ 进内质网，那里电位差很小）。",
+     "a_en": "Concentration term: $RT\\ln\\frac{10^{-3}}{10^{-7}}=8.314\\times310\\times9.21\\approx23.7$ kJ/mol. Voltage term: from inside (−60 mV) to outside (0), $\\Delta\\psi=+0.060$ V, $zF\\Delta\\psi=2\\times96485\\times0.060\\approx11.6$ kJ/mol. Total $\\Delta G\\approx+35.3$ kJ/mol. Since $35.3<50$, one ATP supplies enough energy for one Ca²⁺ (the SERCA pump actually moves 2 Ca²⁺ per ATP into the ER, where the voltage difference is small)."
+    },
+    {
+     "q_zh": "（较难）小肠上皮细胞的 SGLT1 每运入 1 个葡萄糖，同时运入 2 个 Na⁺。37 °C（$RT=2577$ J/mol）下，Na⁺ 胞外 145 mM、胞内 12 mM，膜电位 −70 mV（内负），$F=96485$ C·mol⁻¹，$\\ln\\frac{12}{145}\\approx-2.492$。假设只有这一同向转运体工作，求平衡时它能维持的最大胞内/胞外葡萄糖浓度比。（可用 $e^{10.22}\\approx2.75\\times10^4$。）",
+     "q_en": "(Harder) Intestinal SGLT1 brings in 2 Na⁺ with each glucose. At 37 °C ($RT=2577$ J/mol), Na⁺ is 145 mM outside and 12 mM inside, the membrane potential is −70 mV (inside negative), $F=96485$ C mol⁻¹ and $\\ln\\frac{12}{145}\\approx-2.492$. Assuming only this symporter operates, find the maximum inside/outside glucose ratio it can sustain at equilibrium. (You may use $e^{10.22}\\approx2.75\\times10^4$.)",
+     "a_zh": "每个 Na⁺ 进入：$\\Delta G=2577\\times(-2.492)+96485\\times(-0.070)\\approx-6.42-6.75=-13.18$ kJ/mol；2 个 Na⁺ 共 $-26.35$ kJ/mol。平衡时葡萄糖上坡所需 $RT\\ln r$ 等于 $26.35$ kJ/mol（葡萄糖不带电）：$\\ln r=\\frac{26350}{2577}\\approx10.22$，$r\\approx2.75\\times10^4$。所以理论上可把葡萄糖浓缩约 2.8 万倍。",
+     "a_en": "Per Na⁺ entering: $\\Delta G=2577\\times(-2.492)+96485\\times(-0.070)\\approx-6.42-6.75=-13.18$ kJ/mol; for 2 Na⁺, $-26.35$ kJ/mol. At equilibrium the uphill glucose term $RT\\ln r$ equals $26.35$ kJ/mol (glucose is uncharged): $\\ln r=\\frac{26350}{2577}\\approx10.22$, so $r\\approx2.75\\times10^4$. In principle glucose can be concentrated about 28,000-fold."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "某酶服从米氏动力学，$K_m=5$ μM。加入竞争性抑制剂，其 $K_i=2$ μM，浓度 $[I]=4$ μM。求表观 $K_m$；$V_{max}$ 会变吗？",
+     "q_en": "An enzyme follows Michaelis–Menten kinetics with $K_m=5$ μM. A competitive inhibitor with $K_i=2$ μM is added at $[I]=4$ μM. Find the apparent $K_m$. Does $V_{max}$ change?",
+     "a_zh": "$\\alpha=1+\\frac{[I]}{K_i}=1+\\frac42=3$，表观 $K_m=\\alpha K_m=15$ μM。竞争性抑制可被高底物浓度克服，$V_{max}$ 不变。",
+     "a_en": "$\\alpha=1+\\frac{[I]}{K_i}=1+\\frac42=3$, so the apparent $K_m=\\alpha K_m=15$ μM. Competitive inhibition is overcome by high substrate, so $V_{max}$ is unchanged.",
+     "from_zh": "第10课：酶的抑制与调控",
+     "from_en": "Lesson 10: Enzyme inhibition and regulation"
+    },
+    {
+     "q_zh": "Anfinsen 实验：核糖核酸酶 A（124 个氨基酸，含 4 个二硫键）在 8 M 尿素和 β-巯基乙醇中完全变性失活。(a) 若先透析除去尿素、再让二硫键在空气中氧化，活性几乎完全恢复；(b) 若在尿素仍存在时先氧化二硫键、再除去尿素，只恢复约 1% 活性。各说明什么？",
+     "q_en": "Anfinsen's experiment: ribonuclease A (124 residues, 4 disulfide bonds) is fully denatured and inactive in 8 M urea plus β-mercaptoethanol. (a) If urea is removed by dialysis first and disulfides then re-form by air oxidation, activity is almost fully restored; (b) if disulfides are oxidised while urea is still present and urea is removed afterwards, only about 1% activity returns. What does each show?",
+     "a_zh": "(a) 一级序列本身包含折叠成天然结构所需的全部信息，天然构象是自由能最低的状态。(b) 在变性状态下二硫键随机配对，8 个半胱氨酸有 105 种配对方式，只有 1 种正确（约 1%），错误的共价交联把蛋白“锁”在非天然结构里。",
+     "a_en": "(a) The sequence alone contains all the information needed to fold, and the native fold is the free-energy minimum. (b) In the denatured state the disulfides pair at random: 8 cysteines can pair 105 ways, only 1 correct (about 1%), and wrong covalent links lock the protein in non-native structures.",
+     "from_zh": "第6课：蛋白质折叠",
+     "from_en": "Lesson 6: Protein folding"
+    },
+    {
+     "q_zh": "ATP 水解的标准自由能变 $\\Delta G^{\\circ\\prime}=-30.5$ kJ/mol。37 °C（$RT=2577$ J/mol）下，细胞内 $[\\mathrm{ATP}]=5$ mM，$[\\mathrm{ADP}]=0.5$ mM，$[\\mathrm{P_i}]=5$ mM（浓度以 mol/L 代入），$\\ln(5\\times10^{-4})\\approx-7.60$。求实际的 $\\Delta G$。",
+     "q_en": "ATP hydrolysis has $\\Delta G^{\\circ\\prime}=-30.5$ kJ/mol. At 37 °C ($RT=2577$ J/mol) the cell has $[\\mathrm{ATP}]=5$ mM, $[\\mathrm{ADP}]=0.5$ mM and $[\\mathrm{P_i}]=5$ mM (use concentrations in mol/L), and $\\ln(5\\times10^{-4})\\approx-7.60$. Find the actual $\\Delta G$.",
+     "a_zh": "$Q=\\frac{[\\mathrm{ADP}][\\mathrm{P_i}]}{[\\mathrm{ATP}]}=\\frac{(5\\times10^{-4})(5\\times10^{-3})}{5\\times10^{-3}}=5\\times10^{-4}$。$\\Delta G=-30.5+2.577\\times(-7.60)\\approx-30.5-19.6=-50.1$ kJ/mol。这就是本课练习 3 中用的“约 −50 kJ/mol”。",
+     "a_en": "$Q=\\frac{[\\mathrm{ADP}][\\mathrm{P_i}]}{[\\mathrm{ATP}]}=\\frac{(5\\times10^{-4})(5\\times10^{-3})}{5\\times10^{-3}}=5\\times10^{-4}$. $\\Delta G=-30.5+2.577\\times(-7.60)\\approx-30.5-19.6=-50.1$ kJ/mol, the 'about −50 kJ/mol' used in exercise 3 today.",
+     "from_zh": "第2课：生物热力学：自由能",
+     "from_en": "Lesson 2: Bioenergetics: free energy"
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "zh": "普通物理学",
+   "en": "General Physics",
+   "refs": "MIT 8.01/8.02 · Princeton PHY 103/104 · Stanford Physics 41/43 · Halliday, Resnick & Walker《Fundamentals of Physics》 · Kleppner & Kolenkow《An Introduction to Mechanics》 · Purcell《Electricity and Magnetism》",
+   "lesson_no": 13,
+   "total": 34,
+   "lesson": 12,
+   "title_zh": "静力平衡",
+   "title_en": "Static equilibrium",
+   "reading": "Halliday, Resnick & Walker, Fundamentals of Physics Ch. 12.1–12.3 (Equilibrium and elasticity) · Kleppner & Kolenkow §7.2 · MIT 8.01 Lecture 22 (Static equilibrium) · Princeton PHY 103 · Stanford Physics 41",
+   "lecture": [
+    [
+     "h",
+     "1. 平衡的两个条件",
+     "1. The two conditions for equilibrium"
+    ],
+    [
+     "p",
+     "刚体静止（且保持静止）需要同时满足：合外力为零（不平动）和对任意一点的合外力矩为零（不转动）。在平面问题中，这给出三个标量方程。",
+     "A rigid body at rest (and staying at rest) needs both zero net force (no translation) and zero net torque about any point (no rotation). In a planar problem these give three scalar equations."
+    ],
+    [
+     "m",
+     "\\sum F_x=0,\\qquad \\sum F_y=0,\\qquad \\sum\\tau_O=0\\ \\ (\\text{any point } O)"
+    ],
+    [
+     "p",
+     "关键技巧：若合力为零，则对一点力矩为零意味着对<b>任何</b>点力矩都为零。所以要把转轴取在未知力最多的作用点上，使这些力的力矩为零，直接解出剩下的未知量。重力作用在<b>重心</b>上；在均匀重力场中重心与质心重合，均匀杆的重心在中点。",
+     "Key trick: if the net force is zero, zero torque about one point means zero torque about <b>every</b> point. So put the pivot where the most unknown forces act; their torques vanish and you solve directly for the rest. Gravity acts at the <b>centre of gravity</b>, which equals the centre of mass in a uniform field; for a uniform rod it is the midpoint."
+    ],
+    [
+     "h",
+     "2. 例题：悬臂梁与拉索",
+     "2. Worked example: a hinged beam and cable"
+    ],
+    [
+     "p",
+     "均匀梁长 4.0 m、质量 20 kg，左端铰接在墙上，保持水平；右端系一根拉索，拉索与梁成 30° 向上斜拉到墙上；右端还挂着 30 kg 的重物。取 $g=9.8$ m/s²。对铰链取力矩（铰链力不出现）：",
+     "A uniform beam, 4.0 m long and 20 kg, is hinged to a wall at its left end and held horizontal; a cable from its right end runs up to the wall at 30° above the beam, and a 30 kg load hangs from the right end. Take $g=9.8$ m/s². Torques about the hinge (hinge forces drop out):"
+    ],
+    [
+     "m",
+     "T\\sin30^\\circ\\times4.0=20g\\times2.0+30g\\times4.0\\ \\Rightarrow\\ 2.0\\,T=392+1176\\ \\Rightarrow\\ T=784\\ \\text{N}"
+    ],
+    [
+     "p",
+     "再用力的平衡求铰链力：水平 $H_x=T\\cos30^\\circ\\approx679$ N（指向远离墙）；竖直 $H_y=50g-T\\sin30^\\circ=490-392=98$ N（向上）。注意拉索的张力（784 N）远大于所挂物体的重量（294 N）：拉索越平，张力越大。",
+     "Then force balance gives the hinge force: horizontal $H_x=T\\cos30^\\circ\\approx679$ N (away from the wall); vertical $H_y=50g-T\\sin30^\\circ=490-392=98$ N (upward). The cable tension (784 N) is far larger than the hanging weight (294 N): the flatter the cable, the larger the tension."
+    ],
+    [
+     "h",
+     "3. 解题步骤与稳定性",
+     "3. Method and stability"
+    ],
+    [
+     "ul",
+     [
+      "画受力图，标出每个力的作用点。",
+      "选择转轴，写力矩方程（逆时针为正）；再写两个力的方程。",
+      "检查未知数个数：平面问题最多可解 3 个未知量；超过则为“静不定”，需要考虑材料变形。",
+      "稳定性：若稍微偏离后重力力矩把物体推回，平衡是稳定的（重心在支点下方或支撑面内）；反之不稳定。"
+     ],
+     [
+      "Draw a free-body diagram with each force at its point of application.",
+      "Choose a pivot and write the torque equation (counter-clockwise positive), then the two force equations.",
+      "Count unknowns: a planar problem can solve at most 3; more makes it statically indeterminate and requires material deformation.",
+      "Stability: if a small tilt produces a gravitational torque that restores the body, the equilibrium is stable (centre of gravity below the support or over the base); otherwise unstable."
+     ]
+    ],
+    [
+     "key",
+     "静力平衡 = 牛顿第二定律的平动版（$\\sum F=0$）+ 转动版（$\\sum\\tau=0$）。会选转轴，就能一步消去多个未知力。",
+     "Static equilibrium = Newton's second law for translation ($\\sum F=0$) plus for rotation ($\\sum\\tau=0$). A well-chosen pivot removes several unknown forces at once."
+    ]
+   ],
+   "review": [
+    [
+     "p",
+     "第12课回顾：力矩 $\\tau=rF\\sin\\theta$（$\\vec\\tau=\\vec r\\times\\vec F$）；转动的第二定律 $\\sum\\tau=I\\alpha$；角动量 $L=I\\omega$，合外力矩为零时角动量守恒（花样滑冰收臂转速加快）。今天就是 $\\alpha=0$ 的特殊情形。",
+     "Lesson 12 recap: torque $\\tau=rF\\sin\\theta$ ($\\vec\\tau=\\vec r\\times\\vec F$); Newton's second law for rotation $\\sum\\tau=I\\alpha$; angular momentum $L=I\\omega$, conserved when net external torque is zero (a skater spins faster after pulling the arms in). Today is the special case $\\alpha=0$."
+    ],
+    [
+     "p",
+     "第11课回顾：转动惯量 $I=\\sum m_ir_i^2$（均匀细杆绕中点 $\\frac1{12}ML^2$，绕端点 $\\frac13ML^2$）；平行轴定理 $I=I_{cm}+Md^2$；转动动能 $\\frac12I\\omega^2$。",
+     "Lesson 11 recap: moment of inertia $I=\\sum m_ir_i^2$ (uniform rod about its centre $\\frac1{12}ML^2$, about an end $\\frac13ML^2$); parallel-axis theorem $I=I_{cm}+Md^2$; rotational kinetic energy $\\frac12I\\omega^2$."
+    ],
+    [
+     "m",
+     "\\sum\\tau=I\\alpha,\\qquad I=I_{cm}+Md^2"
+    ]
+   ],
+   "exercises": [
+    {
+     "q_zh": "均匀跷跷板的支点在正中。30 kg 的孩子坐在离支点 2.0 m 处，40 kg 的孩子应坐在支点另一侧多远处才能使跷跷板水平平衡？",
+     "q_en": "A uniform seesaw is pivoted at its centre. A 30 kg child sits 2.0 m from the pivot. How far from the pivot on the other side must a 40 kg child sit for the seesaw to balance horizontally?",
+     "a_zh": "跷跷板自重作用在支点上，力矩为零。$30g\\times2.0=40g\\times d$，$d=1.5$ m。",
+     "a_en": "The seesaw's weight acts at the pivot and has zero torque. $30g\\times2.0=40g\\times d$, so $d=1.5$ m."
+    },
+    {
+     "q_zh": "一块均匀木板长 6.0 m、质量 12 kg，两端各由一个支架支撑。质量 60 kg 的人站在离左端 2.0 m 处。取 $g=9.8$ m/s²，求两个支架对木板的支持力。",
+     "q_en": "A uniform plank 6.0 m long and 12 kg rests on supports at both ends. A 60 kg person stands 2.0 m from the left end. With $g=9.8$ m/s², find the force each support exerts on the plank.",
+     "a_zh": "对左端取力矩：$R\\times6.0=12g\\times3.0+60g\\times2.0=156g$，$R=26g\\approx254.8$ N。竖直方向：$L=72g-26g=46g\\approx450.8$ N。人离左端近，左端支架受力更大。",
+     "a_en": "Torques about the left end: $R\\times6.0=12g\\times3.0+60g\\times2.0=156g$, so $R=26g\\approx254.8$ N. Vertically: $L=72g-26g=46g\\approx450.8$ N. The person is nearer the left, so the left support carries more."
+    },
+    {
+     "q_zh": "一架均匀梯子长 5.0 m、质量 15 kg，上端靠在光滑（无摩擦）的竖直墙上，下端放在粗糙地面上，离墙脚 3.0 m（因此梯子顶端高 4.0 m）。取 $g=9.8$ m/s²。求墙对梯子的作用力、地面的支持力和摩擦力，以及梯子不滑动所需的最小静摩擦系数。",
+     "q_en": "A uniform ladder 5.0 m long and 15 kg leans against a smooth (frictionless) vertical wall, with its foot on rough ground 3.0 m from the wall (so its top is 4.0 m high). With $g=9.8$ m/s², find the wall's force, the ground's normal and friction forces, and the minimum coefficient of static friction to prevent slipping.",
+     "a_zh": "光滑墙只给水平力 $N_w$。对梯脚取力矩：$N_w\\times4.0=15g\\times1.5$（重心水平距离为 1.5 m），$N_w\\approx55.1$ N。水平方向：摩擦力 $f=N_w\\approx55.1$ N，指向墙。竖直方向：$N=15g=147$ N。$\\mu_s\\ge\\frac{f}{N}=\\frac{55.1}{147}=0.375$。",
+     "a_en": "A smooth wall gives only a horizontal force $N_w$. Torques about the foot: $N_w\\times4.0=15g\\times1.5$ (the centre of gravity is 1.5 m out horizontally), so $N_w\\approx55.1$ N. Horizontally: friction $f=N_w\\approx55.1$ N, toward the wall. Vertically: $N=15g=147$ N. $\\mu_s\\ge\\frac{f}{N}=\\frac{55.1}{147}=0.375$."
+    },
+    {
+     "q_zh": "（较难）均匀梁长 3.0 m、质量 10 kg，左端铰接在墙上并保持水平。右端系一根拉索，拉索与梁成 37° 斜向上连到墙上（取 $\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$），右端还挂着 20 kg 的重物。取 $g=9.8$ m/s²。求拉索张力和铰链对梁的作用力（水平和竖直分量）。",
+     "q_en": "(Harder) A uniform beam 3.0 m long and 10 kg is hinged to a wall at its left end and held horizontal. A cable from the right end runs up to the wall at 37° above the beam (take $\\sin37^\\circ=0.6$, $\\cos37^\\circ=0.8$), and a 20 kg load hangs from the right end. With $g=9.8$ m/s², find the cable tension and the hinge force (horizontal and vertical components).",
+     "a_zh": "对铰链取力矩：$0.6T\\times3.0=10g\\times1.5+20g\\times3.0=75g$，$T=\\frac{75\\times9.8}{1.8}\\approx408$ N。水平：$H_x=0.8T\\approx327$ N（指向远离墙，与拉索水平分量平衡）。竖直：$H_y=30g-0.6T=294-245=49$ N（向上）。",
+     "a_en": "Torques about the hinge: $0.6T\\times3.0=10g\\times1.5+20g\\times3.0=75g$, so $T=\\frac{75\\times9.8}{1.8}\\approx408$ N. Horizontal: $H_x=0.8T\\approx327$ N (away from the wall, balancing the cable's horizontal pull). Vertical: $H_y=30g-0.6T=294-245=49$ N (upward)."
+    }
+   ],
+   "spaced": [
+    {
+     "q_zh": "质量 2.0 kg 的小球位于 $x=0$，质量 3.0 kg 的小球位于 $x=5.0$ m（都在 $x$ 轴上）。求系统质心的位置。",
+     "q_en": "A 2.0 kg ball sits at $x=0$ and a 3.0 kg ball at $x=5.0$ m (both on the $x$-axis). Find the centre of mass.",
+     "a_zh": "$x_{cm}=\\frac{2.0\\times0+3.0\\times5.0}{2.0+3.0}=3.0$ m，靠近较重的球。",
+     "a_en": "$x_{cm}=\\frac{2.0\\times0+3.0\\times5.0}{2.0+3.0}=3.0$ m, closer to the heavier ball.",
+     "from_zh": "第10课：质心与变质量系统",
+     "from_en": "Lesson 10: Center of mass and variable mass"
+    },
+    {
+     "q_zh": "质量 1000 kg 的汽车以 20 m/s 的速率在半径 50 m 的水平弯道上匀速转弯，路面不倾斜。取 $g=9.8$ m/s²。求所需向心力，以及轮胎与路面间所需的最小静摩擦系数。",
+     "q_en": "A 1000 kg car rounds a flat (unbanked) curve of radius 50 m at a constant 20 m/s. With $g=9.8$ m/s², find the required centripetal force and the minimum coefficient of static friction between tyres and road.",
+     "a_zh": "$F=\\frac{mv^2}{r}=\\frac{1000\\times400}{50}=8000$ N，由静摩擦提供。$\\mu_s mg\\ge\\frac{mv^2}{r}$，$\\mu_s\\ge\\frac{v^2}{rg}=\\frac{400}{490}\\approx0.82$。",
+     "a_en": "$F=\\frac{mv^2}{r}=\\frac{1000\\times400}{50}=8000$ N, supplied by static friction. $\\mu_s mg\\ge\\frac{mv^2}{r}$ gives $\\mu_s\\ge\\frac{v^2}{rg}=\\frac{400}{490}\\approx0.82$.",
+     "from_zh": "第6课：圆周运动",
+     "from_en": "Lesson 6: Circular motion"
+    },
+    {
+     "q_zh": "一个小球从 45 m 高的平台边缘以 20 m/s 的速度水平抛出。忽略空气阻力，取 $g=9.8$ m/s²，地面水平。求飞行时间和落地点到平台底部的水平距离。",
+     "q_en": "A ball is thrown horizontally at 20 m/s from the edge of a 45 m high platform. Ignore air resistance, take $g=9.8$ m/s² and level ground. Find the flight time and the horizontal distance from the base of the platform to the landing point.",
+     "a_zh": "竖直方向自由落体：$45=\\frac12\\times9.8\\,t^2$，$t=\\sqrt{\\frac{90}{9.8}}\\approx3.03$ s。水平匀速：$x=20\\times3.03\\approx60.6$ m。",
+     "a_en": "Vertical free fall: $45=\\frac12\\times9.8\\,t^2$, so $t=\\sqrt{\\frac{90}{9.8}}\\approx3.03$ s. Horizontal at constant speed: $x=20\\times3.03\\approx60.6$ m.",
+     "from_zh": "第2课：向量与二维运动",
+     "from_en": "Lesson 2: Vectors and 2D motion"
+    }
+   ]
+  }
+ ],
+ "research": {
+  "topic_zh": "Bridge RNA 与可编程大片段基因组编辑",
+  "topic_en": "Bridge RNA and programmable large-DNA genome editing",
+  "note": {
+   "zh": "过去约7天（12月13–20日）没有找到新的 Bridge RNA / IS110 桥重组酶研究论文或预印本：PubMed按入库日期（12月10–20日）在标题/摘要中检索 bridge RNA、bridge recombinase、IS110、CRISPR相关转座酶、丝氨酸整合酶，结果为零；网络检索只找到已报道过的论文。文献数据库Crossref在本站环境中仍无法访问，可能漏掉最新的预印本。今天补充一篇本月刊出、此前未报道的背景文章（标“背景”）：《自然》12月刊上首尔大学Bae Sangsu团队的综述《迈向大片段基因组编辑》。内容依据PubMed摘要整理。",
+   "en": "No new bridge RNA / IS110 bridge recombinase research paper or preprint turned up for roughly the past 7 days (Dec. 13–20): PubMed title/abstract searches by entry date (Dec. 10–20) for bridge RNA, bridge recombinase, IS110, CRISPR-associated transposase and serine integrase returned nothing, and web searches found only papers already covered. The Crossref database still cannot be reached from this site's builder, so the newest preprints may be missed. Today's Context item is a review printed this month that we had not covered: 'Towards large-scale genome editing' by Sangsu Bae's group at Seoul National University in Nature's December issue. Written from the PubMed abstract."
+  },
+  "items": [
+   {
+    "kind": "context",
+    "date": "Nature 2026-12 (vol. 660, issue 8143, pp. 49–58; online 2026-12-02)",
+    "tag_zh": "综述 · 大片段编辑",
+    "tag_en": "Review · large-scale editing",
+    "title_zh": "《自然》综述：迈向大片段基因组编辑：从单碱基修正到千碱基级的“结构编辑”",
+    "title_en": "Nature review: Towards large-scale genome editing, from single-base fixes to kilobase-scale 'structural editing'",
+    "zh": "首尔大学医学院Jung、Im、Kim与Bae Sangsu四位作者在综述中指出，许多遗传病无法靠单碱基修正解决：重复序列扩增或大段编码区缺失，需要在千碱基尺度上精确插入、删除、替换或重建基因组片段；而且同一基因中致病突变分布在多个位点，小范围编辑需要为每位患者或每种突变单独设计编辑器，难以成为通用疗法。近年来不产生DNA双链断裂的大片段操作技术快速发展，包括基于转座子/逆转座子和重组酶/整合酶的系统（桥重组酶、CAST、丝氨酸整合酶都属此类）。其中先导编辑能在“落脚点”插入数十个碱基，或产生多个单链3′瓣使基因组序列之间、基因组与供体之间杂交，极大加快了大片段工具的发展。作者讨论了“与突变无关”的结构编辑、异常基因的结构修复以及不依赖病毒的细胞工程等应用前景。意义：为本栏目关注的桥RNA等技术提供了全景式背景。",
+    "en": "Hojun Jung, Hyeon Woo Im, Yong-Woo Kim and Sangsu Bae of Seoul National University College of Medicine argue that many genetic diseases cannot be fixed by single-base corrections: repeat expansions or loss of large coding regions require precise insertion, deletion, replacement or reconstruction of genomic segments at the kilobase scale. And because pathogenic mutations are spread across many sites in the same gene, small-scale editing needs patient- or mutation-specific editors, limiting broadly applicable therapies. Tools that manipulate large segments without double-strand breaks have advanced rapidly, including transposon/retrotransposon-based and recombinase/integrase-based systems (bridge recombinases, CASTs and serine integrases all belong here). Prime editing, which can insert tens of base pairs at landing sites or create multiple single-stranded 3′ flaps that hybridise between genomic sequences or between genome and donor, has especially accelerated the field. The authors discuss mutation-agnostic structural editing, structural restoration of abnormal genes and virus-independent cell engineering. Why it matters: it gives a big-picture frame for the bridge RNA and related tools this section follows.",
+    "links": [
+     {
+      "label": "DOI: 10.1038/s41586-026-11306-9 (Nature)",
+      "url": "https://doi.org/10.1038/s41586-026-11306-9"
+     },
+     {
+      "label": "PubMed 43126997",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126997/"
+     }
+    ]
+   }
+  ]
+ }
+}
