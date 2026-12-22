@@ -1,39 +1,39 @@
 {
  "subjects": {
   "calc": {
-   "last_lesson_index": 13,
-   "last_title": "最优化问题",
-   "last_date": "2026-12-21"
+   "last_lesson_index": 14,
+   "last_title": "洛必达法则",
+   "last_date": "2026-12-22"
   },
   "linalg": {
-   "last_lesson_index": 13,
-   "last_title": "正交性",
-   "last_date": "2026-12-21"
+   "last_lesson_index": 14,
+   "last_title": "投影",
+   "last_date": "2026-12-22"
   },
   "prob": {
-   "last_lesson_index": 13,
-   "last_title": "指数分布与无记忆性",
-   "last_date": "2026-12-21"
+   "last_lesson_index": 14,
+   "last_title": "矩与矩母函数",
+   "last_date": "2026-12-22"
   },
   "genetics": {
-   "last_lesson_index": 13,
-   "last_title": "染色体变异",
-   "last_date": "2026-12-21"
+   "last_lesson_index": 14,
+   "last_title": "基因调控（原核）",
+   "last_date": "2026-12-22"
   },
   "molbio": {
-   "last_lesson_index": 13,
-   "last_title": "非编码RNA与RNA干扰",
-   "last_date": "2026-12-21"
+   "last_lesson_index": 14,
+   "last_title": "重组DNA技术与克隆",
+   "last_date": "2026-12-22"
   },
   "biochem": {
-   "last_lesson_index": 13,
-   "last_title": "代谢概论与ATP",
-   "last_date": "2026-12-21"
+   "last_lesson_index": 14,
+   "last_title": "糖酵解",
+   "last_date": "2026-12-22"
   },
   "physics": {
-   "last_lesson_index": 13,
-   "last_title": "万有引力与开普勒定律",
-   "last_date": "2026-12-21"
+   "last_lesson_index": 14,
+   "last_title": "简谐振动",
+   "last_date": "2026-12-22"
   }
  },
  "history": [
@@ -203,6 +203,18 @@
     "molbio": 13,
     "biochem": 13,
     "physics": 13
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "lessons": {
+    "calc": 14,
+    "linalg": 14,
+    "prob": 14,
+    "genetics": 14,
+    "molbio": 14,
+    "biochem": 14,
+    "physics": 14
    }
   }
  ]
